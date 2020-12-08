@@ -1,0 +1,1 @@
+En este espacio se recoge la documentación del trabajo realizado sobre el módulo de cabina de votación.
