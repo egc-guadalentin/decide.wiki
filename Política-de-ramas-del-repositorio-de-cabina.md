@@ -10,4 +10,4 @@ Nuestra rama principal, que tomaremos como rama master/release es la rama **cabi
 
 - Rama tareas implementación : **cabina-###** (id tarea)
   
-- Rama hotfix : **cabina-h###**(id hotfix)
+- Rama hotfix : **cabina-h###** (id hotfix)
