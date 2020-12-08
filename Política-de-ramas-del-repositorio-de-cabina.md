@@ -11,3 +11,11 @@ Nuestra rama principal, que tomaremos como rama master/release es la rama **cabi
 - Rama tareas implementación : **cabina-###** (id tarea)
   
 - Rama hotfix : **cabina-h###** (id hotfix)
+
+### Commit
+
+Todos los commits que se realicen para nuestro subsistema seguirán el siguiente formato que consta de un título y una descripción, ambos separados por una línea en blanco:
+
+_cabina - ### - Título de la tarea ó cabina - h### - Título del hotfix._
+
+_Esta tarea/hotfix ..._
