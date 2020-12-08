@@ -1,5 +1,18 @@
 En este espacio se recoge la documentación del trabajo realizado sobre el módulo de cabina de votación.
 
+## Documentación del proyecto
+
 * Documentación de la interfaz gráfica
 * Documentación de la interfaz para personas con discapacidad visual
 * Documentación de la interfaz para personas daltónicas
+
+## Actas de reunión
+
+* Acta dd/MM/YYYY
+
+## Gestión de la configuración del repositorio
+
+* Normativa para realización de commits
+* Política de ramas del repositorio
+
+
