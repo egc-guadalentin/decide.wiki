@@ -12,7 +12,6 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 
 ## Gestión de la configuración del repositorio
 
-* Normativa para realización de commits
 * [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-cabina)
 
 
