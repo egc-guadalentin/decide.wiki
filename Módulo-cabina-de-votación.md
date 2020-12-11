@@ -3,7 +3,7 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 ## Documentación del proyecto
 
 * Documentación de la interfaz gráfica
-* Documentación de la interfaz para personas con discapacidad visual
+* [Documentación de la interfaz para personas con discapacidad visual](https://github.com/egc-guadalentin/decide/wiki/Documentaci%C3%B3n-para-personas-con-discapacidad-visual)
 * Documentación de la interfaz para personas daltónicas
 
 ## Actas de reunión
