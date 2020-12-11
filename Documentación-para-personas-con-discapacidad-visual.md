@@ -11,6 +11,6 @@ Los objetivos son:
 1. Proporcionar acceso a toda la web desde el teclado.
 2. Permitir que los lectores de pantalla comprendan la aplicación web.
 
-Algunas referencias a páginas webs que son accesibles y presentan su política son: [once](https://www.once.es/) y [Universidad de Granada](https://www.ugr.es/).
+Algunas referencias a páginas webs que son accesibles y presentan su política son: [ONCE](https://www.once.es/) y [Universidad de Granada](https://www.ugr.es/).
 
 La herramienta que permite la validación del código HTML y CSS según las directrices aportadas por W3C es [Markup Validation Service](https://validator.w3.org/)
