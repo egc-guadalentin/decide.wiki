@@ -1,7 +1,7 @@
 En este espacio se recoge la documentación del trabajo realizado sobre la investigación de personas con discapacidad visual.
 
 ## Pautas de Accesibilidad:
-Estas pautas son una especificación del [World Wide Web Consortium (W3C)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/es) que proporciona una guía sobre la accesibilidad de los sitios de la web para las personas con discapacidad. Las técnicas que proporcionan podemos encontrarlas en la [web](https://www.w3.org/WAI/WCAG21/Techniques/). En concreto, nos centraremos en ARIA (Accesible Rich Internet Aplications) que son un conjunto de abributos que definen las formas de hacer que el contenido web sea más accesible para las personas con discapacidades. Muchos de estos widges, se encuentran ya integrados en HTML5 que facilitan su uso.
+Estas pautas son una especificación del [World Wide Web Consortium (W3C)](https://www.w3.org/TR/WCAG20/) que proporciona una guía sobre la accesibilidad de los sitios de la web para las personas con discapacidad. Las técnicas que proporcionan podemos encontrarlas en la [web](https://www.w3.org/WAI/WCAG21/Techniques/). En concreto, nos centraremos en ARIA (Accesible Rich Internet Aplications) que son un conjunto de abributos que definen las formas de hacer que el contenido web sea más accesible para las personas con discapacidades. Muchos de estos widges, se encuentran ya integrados en HTML5 que facilitan su uso.
 
 Las técnicas que podemos utilizar son:
 
