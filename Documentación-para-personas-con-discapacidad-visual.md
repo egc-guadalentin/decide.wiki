@@ -21,7 +21,7 @@ Estas pautas son una especificación del [World Wide Web Consortium (W3C)](https
 * Maximizar la compatibilidad con los Text to Speech.
 
 ### Herramientas a utilizar:
-Vamos a utilizar el framework bootstrap junto a la libreria vue.js ([BootstrapVue](https://bootstrap-vue.org/)), que fomenta la accesibilidad y para ello seguiremos las directrices del estándar WCAG 2.0 desarrollado por W3C.
+Vamos a utilizar el framework bootstrap junto a la libreria vue.js ([BootstrapVue](https://bootstrap-vue.org/)), que fomenta la accesibilidad y para ello seguiremos las directrices del estándar WCAG 2.0 desarrollado por W3C ([BootstrapVue Accessibility](https://bootstrap-vue.org/docs/reference/accessibility)).
 
 ### Los objetivos son:
 
