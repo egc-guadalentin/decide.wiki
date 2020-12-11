@@ -1,2 +1,14 @@
 En este espacio se recoge la documentación del trabajo realizado sobre la investigación de personas con discapacidad visual.
-# Documentación
+
+## Pautas de Accesibilidad:
+Estas pautas son una especificación del [World Wide Web Consortium (W3C)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/es) que proporciona una guía sobre la accesibilidad de los sitios de la web para las personas con discapacidad. [Técnicas que proporciona](https://www.w3.org/WAI/WCAG21/Techniques/) en concreto nos centraremos en ARIA(Accesible Rich Internet Aplications) que son un conjunto de abributos que definen formas de hacer que el contenido web sea más accesible para las personas con discapacidades.
+
+Las técnicas que destacamos son:
+
+1. 
+
+
+
+Algunas referencias a páginas webs que son accesibles y presentan su política son: [once](https://www.once.es/), [Universidad de Granada](https://www.ugr.es/).
+
+Algunas herramientas que permiten la validación del código HTML y CSS según las directrices aportadas por W3C son: 
