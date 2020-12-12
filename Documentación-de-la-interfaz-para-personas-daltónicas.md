@@ -2,11 +2,11 @@
 
 ## Tareas a realizar  
 
-1)Estudiar alternativas existentes en el mercado sobre cómo se construyen páginas web para personas daltónicas y documentarlo 
+1) Estudiar alternativas existentes en el mercado sobre cómo se construyen páginas web para personas daltónicas y documentarlo 
 
-2)Estudiar como generar vistas front-end para daltónicos y documentarlo 
+2) Estudiar como generar vistas front-end para daltónicos y documentarlo 
 
-3)Implementar los aspectos estudiados para cabina de votación 
+3) Implementar los aspectos estudiados para cabina de votación 
 
 ## Aspectos a tener en cuenta
 Según lo investigado, hay una serie de aspectos a tener en cuenta a la hora de crear una página para daltónicos: 
@@ -55,9 +55,9 @@ Si el problema viene de otros colores, se tendrá en cuenta lo mismo mencionado 
 
 ## Implementación
 
-A la hora de diseñar una página web para daltónicos, se puede recurrir al uso de iconos que, al ser incluidos en el diseño de la web, ayuden al usuario a distinguir qué color es el que se está utilizando y de esta manera pueda ver las diferencias en las diferentes secciones de la página Web. Para esto se pueden utilizar los iconos de Color ADD, sistema gráfico creado por la organización CUDO (Color Universal Design Organization) que propone colores que pueden ser utilizados para construir figuras y presentaciones que son amigables con la gente daltónica. 
+A la hora de diseñar una página web para daltónicos, se puede recurrir al uso de iconos que, al ser incluidos en el diseño de la web, ayuden al usuario a distinguir qué color es el que se está utilizando y de esta manera pueda ver las diferencias en las diferentes secciones de la página Web. Para esto se pueden utilizar los iconos de Color ADD*, sistema gráfico creado por la organización CUDO (Color Universal Design Organization) que propone colores que pueden ser utilizados para construir figuras y presentaciones que son amigables con la gente daltónica. 
 
-*Tiene el inconveniente de que la persona daltónica tiene que aprenderse previamente a qué color pertenece cada icono para poder identificarlo. Está bien la idea pero no sé si es factible utilizarlo. 
+*Tiene el inconveniente de que la persona daltónica tiene que aprenderse previamente a qué color pertenece cada icono para poder identificarlo. Está bien la idea pero quizás no sea factible utilizarlo. 
 
 Para el diseño de nuestra interfaz, se deberá tener en cuenta la usabilidad para el usuario por encima de todo. Actualmente se propone que el usuario, al ingresar en la página, pueda cambiar el diseño de la misma para que se ajuste a sus necesidades y sin que este cambio afecte al contenido de la página ni a la información que se está mostrando. 
 
