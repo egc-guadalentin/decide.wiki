@@ -25,17 +25,17 @@ Tritanopía
 
 Cabe destacar que los más comunes son deuteranopía y protanopía ya que son rasgos ligados al sexo y son mucho más comunes en los hombres que en las mujeres. Deuteranopía, el más común, se produce en un 7% de los hombres, pero sólo en un 0,5% de las mujeres. Es casi el 8% de la población total, por lo que no podemos ignorar este grupo demográfico. 
 
-### 2)Usar nombres para referirse a los colores 
+### 2) Usar nombres para referirse a los colores 
 
 Para facilitar el que una persona daltónica pueda identificar colores, se suele incluir el nombre del color al lado del elemento con dicho color. Se deben utilizar los nombres reales de cada color acompañado de adjetivos si fuese necesario. 
 
-### 3)Se debe evitar incluir colores en las instrucciones de la página  
+### 3) Se debe evitar incluir colores en las instrucciones de la página  
 
 A veces, destacamos el texto en algún color para decir que es un campo requerido, para distinguir entre tipos de datos, o para destacar alguna palabra por encima de otras. Debemos evitar crear formularios con estas características ya que puede llevar a la confusión. 
 
 Es más sencillo mostrar referencias positivas o negativas que ayuden a identificar lo mencionado con anterioridad  
 
-### 4)Evitar diseños con bajo contraste  
+### 4) Evitar diseños con bajo contraste  
 
 La elección de un diseño de bajo contraste puede significar que los clientes daltónicos no sean capaces de leer la información de la página, apreciar los detalles de las votaciones, o incluso dónde encontrar el enlace para enviar un formulario.  
 
@@ -47,7 +47,7 @@ Lograr un contraste efectivo es fácil si se sigue la guía Web Content Access
 
 3.Triple A (AAA): requiere un ratio de contraste del 7 o superior 
 
-### 5)Rojos y verdes son indistinguibles a menudo 
+### 5) Rojos y verdes son indistinguibles a menudo 
 
 Excepto en el caso de que sea indispensable para trasmitir la información, esto no es un problema. Bajo estas circunstancias se tendrá que cambiar la imagen o se tendrá que incorporar de forma adicional otra manera de obtener la misma información. A menudo la forma más adecuada de hacer esto es dar una explicación en el texto mismo.  
 
