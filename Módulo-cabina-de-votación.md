@@ -8,7 +8,7 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 
 ## Actas de reunión
 
-* Acta dd/MM/YYYY
+* [Acta 12/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-12122020-Cabina)
 
 ## Gestión de la configuración del repositorio
 
