@@ -1,6 +1,6 @@
 **Fecha: 12/12/2020 (9.30 - 12.00)**
 
-**Asistentes: **
+**Asistentes:**
 * Jorge Andrea Molina
 * Juan Carlos Cortés Muñoz
 * María Elena Molino Peña
