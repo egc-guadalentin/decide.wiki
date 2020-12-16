@@ -6,6 +6,7 @@ Asistentes:
 * Alejandro Muñoz Aranda
 * Mario Ruano Fernández
 * Fernando Ruiz Robles
+
 Desarrollo:
 * Revisión de las tareas cuyo plazo finalizaría hoy.
 * Contactar con el profesor tutor del proyecto.
