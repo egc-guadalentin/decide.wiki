@@ -11,7 +11,7 @@
 * José Manuel Ruiz-Mateos Ruiz de Lacanal
 * Daniel Sánchez Baleyrón
 
-### Acuerdos tomados:
+#### Acuerdos tomados:
 
 * Acuerdo 2020-02-01: acordados los cambios a implementar en el módulo de post-procesado.
 * Acuerdo 2020-02-02: establecidas preferencias para la gestión del código y las tareas en GitHub, pendientes de aprobación por los demás equipos.
