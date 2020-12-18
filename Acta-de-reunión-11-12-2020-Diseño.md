@@ -23,5 +23,5 @@ Surgió una lluvia de ideas para alcanzar este propósito y decidimos hacer un e
 * estudio de una interfaz responsive
 * estudio de cambiar el tamaño de la fuente
 * estudio de accesibilidad
-	Todo lo anterior teniendo en cuenta las ideas sugeridas en el milestone 1.
-	En cuanto a la organización, establecimos la política de ramas para no entrar en conflicto con nosotros mismos y con el resto de grupos del proyecto. 
+Todo lo anterior teniendo en cuenta las ideas sugeridas en el milestone 1.
+En cuanto a la organización, establecimos la política de ramas para no entrar en conflicto con nosotros mismos y con el resto de grupos del proyecto. 
