@@ -12,4 +12,4 @@ Las votaciones por orden de preferencia solo podrán ser recontadas con el siste
 
 ### Votaciones de elección múltiple
 
-Este tipo de votación podrá usar el recuento clásico o el recuento d'Hondt.
+Este tipo de votación podrá usar el recuento clásico o el [recuento d'Hondt](https://github.com/egc-guadalentin/decide/wiki/Algoritmos-de-recuento-de-votos-postprocesado#recuento-seg%C3%BAn-el-sistema-dhondt).
