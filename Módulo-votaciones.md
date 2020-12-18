@@ -2,7 +2,7 @@ Wiki del equipo de desarrollo del subsistema de votaciones.
 
 ## Actas de reunión
 
-* [Acta 8/12/2020](https://github.com/egc-guadalentin/decide/wiki/)
+* [Acta 31/10/2020](https://github.com/egc-guadalentin/decide/wiki/)
 
 ## Gestión de la configuración del repositorio
 
