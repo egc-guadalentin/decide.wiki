@@ -1,4 +1,4 @@
-**Fecha: 04/11/2020**
+**Fecha: 31/10/2020**
 
 **Asistentes:**
 * Carlos Santos Tirado
