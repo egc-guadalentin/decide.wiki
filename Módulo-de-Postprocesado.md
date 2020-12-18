@@ -3,8 +3,8 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 ## Documentación
 
 * [Algoritmos de recuento de votos](Algoritmos-de-recuento-de-votos-postprocesado)
-* [Soporte a distintos tipos de votación (TODO)]()
-* [Paridad (TODO)]()
+* [Soporte a distintos tipos de votación](Soporte-a-distintos-tipos-de-votación-postprocesado)
+* [Paridad](Paridad-postprocesado)
 
 ## Actas de reunión
 
