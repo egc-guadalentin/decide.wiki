@@ -8,6 +8,12 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 
 ## Actas de reunión
 
+* [Acta 17/10/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-17-10-2020---Cabina)
+* [Acta 20/10/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-20-10-2020---Cabina)
+* [Acta 3/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-3-11-2020---Cabina)
+* [Acta 6/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-6-11-2020---Cabina)
+* [Acta 21/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-21-11-2020---Cabina)
+* [Acta 1/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-1-12-2020---Cabina)
 * [Acta 8/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-8-12-2020---Cabina)
 * [Acta 12/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-12-12-2020---Cabina)
 * [Acta 16/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-16-12-2020---Cabina)
