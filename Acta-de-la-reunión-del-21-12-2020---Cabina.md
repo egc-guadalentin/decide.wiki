@@ -1,4 +1,4 @@
-**Fecha: 21/12/2020 (12.00 - 21.00)**
+**Fecha: 21/12/2020 (12.00 - 13.00)**
 
 **Asistentes:**
 * Jorge Andrea Molina
