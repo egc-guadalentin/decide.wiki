@@ -19,6 +19,7 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 * [Acta 16/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-16-12-2020---Cabina)
 * [Acta 20/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-20-12-2020---Cabina)
 * [Acta 21/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-21-12-2020---Cabina)
+* [Acta 22/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-22-12-2020---Cabina)
 
 ## Gestión de la configuración del repositorio
 
