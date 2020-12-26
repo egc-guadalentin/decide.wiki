@@ -5,7 +5,8 @@
 * María Marín Serrano
 * Moisés Romero Romo
 * Marta Díaz Fernández
-* Marco Antonio Fernández González.
+* Marco Antonio Fernández González
+* Alberto Parras Moreno
 
 **Reunión convocada por:**
 * Sergio Sánchez León
