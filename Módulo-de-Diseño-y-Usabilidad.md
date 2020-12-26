@@ -7,4 +7,4 @@ Wiki del equipo de desarrollo del diseño y usabilidad.
 
 ## Gestión de la configuración del repositorio
 
-* [Política de ramas del repositorio]()
+* [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-dise%C3%B1o)
