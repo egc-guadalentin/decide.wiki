@@ -1,10 +1,12 @@
-El objetivo es gestionar las incidencias de forma ordenada y coordinada.
+El objetivo es gestionar las incidencias (tanto petición de cambio como incidencias) de forma ordenada y coordinada.
 
 ## Gestión de incidencias
 
-Título: Soporte a [nombre de funcionalidad] (subsistema origen -> subsistema destino)
+### Título: 
 
-Cuerpo: 
+Soporte a [nombre de funcionalidad] (subsistema origen -> subsistema destino)
+
+### Cuerpo: 
 
 **Descripción del problema**
 
@@ -27,3 +29,10 @@ Ejemplo: Se espera recibir una fecha de fin de la votación, para realizar un fi
 
 Ejemplo: Tras analizar las alternativas, creemos que es necesario añadir un atributo de fecha de fin de la votación y que sea obligatorio al crearla.
 
+### Asignado a:
+
+Todas las incidencias se le asignarán al coordinador del subsistema destino.
+
+### Etiquetas:
+
+Será necesario añadir una etiqueta de prioridad (alta, media o baja), otra de estado (abierta o cerrada) y por último una de tipo (documentación, incremento funcional, resolución de errores o informativa).
