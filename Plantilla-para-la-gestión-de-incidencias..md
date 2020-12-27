@@ -1,5 +1,7 @@
 El objetivo es gestionar las incidencias de forma ordenada y coordinada.
 
+## Gestión de incidencias
+
 Título: Soporte a [nombre de funcionalidad] (subsistema origen -> subsistema destino)
 
 Cuerpo: 
@@ -24,3 +26,4 @@ Ejemplo: Se espera recibir una fecha de fin de la votación, para realizar un fi
 **Propuestas de mejora**
 
 Ejemplo: Tras analizar las alternativas, creemos que es necesario añadir un atributo de fecha de fin de la votación y que sea obligatorio al crearla.
+
