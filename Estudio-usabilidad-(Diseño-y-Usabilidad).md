@@ -30,16 +30,19 @@ Tener en cuenta la usabilidad a la hora de diseñar, desarrollar y optimizar un 
 
 
 # Usabilidad en nuestra web
-Lo primero que debemos hacer para que nuestra página web sea accesible, es pensar en qué grupo de personas pueden tener problemas al intentar acceder y navegar por esta.
-En nuestro caso, hemos identificado los siguientes grupos:
-* **Daltónicos**
-* **Personas con dificultad de visión**
-* **Personas a las que les cuesta leer**
+Lo primero que hacemos es realizar un **estudio de las vistas** de la página web, así nos familiarizamos con ella y empezamos a ver qué cambios podemos aplicar para incrementar la usabilidad. Tras este estudio, revisamos las pautas mencionadas anteriormente con respecto a la usabilidad y estudiamos cuáles implementar y cómo:
+* **Colocar menús de navegación en todas las páginas, ya que los usuarios no siempre entran por la home**: Añadir un logo en el menú que lleve al usuario a home
+* **Usar ventanas emergentes (pop-ups), pero no abusar de ellas**: Implementar ventanas emergentes en puntos claves que ayuden al usuario a orientarse.
+* **No abusar de las animaciones u otros elementos que puedan distraer al usuario**: Nuestra web no cuenta con animaciones ni son necesarias.
+* **Mantener un diseño coherente en toda la web y sus distintos enlaces**: Diseño de mockups y de nuevas hojas de estilo
+* **Revisar y adaptar la versión móvil y tablet de todas las páginas de la web**: Hacer la web responsive
+* **Estructurar muy bien los contenidos y organizarlos de acuerdo con una jerarquía perfectamente definida**: Implementar una página de inicio para ayudar al usuario a orientarse.
 
-Hemos estudiado estos grupos por separado para entender cómo hacer la web accesible para ellos. Tras esto, hemos decidido qué incrementos se pueden implementar para ayudarlos y se ha realizado un estudio sobre cómo implementar estos incrementos en Django.
-
-## Estudio sobre el daltonismo
-El daltonismo es una alteración de origen genético que afecta a la capacidad de distinguir los colores. Esta alteración engloba 3 tipos distintos entre los que están: 
-* Protanopía 
-* Deuteranopía 
-* Tritanopía 
+Más concretamente, los cambios que hemos realizado en total para incrementar la usabilidad son los siguientes:
+* Diseñar mockups
+* Añadir un logotipo
+* Añadir ventanas emergentes
+* Añadir un footer
+* Hacer la interfaz responsive
+* Cambiar el menú
+* Añadir vista home
