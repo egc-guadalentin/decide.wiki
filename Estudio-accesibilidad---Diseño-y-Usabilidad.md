@@ -1,7 +1,7 @@
-## ¿Qué es la accesibilidad?
+# ¿Qué es la accesibilidad?
 La **accesibilidad web** tiene como objetivo lograr que las páginas web sean utilizables por el máximo número de personas, independientemente de sus conocimientos o capacidades personales e independientemente de las características técnicas del equipo utilizado para acceder a la Web.
 
-## Accesibilidad web genérica
+# Accesibilidad web genérica
 Aunque es importante pensar en qué grupos de personas pueden tener problemas para navegar por nuestra web para adaptarla correctamente, hay algunas pautas que se suelen seguir de forma general para incrementar la accesibilidad en las webs:
 
 * Asegurarse de que se pueda navegar con el teclado en la página
@@ -16,7 +16,7 @@ Aunque es importante pensar en qué grupos de personas pueden tener problemas pa
 * Marcos: Use el elemento noframes y títulos con sentido.
 * Tablas: Facilite la lectura línea a línea. Resuma.
 
-## Accesibilidad en nuestra web
+# Accesibilidad en nuestra web
 Lo primero que debemos hacer para que nuestra página web sea accesible, es pensar en qué grupo de personas pueden tener problemas al intentar acceder y navegar por esta.
 En nuestro caso, hemos identificado los siguientes grupos:
 * Daltónicos
@@ -24,20 +24,22 @@ En nuestro caso, hemos identificado los siguientes grupos:
 * Personas a las que les cuesta leer
 Hemos estudiado estos grupos por separado para entender cómo hacer la web accesible para ellos. Tras esto, hemos decidido qué incrementos se pueden implementar para ayudarlos y se ha realizado un estudio sobre cómo implementar estos incrementos en Django.
 
-### Estudio sobre el daltonismo
+## Estudio sobre el daltonismo
 El daltonismo es una alteración de origen genético que afecta a la capacidad de distinguir los colores. Esta alteración engloba 3 tipos distintos entre los que están: 
 * Protanopía 
 * Deuteranopía 
 * Tritanopía 
+
 ![Daltonismo](https://www.lancetalent.com/blog/wp-content/uploads/Captura-de-pantalla-2016-04-05-a-las-10.40.10.png) 
+
 De estos 3 tipos, el más común es la Deuteranopía, afectando a casi un 8% de la población. 
 Cabe destacar que en la mayoría de caso de daltonismo, el mayor problema es distinguir los colores **verdes y rojos**.
 
-# Accesibilidad para daltónicos
+### Accesibilidad para daltónicos
 Ya que el problema al que se enfrenta este grupo es el color, hemos encontrado pautas a seguir para hacer las webs más accesibles para ellos:
-* **Usar nombres para referirse a los colores: ** En el caso que sea importante distinguir un color en concreto (no solo distinguirlo de los demás colores), conviene incluir el nombre del color al lado del elemento con dicho color. Se deben utilizar los nombres reales de cada color acompañado de adjetivos si fuese necesario. 
-* **Evitar incluir colores en las instrucciones de la página: ** A veces, destacamos el texto en algún color para decir que es un campo requerido, para distinguir entre tipos de datos, o para destacar alguna palabra por encima de otras. Debemos evitar crear formularios con estas características ya que puede llevar a la confusión. En su lugar, se pueden mostrar referencias positivas o negativas (checks o cruces, por ejemplo).
-* **Evitar diseños con bajo contraste: ** La elección de un diseño de bajo contraste puede significar que los clientes daltónicos no sean capaces de leer la información de la página, apreciar los detalles de las votaciones, o incluso dónde encontrar el enlace para enviar un formulario.  
+* **Usar nombres para referirse a los colores:** En el caso que sea importante distinguir un color en concreto (no solo distinguirlo de los demás colores), conviene incluir el nombre del color al lado del elemento con dicho color. Se deben utilizar los nombres reales de cada color acompañado de adjetivos si fuese necesario. 
+* **Evitar incluir colores en las instrucciones de la página:** A veces, destacamos el texto en algún color para decir que es un campo requerido, para distinguir entre tipos de datos, o para destacar alguna palabra por encima de otras. Debemos evitar crear formularios con estas características ya que puede llevar a la confusión. En su lugar, se pueden mostrar referencias positivas o negativas (checks o cruces, por ejemplo).
+* **Evitar diseños con bajo contraste:** La elección de un diseño de bajo contraste puede significar que los clientes daltónicos no sean capaces de leer la información de la página, apreciar los detalles de las votaciones, o incluso dónde encontrar el enlace para enviar un formulario.  
 
 Lograr un contraste efectivo es fácil si se sigue la guía Web Content Accessibility Guidelines (WCAG). Hay tres niveles según la WCAG 2.0:  
 
