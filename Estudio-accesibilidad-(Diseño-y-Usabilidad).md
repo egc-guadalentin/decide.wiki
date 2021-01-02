@@ -1,7 +1,7 @@
 # ¿Qué es la accesibilidad?
 La **accesibilidad web** tiene como objetivo lograr que las páginas web sean utilizables por el máximo número de personas, independientemente de sus conocimientos o capacidades personales e independientemente de las características técnicas del equipo utilizado para acceder a la Web.
 
-# Accesibilidad web genérica
+# Accesibilidad web general
 Aunque es importante pensar en qué grupos de personas pueden tener problemas para navegar por nuestra web para adaptarla correctamente, hay algunas pautas que se suelen seguir de forma general para incrementar la accesibilidad en las webs:
 
 * Asegurarse de que se pueda navegar con el teclado en la página
