@@ -22,4 +22,6 @@ En nuestro caso, hemos identificado los siguientes grupos:
 * Daltónicos
 * Personas con dificultad de visión
 * Personas a las que les cuesta leer
+Hemos estudiado estos grupos por separado para entender cómo hacer la web accesible para ellos. Tras esto, hemos decidido qué incrementos se pueden implementar para ayudarlos y se ha realizado un estudio sobre cómo implementar estos incrementos en Django.
 
+## Estudio sobre el daltonismo
