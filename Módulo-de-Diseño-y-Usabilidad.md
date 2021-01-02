@@ -1,5 +1,9 @@
 Wiki del equipo de desarrollo del diseño y usabilidad.
 
+## Documentación del proyecto
+* [Estudio de la accesibilidad]
+* [Estudio de la usabilidad]
+
 ## Actas de reunión
 
 * [Acta 11/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reuni%C3%B3n-11-12-2020-Dise%C3%B1o)
