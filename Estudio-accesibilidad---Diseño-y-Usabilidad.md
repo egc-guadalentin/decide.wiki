@@ -58,3 +58,7 @@ Finalmente, podemos comprobar que nuestra página es accesible para daltónico u
 * **Photoshop o Illustrator** para probar un diseño web. Podemos encontrar filtros que simulan Protanopía y Deuteranopia en menú Ver> Ajuste de prueba> Ceguera de los colores. Estas alternativas pueden ser de mucha utilidad, pero a diferencia de Color Oracle, son de pago. 
 * **WhoCanUse** es una herramienta web gratuita que ayuda a comprender cómo el contraste de color puede afectar a personas con diferentes condiciones visuales. Una vez indicas en la plataforma los colores que quieres probar, automáticamente señala si es una combinación óptima para ser percibida por aquellas personas con daltonismo, teniendo en cuenta el ratio de contraste y los grados de WCAG. 
 
+
+## Estudio sobre los problemas de visión y personas con dificultad para leer
+Aunque estos problemas, en general, no tienen nada que ver uno con otro (los problemas de visión pueden venir de nacimiento o por algun accidente, por ejemplo, mientras la dificultad para leer puede darse por analfabetismo), a veces pueden venir de la mano (teniendo dificultad para leer por tener mala visión). Y, aunque no sea así, al final hemos visto cómo la solución es la misma para ambos casos.
+
