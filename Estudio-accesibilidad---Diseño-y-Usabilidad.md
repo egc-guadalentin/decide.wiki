@@ -45,13 +45,9 @@ Ya que el problema al que se enfrenta este grupo es el color, hemos encontrado p
 
 
 
-## Herramientas de prueba 
-
-Hay muchas herramientas para simular diferentes tipos de ceguera al color con las que puedes comprobar si la página es accesible para todos los usuarios antes de publicarla. 
-
-Una de esas herramientas es Color Oracle, una aplicación que simula las formas más graves del daltonismo. Se trata de un simulador de daltonismo gratuito para Windows, Mac y Linux. A través de un filtro de color, independientemente del software utilizado, elimina las conjeturas al diseñar para personas con daltonismo al mostrar en tiempo real lo que verán las personas con estos problemas de visión. 
-
-También se puede utilizar Photoshop o Illustrator para probar un diseño web. Podemos encontrar filtros que simulan Protanopía y Deuteranopia en menú Ver> Ajuste de prueba> Ceguera de los colores. Estas alternativas pueden ser de mucha utilidad, pero a diferencia de Color Oracle, son de pago. 
-
-Por otro lado, WhoCanUse es una herramienta web gratuita que ayuda a comprender cómo el contraste de color puede afectar a personas con diferentes condiciones visuales. Una vez indicas en la plataforma los colores que quieres probar, automáticamente señala si es una combinación óptima para ser percibida por aquellas personas con daltonismo, teniendo en cuenta el ratio de contraste y los grados de WCAG. 
+### Herramientas de ayuda
+Finalmente, podemos comprobar que nuestra página es accesible para daltónico usando alguna de las siguientes herramientas
+* **Color Oracle** una aplicación que simula las formas más graves del daltonismo. Se trata de un simulador de daltonismo gratuito para Windows, Mac y Linux. A través de un filtro de color, independientemente del software utilizado, elimina las conjeturas al diseñar para personas con daltonismo al mostrar en tiempo real lo que verán las personas con estos problemas de visión. 
+* **Photoshop o Illustrator** para probar un diseño web. Podemos encontrar filtros que simulan Protanopía y Deuteranopia en menú Ver> Ajuste de prueba> Ceguera de los colores. Estas alternativas pueden ser de mucha utilidad, pero a diferencia de Color Oracle, son de pago. 
+* **WhoCanUse** es una herramienta web gratuita que ayuda a comprender cómo el contraste de color puede afectar a personas con diferentes condiciones visuales. Una vez indicas en la plataforma los colores que quieres probar, automáticamente señala si es una combinación óptima para ser percibida por aquellas personas con daltonismo, teniendo en cuenta el ratio de contraste y los grados de WCAG. 
 
