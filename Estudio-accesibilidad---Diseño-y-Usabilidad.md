@@ -40,31 +40,10 @@ Cabe destacar que en la mayoría de caso de daltonismo, el mayor problema es dis
 Ya que el problema al que se enfrenta este grupo es el color, hemos encontrado pautas a seguir para hacer las webs más accesibles para ellos:
 * **Usar nombres para referirse a los colores:** En el caso que sea importante distinguir un color en concreto (no solo distinguirlo de los demás colores), conviene incluir el nombre del color al lado del elemento con dicho color. Se deben utilizar los nombres reales de cada color acompañado de adjetivos si fuese necesario. 
 * **Evitar incluir colores en las instrucciones de la página:** A veces, destacamos el texto en algún color para decir que es un campo requerido, para distinguir entre tipos de datos, o para destacar alguna palabra por encima de otras. Debemos evitar crear formularios con estas características ya que puede llevar a la confusión. En su lugar, se pueden mostrar referencias positivas o negativas (checks o cruces, por ejemplo).
-* **Evitar diseños con bajo contraste:** La elección de un diseño de bajo contraste puede significar que los clientes daltónicos no sean capaces de leer la información de la página, apreciar los detalles de las votaciones, o incluso dónde encontrar el enlace para enviar un formulario.  
+* **Evitar diseños con bajo contraste:** La elección de un diseño de bajo contraste puede significar que los clientes daltónicos no sean capaces de leer la información de la página, apreciar los detalles de las votaciones, o incluso dónde encontrar el enlace para enviar un formulario. Para lograr un contraste efectivo se puede seguir la guía Web Content Accessibility Guidelines (WCAG): [acceso a la guía](https://www.w3.org/WAI/GL/WCAG20/)
 
-Lograr un contraste efectivo es fácil si se sigue la guía Web Content Accessibility Guidelines (WCAG). Hay tres niveles según la WCAG 2.0:  
 
-1.Bajo 
 
-2.Doble-A (AA): requiere un ratio de contraste del 4.5 o superior 
-
-3.Triple A (AAA): requiere un ratio de contraste del 7 o superior 
-
-### 5) Rojos y verdes son indistinguibles a menudo 
-
-Excepto en el caso de que sea indispensable para trasmitir la información, esto no es un problema. Bajo estas circunstancias se tendrá que cambiar la imagen o se tendrá que incorporar de forma adicional otra manera de obtener la misma información. A menudo la forma más adecuada de hacer esto es dar una explicación en el texto mismo.  
-
-Si el problema viene de otros colores, se tendrá en cuenta lo mismo mencionado anteriormente. 
-
-## Implementación
-
-A la hora de diseñar una página web para daltónicos, se puede recurrir al uso de iconos que, al ser incluidos en el diseño de la web, ayuden al usuario a distinguir qué color es el que se está utilizando y de esta manera pueda ver las diferencias en las diferentes secciones de la página Web. Para esto se pueden utilizar los iconos de Color ADD*, sistema gráfico creado por la organización CUDO (Color Universal Design Organization) que propone colores que pueden ser utilizados para construir figuras y presentaciones que son amigables con la gente daltónica. 
-
-*Tiene el inconveniente de que la persona daltónica tiene que aprenderse previamente a qué color pertenece cada icono para poder identificarlo. Está bien la idea pero quizás no sea factible utilizarlo. 
-
-Para el diseño de nuestra interfaz, se deberá tener en cuenta la usabilidad para el usuario por encima de todo. Actualmente se propone que el usuario, al ingresar en la página, pueda cambiar el diseño de la misma para que se ajuste a sus necesidades y sin que este cambio afecte al contenido de la página ni a la información que se está mostrando. 
-
-La recuperación y mostrado de información relevante, es vital para el usuario ya que puede marcar la diferencia entre entender el contenido mostrado o no. Es muy importante no depender de ningún color para informar o mostrar algún botón de acción. Asimismo, se debe tener especial cuidado con el uso de botones con fondos con bajo contraste, como se comentó con anterioridad en la documentación. 
 
 ## Herramientas de prueba 
 
