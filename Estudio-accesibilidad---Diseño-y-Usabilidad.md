@@ -65,7 +65,8 @@ Aunque estos problemas, en general, no tienen nada que ver uno con otro (los pro
 ### Accesibilidad general para personas con problemas de visión y/o dificultad para leer
 Existen páginas webs especializadas en las pautas de accesibilidad en este tipo de casos, por ejemplo [World Wide Web Consortium (W3C)](https://www.w3.org/TR/WCAG20/) que proporciona una guía sobre la accesibilidad de los sitios de la web para las personas con discapacidad visual. Las técnicas que proporcionan podemos encontrarlas en la [web](https://www.w3.org/WAI/WCAG21/Techniques/). En concreto, nos centraremos en ARIA (Accesible Rich Internet Aplications) que son un conjunto de abributos que definen las formas de hacer que el contenido web sea más accesible para las personas con discapacidades. Muchos de estos widges, se encuentran ya integrados en HTML5 que facilitan su uso.
 
-En resumen, W3C nos da estas pautas a seguir:
+En resumen, W3C nos dice que nuestra página debe ser:
+
 **Perceptible**
 * Debemos proveer texto alternativo a contenido no textual. Por ejemplo en las imágenes el atributo alt. Esto permite que las personas con discapacidad visual puedan entender el contenido de la web si utilizan un TTS.
 * Proporcionar subtítulos u otras alternativas para multimedia.
@@ -73,7 +74,6 @@ En resumen, W3C nos da estas pautas a seguir:
 * Facilitar a los usuarios el ver y escuchar el contenido.
 
 **Operable**
-* Proporcionar acceso desde el teclado y otros dispositivos.
 * Proveer a los usuarios suficiente tiempo para leer el contenido.
 
 **Entendible**
@@ -85,7 +85,8 @@ En resumen, W3C nos da estas pautas a seguir:
 
 ### Accesibilidad en nuestra web para personas con problemas de visión y/o dificultad para leer:
 
-Nuestros objetivos son los siguientes
+Tras estudiar las posibilidades de la web Decide y sus puntos flojos, nuestros objetivos son los siguientes
 * Que el tamaño de la letra no sea un problema para estas personas.
 * Permitir que los lectores de pantalla comprendan la aplicación web.
+
 
