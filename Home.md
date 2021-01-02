@@ -4,7 +4,7 @@ Welcome to the decide-full-guadalentín wiki!
 
 - Pagina principal del **módulo de votaciones**: [votings](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones)
 
-- Pagina principal del **módulo de diseño**: [design](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Dise%C3%B1o-y-Usabilidad)
+- Pagina principal del **módulo de diseño y usabilidad**: [design](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Dise%C3%B1o-y-Usabilidad)
 
 - Página principal del **módulo de postprocesado**: [postproc](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado)
 
