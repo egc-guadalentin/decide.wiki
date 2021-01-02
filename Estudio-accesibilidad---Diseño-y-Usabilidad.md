@@ -36,14 +36,21 @@ El daltonismo es una alteración de origen genético que afecta a la capacidad d
 De estos 3 tipos, el más común es la Deuteranopía, afectando a casi un 8% de la población. 
 Cabe destacar que en la mayoría de caso de daltonismo, el mayor problema es distinguir los colores **verdes y rojos**.
 
-### Accesibilidad para daltónicos
+### Accesibilidad general para daltónicos
 Ya que el problema al que se enfrenta este grupo es el color, hemos encontrado pautas a seguir para hacer las webs más accesibles para ellos:
 * **Usar nombres para referirse a los colores:** En el caso que sea importante distinguir un color en concreto (no solo distinguirlo de los demás colores), conviene incluir el nombre del color al lado del elemento con dicho color. Se deben utilizar los nombres reales de cada color acompañado de adjetivos si fuese necesario. 
 * **Evitar incluir colores en las instrucciones de la página:** A veces, destacamos el texto en algún color para decir que es un campo requerido, para distinguir entre tipos de datos, o para destacar alguna palabra por encima de otras. Debemos evitar crear formularios con estas características ya que puede llevar a la confusión. En su lugar, se pueden mostrar referencias positivas o negativas (checks o cruces, por ejemplo).
 * **Evitar diseños con bajo contraste:** La elección de un diseño de bajo contraste puede significar que los clientes daltónicos no sean capaces de leer la información de la página, apreciar los detalles de las votaciones, o incluso dónde encontrar el enlace para enviar un formulario. Para lograr un contraste efectivo se puede seguir la guía Web Content Accessibility Guidelines (WCAG): [acceso a la guía](https://www.w3.org/WAI/GL/WCAG20/)
 
-
-
+### Accesibilidad para daltónicos en nuestra web
+En nuestro caso, seguiremos la pauta de **evitar diseños con bajo contraste**. 
+En cuanto a usar nombres para referirse a los colores, el subsistema de diseño y usabilidad ha decidido no tenerlo en cuenta: pues, en la web Decide, los colores sólo son importantes en la visualización de las gráficas (y de esta parte se encarga el subsistema de visualización, no quieren que nuestro subsistema cambie su diseño).
+Y sobre evitar incluir colores en las instrucciones de la página, Decide por defecto no los usa (por tanto, no tenemos nada que cambiar ahí).
+* Para **evitar diseños de bajo contraste**, hemos investigado sobre los colores que mejor se adaptan a la visión de los daltónicos en las webs: verdes y rosas llamativos. Como son colores que no nos parecen cómodos para la vista de una persona sin daltonismo, hemos decidido solucionar esto creando dos estilos. Para implementar esto, hemos decidido hacerlo de la siguiente forma:
+- Añadir un atributo al usuario en el que se guarde si es daltónico o no.
+- Crear una hoja de estilo C.css adaptado para las personas daltónicas.
+- Crear una hoja de estilo N.css pensada para resultar más atractiva para personas sin daltonismo.
+- Depende del usuario que se registre, llamar a una hoja de estilo u otra, en función del atributo de daltonismo.
 
 ### Herramientas de ayuda
 Finalmente, podemos comprobar que nuestra página es accesible para daltónico usando alguna de las siguientes herramientas
