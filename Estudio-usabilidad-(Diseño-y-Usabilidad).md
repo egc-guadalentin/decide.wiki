@@ -17,7 +17,7 @@ Aquí se muestra una lista de las pautas generales que se pueden seguir para inc
 * Facilitar la interactuación. También es muy importante que el usuario pueda hacer muchas cosas de forma fácil e intuitiva: desplegar menús, descargar información, ampliar fotos o gráficos, etc.
 * Simplificar y sintetizar. Toda información superflua debe eliminarse o reducirse al máximo. Para esto hay una regla básica: “todo lo que no es necesario sobra”.
 
-# Ventajas de incrementar la usabilidad en nuestra web
+## Ventajas de incrementar la usabilidad
 Tener en cuenta la usabilidad a la hora de diseñar, desarrollar y optimizar un sitio web aporta una serie de beneficios, entre los que destacan:
 * Mejorar la experiencia y satisfacción de los visitantes.
 * Lograr una mayor comunicación y feedback con el usuario.
