@@ -12,6 +12,7 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 * [Acta 23/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-23-11-2020-Postprocesado)
 * [Acta 18/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-18-12-2020-Postprocesado)
 * [Acta 24/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-24-12-2020-Postprocesado)
+* [Acta 24/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-28-12-2020-Postprocesado)
 
 ## Gestión de la configuración del repositorio
 
