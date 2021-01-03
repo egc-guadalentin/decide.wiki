@@ -1,6 +1,6 @@
 ## ACTA 2020-04
 
-**Fecha: 18/12/2020 - Duración: 25 minutos**
+**Fecha: 24/12/2020 - Duración: 25 minutos**
 
 ### Asistentes:
 
