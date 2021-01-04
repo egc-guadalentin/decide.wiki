@@ -1,6 +1,7 @@
 Wiki del equipo de desarrollo del diseño y usabilidad.
 
 ## Documentación del proyecto
+* [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-proyecto-(Usabilidad-y-Dise%C3%B1o))
 * [Estudio de la accesibilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-accesibilidad-(Dise%C3%B1o-y-Usabilidad))
 * [Estudio de la usabilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-usabilidad-(Dise%C3%B1o-y-Usabilidad))
 
