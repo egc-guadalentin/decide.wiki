@@ -24,14 +24,10 @@
 
 ## Indicadores del proyecto
 
-{|class="wikitable col1cen col2cen center" style="width:300px" 
-|-
-||Fila 1, columna 1
-||Fila 1, columna 2
-|-
-||Fila 2, columna 1
-||Fila 2, columna 2 
-|}
+| Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
