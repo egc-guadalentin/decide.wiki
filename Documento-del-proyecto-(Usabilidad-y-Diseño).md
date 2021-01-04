@@ -15,7 +15,7 @@
 * [Romero Romo, Moisés](https://github.com/moiromrom)
 * [Sánchez León, Sergio](https://github.com/sersanleo)
 
-Enlaces de interés:
+## Enlaces de interés:
 
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
 * [Sistema desplegado]()
