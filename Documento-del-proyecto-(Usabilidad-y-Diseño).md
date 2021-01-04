@@ -41,12 +41,14 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipo son los siguientes:
 
-* Decide-Full-Guadalentin-Cabina: breve descripción de la integración
+* Decide-Full-Guadalentin-Votacion: implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones.
 * Decide-Full-Guadalentin-Postprocesado: breve descripción de la integración
-* Decide-Full-Guadalentin-Visualizacion: breve descripción de la integración
-* Decide-Full-Guadalentin-Votacion: breve descripción de la integración
+* Decide-Full-Guadalentin-Cabina: crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la vista "home" creada por nuestro equipo.
+* Decide-Full-Guadalentin-Visualizacion: muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la vista "home" creada por nuestro equipo.
+
+En cuanto a la integración de los miembros del equipo, hemos estado todos en comunicación a través de la herramienta slack. Además, se ha seleccionado a un coordinador de cada grupo para participar en una o dos reuniones a la semana con el resto de coordinadores para ponernos al día y facilitar la integración entre todos.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
