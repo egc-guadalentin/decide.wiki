@@ -26,12 +26,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | XX  | YY  | ZZ  | 6  | Descripción breve  |
-| [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | XX  | YY  | ZZ  | 4  | Descripción breve  |
-| [Marín Serrano, María](https://github.com/Seelenfur)  | HH  | XX  | YY  | ZZ  | 8  | Descripción breve  |
-| [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | XX  | YY  | ZZ  | 4  | Descripción breve  |
-| [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | ZZ  | 4  | Descripción breve  |
-| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | 7  | * **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, y mostrarle una interfaz dependiendo de este atributo * **Editar vista home** añadiendo el contenido, botones y enlaces necesarios  |
+| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | XX  | YY  | ZZ  | 6  | **Editar css actual** y **Editar css para daltónicos** según los estudios de accesibilidad  |
+| [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | XX  | YY  | ZZ  | 4  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
+| [Marín Serrano, María](https://github.com/Seelenfur)  | HH  | XX  | YY  | ZZ  | 8  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web e **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web  |
+| [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | XX  | YY  | ZZ  | 4  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector  |
+| [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | ZZ  | 4  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión  |
+| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | 7  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
