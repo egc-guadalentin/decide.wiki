@@ -43,10 +43,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Integración con otros equipos
 Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipo son los siguientes:
 
-* Decide-Full-Guadalentin-Votacion: implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones.
-* Decide-Full-Guadalentin-Postprocesado: breve descripción de la integración
-* Decide-Full-Guadalentin-Cabina: crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la vista "home" creada por nuestro equipo.
-* Decide-Full-Guadalentin-Visualizacion: muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la vista "home" creada por nuestro equipo.
+* [Decide-Full-Guadalentin-Votacion](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones): implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones.
+* [Decide-Full-Guadalentin-Postprocesado](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado): breve descripción de la integración
+* [Decide-Full-Guadalentin-Cabina](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n): crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la vista "home" creada por nuestro equipo.
+* [Decide-Full-Guadalentin-Visualizacion](): muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la vista "home" creada por nuestro equipo.
 
 En cuanto a la integración de los miembros del equipo, hemos estado todos en comunicación a través de la herramienta slack. Además, se ha seleccionado a un coordinador de cada grupo para participar en una o dos reuniones a la semana con el resto de coordinadores para ponernos al día y facilitar la integración entre todos.
 
