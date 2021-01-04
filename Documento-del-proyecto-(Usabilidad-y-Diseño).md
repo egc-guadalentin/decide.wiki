@@ -33,6 +33,10 @@
 | [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | ZZ  | 4  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión  |
 | [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | 7  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
 
+#### Herramientas usadas para medir los indicadores:
+* **Github** para medir la cantidad de aportaciones al código y las tareas de cada miembro del equipo.
+* **Clockify** para medir el tiempo empleado en cada tarea y en total por cada miembro del equipo.
+
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
 * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
@@ -48,7 +52,12 @@ Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sac
 * [Decide-Full-Guadalentin-Cabina](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n): crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la vista "home" creada por nuestro equipo.
 * [Decide-Full-Guadalentin-Visualizacion](): muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la vista "home" creada por nuestro equipo.
 
-En cuanto a la integración de los miembros del equipo, hemos estado todos en comunicación a través de la herramienta slack. Además, se ha seleccionado a un coordinador de cada grupo para participar en una o dos reuniones a la semana con el resto de coordinadores para ponernos al día y facilitar la integración entre todos.
+En cuanto a la integración de los miembros del equipo, hemos estado todos en comunicación. Para hacer más ameno esta comunicación, cada equipo ha elegido a uno de ellos como coordinador, para reunirse con el resto de coordinadores de una a dos veces a la semana para facilitar la integración y estar todos al día del avance de cada equipo.
+
+#### Herramientas usadas para la integración:
+* **Slack** para la comunicación entre todos los miembros del equipo.
+* **Discord** para las reuniones entre coordinadores y las reuniones de nuestro equipo.
+* **Whatsapp** para comunicación mas urgente o fluida entre coordinadores y entre los miembros de nuestro equipo.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
