@@ -24,10 +24,14 @@
 
 ## Indicadores del proyecto
 
-| Primer encabezado | Segundo encabezado |
-| ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | XX  | YY  | ZZ  | II  | Descripción breve  |
+| [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | XX  | YY  | ZZ  | II  | Descripción breve  |
+| [Marín Serrano, María](https://github.com/Seelenfur)  | HH  | XX  | YY  | ZZ  | II  | Descripción breve  |
+| [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | XX  | YY  | ZZ  | II  | Descripción breve  |
+| [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | ZZ  | II  | Descripción breve  |
+| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | II  | Descripción breve  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
