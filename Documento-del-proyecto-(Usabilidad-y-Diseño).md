@@ -31,7 +31,7 @@
 | [Marín Serrano, María](https://github.com/Seelenfur)  | HH  | XX  | YY  | ZZ  | 8  | Descripción breve  |
 | [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | XX  | YY  | ZZ  | 4  | Descripción breve  |
 | [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | ZZ  | 4  | Descripción breve  |
-| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | 7  | Descripción breve  |
+| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | 7  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, y mostrarle una interfaz dependiendo de este atributo **Editar vista home** añadiendo el contenido, botones y enlaces necesarios  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
