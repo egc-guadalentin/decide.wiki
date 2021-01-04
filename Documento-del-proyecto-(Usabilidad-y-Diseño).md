@@ -24,12 +24,29 @@
 
 ## Indicadores del proyecto
 
+{|class="wikitable col1cen col2cen center" style="width:300px" 
+|-
+||Fila 1, columna 1
+||Fila 1, columna 2
+|-
+||Fila 2, columna 1
+||Fila 2, columna 2 
+|}
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+* Test: solo contar los test realizados por el equipo nuevos
+* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
+* Decide-Full-Guadalentin-Cabina: breve descripción de la integración
+* Decide-Full-Guadalentin-Postprocesado: breve descripción de la integración
+* Decide-Full-Guadalentin-Visualizacion: breve descripción de la integración
+* Decide-Full-Guadalentin-Votacion: breve descripción de la integración
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
