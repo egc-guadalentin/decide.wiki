@@ -8,22 +8,15 @@
 
 ## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
 
-[Díaz Fernández, Marta]()
-
-[Ferández González, Marco Antonio]()
-
-[Marín Serrano, María]()
-
-[Parras Moreno, Alberto]()
-
-[Romero Romo, Moisés]()
-
-[Sánchez León, Sergio]()
+* [Díaz Fernández, Marta]()
+* [Ferández González, Marco Antonio]()
+* [Marín Serrano, María]()
+* [Parras Moreno, Alberto]()
+* [Romero Romo, Moisés]()
+* [Sánchez León, Sergio]()
 
 Enlaces de interés:
 
-[Repositorio de código]()
-
-[Sistema desplegado]()
-
-Cualquier otro enlace de interés
+* [Repositorio de código]()
+* [Sistema desplegado]()
+* Cualquier otro enlace de interés
