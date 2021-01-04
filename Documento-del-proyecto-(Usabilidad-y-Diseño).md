@@ -22,9 +22,9 @@
 
 ### Resumen ejecutivo (800 palabras aproximadamente)
 
-### Indicadores del proyecto
+## Indicadores del proyecto
 
-### Integración con otros equipos
+## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
 * Nombre-del-equipo: breve descripción de la integración
