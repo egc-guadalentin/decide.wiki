@@ -45,7 +45,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * **Clockify** para medir el tiempo empleado en cada tarea y en total por cada miembro del equipo.
 
 ### Integración con otros equipos
-Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipo son los siguientes:
+Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipos son los siguientes:
 
 * [Decide-Full-Guadalentin-Votacion](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones): implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones.
 * [Decide-Full-Guadalentin-Postprocesado](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado): breve descripción de la integración
@@ -57,12 +57,12 @@ En cuanto a la integración de los miembros del equipo, hemos estado todos en co
 #### Herramientas usadas para la integración:
 * **Slack** para la comunicación entre todos los miembros del equipo.
 * **Discord** para las reuniones entre coordinadores y las reuniones de nuestro equipo.
-* **Whatsapp** para comunicación mas urgente o fluida entre coordinadores y entre los miembros de nuestro equipo.
+* **Whatsapp** para comunicación más urgente o fluida entre coordinadores y entre los miembros de nuestro equipo.
 * **Github** para la integración del código entre equipos.
 
 #### Lecciones aprendidas:
-* Es muy complicado integrar el trabajo de 30 personas, sobretodo cuando trabajan en grupos independientes en los que cada uno busca su propio beneficio.
-* Para que un trabajo de integración funcione, todos los miembros deben cooperar y estar de acuerdo. Es importante buscar el bien común para que el el resultado final sea bueno.
+* Es muy complicado integrar el trabajo de 30 personas, sobre todo cuando trabajan en grupos independientes en los que cada uno busca su propio beneficio.
+* Para que un trabajo de integración funcione, todos los miembros deben cooperar y estar de acuerdo. Es importante buscar el bien común para que el resultado final sea bueno.
 * Es muy importante tener claro qué va a hacer cada equipo desde el primer momento para que no se pisen las tareas.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
