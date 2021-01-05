@@ -68,6 +68,38 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miembros del equipo. Algunos miembros han optado por una instalación de Ubuntu directamente en el disco duro, mientras otros miembros han usado Ubuntu desde una máquina virtual. A continuación se detallan ambos entornos de desarrollo:
+
+### Instalación de Ubuntu
+
+#### Herramientas usadas para este entorno de desarrollo
+* [Iso de Ubuntu 20.04](https://ubuntu.com/download/desktop)
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Sistema Decide](https://github.com/EGCETSII/decide)
+
+#### Pasos a seguir
+1. Preparar una partición en nuestro disco duro para la instalación de un nuevo sistema operativo.
+2. Descargar el ISO de Ubuntu (versión 20.04 o superior).
+3. Instalar Ubuntu en la parición preparada del disco duro, a través de un CD o un USB.
+4. Descargar todas las actualizaciones a través de la terminal para evitar conflictos (sudo apt get update, sudo apt get upgrade).
+5. Descargar e instalar Visual Studio Code.
+6. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
+
+### Ubuntu en Máquina Virtual
+
+#### Herramientas usadas para este entorno de desarrollo
+* [Virtual Box 6.0](https://www.virtualbox.org/wiki/Downloads)
+* [Iso de Ubuntu 20.04](https://ubuntu.com/download/desktop)
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Sistema Decide](https://github.com/EGCETSII/decide)
+
+#### Pasos a seguir
+1. Descargar e instalar Virtual Box (versión 6.0 o superior).
+2. Descargar el ISO de Ubuntu (versión 20.04 o superior).
+3. Crear una nueva máquina virtual en Virtual Box con el ISO de Ubuntu descargado anteriormente.
+4. Descargar todas las actualizaciones a través de la terminal para evitar conflictos (sudo apt get update, sudo apt get upgrade).
+5. Descargar e instalar Visual Studio Code.
+6. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
