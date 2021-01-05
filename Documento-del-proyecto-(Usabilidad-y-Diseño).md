@@ -60,6 +60,11 @@ En cuanto a la integración de los miembros del equipo, hemos estado todos en co
 * **Whatsapp** para comunicación mas urgente o fluida entre coordinadores y entre los miembros de nuestro equipo.
 * **Github** para la integración del código entre equipos.
 
+#### Lecciones aprendidas:
+* Es muy complicado integrar el trabajo de 30 personas, sobretodo cuando trabajan en grupos independientes en los que cada uno busca su propio beneficio.
+* Para que un trabajo de integración funcione, todos los miembros deben cooperar y estar de acuerdo. Es importante buscar el bien común para que el el resultado final sea bueno.
+* Es muy importante tener claro qué va a hacer cada equipo desde el primer momento para que no se pisen las tareas.
+
 ## Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
@@ -73,12 +78,12 @@ Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miem
 
 ### Instalación de Ubuntu
 
-#### Herramientas usadas para este entorno de desarrollo
+#### Herramientas usadas para este entorno de desarrollo:
 * [Iso de Ubuntu 20.04](https://ubuntu.com/download/desktop)
 * [Visual Studio Code](https://code.visualstudio.com/download)
 * [Sistema Decide](https://github.com/EGCETSII/decide)
 
-#### Pasos a seguir
+#### Pasos a seguir:
 1. Preparar una partición en nuestro disco duro para la instalación de un nuevo sistema operativo.
 2. Descargar el ISO de Ubuntu (versión 20.04 o superior).
 3. Instalar Ubuntu en la parición preparada del disco duro, a través de un CD o un USB.
@@ -88,13 +93,13 @@ Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miem
 
 ### Ubuntu en Máquina Virtual
 
-#### Herramientas usadas para este entorno de desarrollo
+#### Herramientas usadas para este entorno de desarrollo:
 * [Virtual Box 6.0](https://www.virtualbox.org/wiki/Downloads)
 * [Iso de Ubuntu 20.04](https://ubuntu.com/download/desktop)
 * [Visual Studio Code](https://code.visualstudio.com/download)
 * [Sistema Decide](https://github.com/EGCETSII/decide)
 
-#### Pasos a seguir
+#### Pasos a seguir:
 1. Descargar e instalar Virtual Box (versión 6.0 o superior).
 2. Descargar el ISO de Ubuntu (versión 20.04 o superior).
 3. Crear una nueva máquina virtual en Virtual Box con el ISO de Ubuntu descargado anteriormente.
@@ -127,8 +132,16 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
 * Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
+
+#### Herramientas usadas:
+* [Travis](https://travis-ci.com/)
+* [Codacy](https://www.codacy.com/)
+
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+
+#### Indicadores de calidad:  (MIRAR EN APUNTES DE IISSI/PSG)
+* Bad Smells:
+
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
