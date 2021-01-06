@@ -10,3 +10,4 @@ Welcome to the decide-full-guadalentín wiki!
 
 Documentación del equipo egc-guadalentin:
 - Plantilla para la [Gestión de Incidencias](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.)
+- Documentación para la [Gestión de Incidencias](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-incidencias.)
