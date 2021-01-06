@@ -1,4 +1,4 @@
-# Gestión del código fuente
+# Gestión del código fuente (Postprocesado)
 La tecnología de gestión de repositorios que se usará para el seguimiento y control del código será Git, y el repositorio se alojará en GitHub **([Decide Guadalentin](https://github.com/egc-guadalentin/decide))**. Este repositorio contendrá el proyecto sobre el que trabajaremos todos los grupos. <br>
 <br>
 El proceso que seguiremos para la gestión de las ramas será GitFlow adaptado a las particularidades del proyecto. Contaremos con cinco tipos de ramas, la rama **master**, la rama **develop**, las ramas de funcionalidad (**feature**), las ramas de parches (**hotfix**) y las ramas de versionado (**release**). A nivel de proyecto se comparte la gestión de las ramas **master** y **develop**, mientras que la gestión del resto de ramas será específicas de nuestro módulo (**postprocesado**):
