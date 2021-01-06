@@ -48,7 +48,14 @@ Más concretamente, los cambios que hemos realizado en total para incrementar la
 * Añadir vista home
 
 ## Diseñar mockups
-INSERTAR IMAGEN MOCKUPS
+![](https://postimg.cc/Hck2b4XK)
+
+Mockup menú
+
+
+![](https://postimg.cc/68BG76db)
+
+Mockup index
 
 ## Añadir un logotipo y cambiar el menú
 Hemos decidido crear un logotipo para hacer al usuario más familiar con nuestra plataforma, así cuando lo vea sabrá automáticamente que se refiere a la web Decide. Además, este logotipo se añadirá arriba de la web (en el menú) y al hacerle click llevará al usuario a la vista home, así podrá acceder fácilmente a esta vista desde cualquier otra.
