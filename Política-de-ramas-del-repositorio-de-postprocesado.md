@@ -4,13 +4,13 @@ Nuestra rama principal, que tomaremos como rama master/release es la rama **post
 
 ### Resumen
 
-- Rama master/release : **postprocesado**
+- Rama release : **postprocesado-x.x.x** (identificador de versión)
 
 - Rama develop : **postprocesado-dev**
 
 - Rama tareas implementación : **postprocesado-###** (ID de la issue asociada a la tarea)
   
-- Rama hotfix : **postprocesado-hotfix-###** (ID de la issue asociada al hotfix)
+- Rama hotfix : **postprocesado-hotfix-###-x.x.x** (ID de la issue asociada al hotfix, identificador de versión)
 
 - Rama incidencias de otros equipos: **postprocesado-\<nombre equipo solicitante\>-###** (ID de la issue asociada a la incidencia)
 
