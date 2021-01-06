@@ -53,7 +53,7 @@ Más concretamente, los cambios que hemos realizado en total para incrementar la
 Mockup menú
 
 
-![](https://postimg.cc/68BG76db)
+![](https://i.postimg.cc/nhDKPCMx/Whats-App-Image-2021-01-06-at-23-42-42.jpg)
 
 Mockup index
 
