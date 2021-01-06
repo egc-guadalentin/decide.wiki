@@ -79,6 +79,9 @@ Versión 3 logo
 
 Versión 4 logo
 
+Finalmente, nos decidimos por la primera versión del logo. 
+En la web este logo se muestra blanco, pues está sobre un fondo azul y el color blanco hace que sea más visible.
+
 
 ## Añadir ventanas emergentes
 Lo ideal es añadir las emergentes al finalizar un formulario importante en el sistema de tipo “confirm”. El tipo confirm no es más que una ventana emergente con dos opciones, una de cancelar que nos dejaría en la misma situación de donde estábamos, permitiéndonos modificar el formulario o la acción si así lo desea el usuario; Y la otra opción sería la de confirmar para que la acción que quiere hacer el usuario se lleve a cabo correctamente. Está nueva función es muy útil por si el usuario ha cometido algún error a la hora de rellenar un formulario o simplemente no esta de acuerdo con realizar alguna acción y se echa atrás.
