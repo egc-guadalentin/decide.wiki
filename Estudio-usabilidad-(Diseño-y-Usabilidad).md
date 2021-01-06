@@ -55,6 +55,7 @@ Hemos decidido crear un logotipo para hacer al usuario más familiar con nuestra
 Para diseñar este logotipo hemos tenido en cuenta la finalidad de la web: realizar votaciones y participar en ellas desde cualquier parte del mundo.
 Por esto, hemos querido que el logotipo refleje esa finalidad, fusionando un sobre (forma tradicional de votar) con una casilla de selección de un formulario web (para indicar que la votación es online).
 
+![Boceto logo](https://i.postimg.cc/sMF63M1b/d20d52ee-b6cd-4c5e-8007-e9e24efc5f75.jpg)
 [url=https://postimg.cc/sMF63M1b][img]https://i.postimg.cc/sMF63M1b/d20d52ee-b6cd-4c5e-8007-e9e24efc5f75.jpg[/img][/url]
 
 [url=https://postimg.cc/nXvdrnDr][img]https://i.postimg.cc/nXvdrnDr/Dcide-logo01.png[/img][/url]
