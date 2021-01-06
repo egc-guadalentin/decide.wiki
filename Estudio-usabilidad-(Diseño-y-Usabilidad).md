@@ -48,7 +48,7 @@ Más concretamente, los cambios que hemos realizado en total para incrementar la
 * Añadir vista home
 
 ## Diseñar mockups
-![](https://postimg.cc/Hck2b4XK)
+![](https://i.postimg.cc/63dmJM39/1.png)
 
 Mockup menú
 
