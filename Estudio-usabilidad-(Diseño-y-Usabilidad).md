@@ -54,7 +54,16 @@ INSERTAR IMAGEN MOCKUPS
 Hemos decidido crear un logotipo para hacer al usuario más familiar con nuestra plataforma, así cuando lo vea sabrá automáticamente que se refiere a la web Decide. Además, este logotipo se añadirá arriba de la web (en el menú) y al hacerle click llevará al usuario a la vista home, así podrá acceder fácilmente a esta vista desde cualquier otra.
 Para diseñar este logotipo hemos tenido en cuenta la finalidad de la web: realizar votaciones y participar en ellas desde cualquier parte del mundo.
 Por esto, hemos querido que el logotipo refleje esa finalidad, fusionando un sobre (forma tradicional de votar) con una casilla de selección de un formulario web (para indicar que la votación es online).
-INSERTAR IMAGEN LOGOTIPO
+
+[url=https://postimg.cc/sMF63M1b][img]https://i.postimg.cc/sMF63M1b/d20d52ee-b6cd-4c5e-8007-e9e24efc5f75.jpg[/img][/url]
+
+[url=https://postimg.cc/nXvdrnDr][img]https://i.postimg.cc/nXvdrnDr/Dcide-logo01.png[/img][/url]
+
+[url=https://postimg.cc/zL70wpp1][img]https://i.postimg.cc/zL70wpp1/Dcide-logo02.png[/img][/url]
+
+[url=https://postimg.cc/5YtpsvkQ][img]https://i.postimg.cc/5YtpsvkQ/Dcide-logo03.png[/img][/url]
+
+[url=https://postimg.cc/jWtMJBHX][img]https://i.postimg.cc/jWtMJBHX/Dcide-logo04.png[/img][/url]
 
 ## Añadir ventanas emergentes
 Lo ideal es añadir las emergentes al finalizar un formulario importante en el sistema de tipo “confirm”. El tipo confirm no es más que una ventana emergente con dos opciones, una de cancelar que nos dejaría en la misma situación de donde estábamos, permitiéndonos modificar el formulario o la acción si así lo desea el usuario; Y la otra opción sería la de confirmar para que la acción que quiere hacer el usuario se lleve a cabo correctamente. Está nueva función es muy útil por si el usuario ha cometido algún error a la hora de rellenar un formulario o simplemente no esta de acuerdo con realizar alguna acción y se echa atrás.
