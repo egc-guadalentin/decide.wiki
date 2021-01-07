@@ -147,9 +147,8 @@ Este es el [enlace](https://www.travis-ci.com/github/egc-guadalentin/decide) al 
 * [Travis](https://travis-ci.com/)
 * [Codacy](https://www.codacy.com/)
 
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
-
 #### Indicadores de calidad:
+* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
 
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
