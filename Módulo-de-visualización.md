@@ -2,17 +2,9 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 
 ## Documentación
 
-* [Algoritmos de recuento de votos](Algoritmos-de-recuento-de-votos-postprocesado)
-* [Soporte a distintos tipos de votación](Soporte-a-distintos-tipos-de-votación-postprocesado)
-* [Paridad](Paridad-postprocesado)
-
 ## Actas de reunión
 
-* [Acta 04/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-04-11-2020-Postprocesado)
-* [Acta 23/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-23-11-2020-Postprocesado)
-* [Acta 18/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-18-12-2020-Postprocesado)
-* [Acta 24/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-24-12-2020-Postprocesado)
-* [Acta 28/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-28-12-2020-Postprocesado)
+* [Acta 14/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-14-12-2020-Visualización)
 
 ## Gestión de la configuración del repositorio
 
