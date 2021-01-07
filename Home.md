@@ -8,6 +8,8 @@ Welcome to the decide-full-guadalentín wiki!
 
 - Página principal del **módulo de postprocesado**: [postproc](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado)
 
+- Página principal del **módulo de visualización**: [visualizer](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Visualización)
+
 Documentación del equipo egc-guadalentin:
 - Plantilla para la [Gestión de Incidencias](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.)
 - Documentación para la [Gestión de Incidencias](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-incidencias.)
