@@ -1,4 +1,4 @@
-Wiki del equipo de desarrollo del subsistema de postprocesado.
+Wiki del equipo de desarrollo del subsistema de visualización.
 
 ## Documentación
 
