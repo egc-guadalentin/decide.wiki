@@ -30,7 +30,7 @@ Tener en cuenta la usabilidad a la hora de diseñar, desarrollar y optimizar un 
 
 
 # Usabilidad en nuestra web
-Lo primero que hacemos es realizar un **estudio de las vistas** de la página web, así nos familiarizamos con ella y empezamos a ver qué cambios podemos aplicar para incrementar la usabilidad. Tras este estudio, revisamos las pautas mencionadas anteriormente con respecto a la usabilidad y estudiamos cuáles implementar y cómo:
+Lo primero que hacemos es realizar un [**estudio de las vistas**](https://docs.google.com/document/d/1xeRfTbwmZT9OVtkqTh18_Qm_ZQ4IE-8G/edit) de la página web, así nos familiarizamos con ella y empezamos a ver qué cambios podemos aplicar para incrementar la usabilidad. Tras este estudio, revisamos las pautas mencionadas anteriormente con respecto a la usabilidad y estudiamos cuáles implementar y cómo:
 * **Colocar menús de navegación en todas las páginas, ya que los usuarios no siempre entran por la home**: Añadir un logo en el menú que lleve al usuario a home
 * **Usar ventanas emergentes (pop-ups), pero no abusar de ellas**: Implementar ventanas emergentes en puntos claves que ayuden al usuario a orientarse.
 * **No abusar de las animaciones u otros elementos que puedan distraer al usuario**: Nuestra web no cuenta con animaciones ni son necesarias.
