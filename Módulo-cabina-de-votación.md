@@ -21,5 +21,6 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 ## Gestión de la configuración del repositorio
 
 * [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-cabina)
+* [Gestión de incidencias internas](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-incidencias-internas-de-cabina)
 
 
