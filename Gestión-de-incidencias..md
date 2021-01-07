@@ -14,7 +14,7 @@ A continuación, se detallan algunas tareas que han sido creadas siguiendo la es
 
 Tras recibir una incidencia, si al equipo no le queda claro el soporte que debe ofrecer, debe ponerse en contacto con el otro subsistema mediante una llamada en el canal de Discord de Decide Guadalentín. A continuación, ambos subsistemas acordarían los detalles de la incidencia y propuestas de resolución. Para resolver la incidencia, el equipo deberá crear una rama con el nombre de la incidencia o abreviatura de la misma. Tras haber resuelto la incidencia, el equipo que la registró revisará que cumple con la petición solicitada.
 
-También pueden darse incidencias en el ámbito interno, es decir, en cada subgrupo encargado de un módulo. En este caso, el tratamiento de incidencias se realiza de la misma forma: el integrante del equipo que estime necesario la creación de la incidencia debe generar una tarea siguiendo la plantilla de y se la asignará al compañero que estime oportuno (es favorable que se trate del encargado o que haya trabajado en la funcionalidad en cuestión).
+También pueden darse incidencias en el ámbito interno, es decir, en cada subgrupo encargado de un módulo. En este caso, el tratamiento de incidencias se realiza de la misma forma: el integrante del equipo que estime necesario la creación de la incidencia debe generar una tarea siguiendo la plantilla presentada anteriormente y se la asignará al compañero que estime oportuno (es favorable que se trate del encargado o que haya trabajado en la funcionalidad en cuestión). El título de la tarea creada no debe incluir el nombre de ningún subsistema y existirán campos de la plantilla que sufran pequeñas modificaciones.
 
 Ejemplo de una tarea creada según el contenido de este documento:
 
