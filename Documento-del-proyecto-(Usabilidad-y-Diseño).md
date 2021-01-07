@@ -157,7 +157,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 #### Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 Para la gestión de liberaciones, despliegue y entregas hemos decidido coordinarnos la organización Full-Guadalentín completa y realizar un único despliegue de la aplicación en producción.
 
-##### Proceso definido para el despliegue
+#### Proceso definido para el despliegue
 El despliegue del sistema se hará de forma automática cuando en la rama _Master_ del repositorio se detecte algún cambio. 
 Para ello, haremos uso de herramientas de automatización de builds como 
 
