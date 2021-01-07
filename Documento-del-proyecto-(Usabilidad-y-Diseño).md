@@ -154,10 +154,26 @@ Este es el [enlace](https://www.travis-ci.com/github/egc-guadalentin/decide) al 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+#### Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+Para la gestión de liberaciones, despliegue y entregas hemos decidido coordinarnos la organización Full-Guadalentín completa y realizar un único despliegue de la aplicación en producción.
+
+##### Proceso definido para el despliegue
+El despliegue del sistema se hará de forma automática cuando en la rama _Master_ del repositorio se detecte algún cambio. 
+Para ello, haremos uso de herramientas de automatización de builds como 
+
+#### Herramientas
+Al hacer uso de **Travis-CI** para la integración contínua, este detectará cambios en la rama y desplegará el sistema en **Heroku** el cual se encargará de mantener el proyecto disponible para todo el mundo.
+
+#### Temporalidad
+Se generará una versión por cada entregable de la asignatura en el cual se pida desarrollo. El despliegue se realizará unos días antes de la fecha límite de entrega para disponer de tiempo suficiente en caso de que algo falle.
+
+#### Política de nombrado e identificación de los entregables
+La política de versionado seguirá la siguiente estructura:
+
+  **X.Y**
+
+#### Proceso definido para las entregas
+
 
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
