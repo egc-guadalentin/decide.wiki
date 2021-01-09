@@ -7,7 +7,7 @@ Lo primero que debemos hacer cuando llegue la solicitud de cambio será hablar c
 ## Preparación del entorno de trabajo
 Lo siguiente será crearnos una rama en la que subiremos los cambios relativos a la implementación de la tarea. Esta rama se creará a partir de la rama **develop** del módulo correspondiente y será nombrada con la convención definida en la **[documentación del proyecto](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#usage-model-gesti%C3%B3n-de-ramas-gu%C3%ADa-para-hacer-commit-y-restricciones)**. 
 ## Implementación de la funcionalidad
-Cuando ya tengamos la rama en local nos dispondremos a implementar el cambio en la funcionalidad. El cambio tendrá que hacerse en el archivo views.py del módulo de postprocesado. El método sobre el que se realizará el cambio será proportional_representation(). Donde tendremos que incluir un if() para que cuando el tipo de recuento sea Saint Lagüe, los votos se dividan por 1.4 antes de empezar a repatirlos. 
+Cuando ya tengamos la rama en local nos dispondremos a implementar el cambio en la funcionalidad. El cambio tendrá que hacerse en el archivo views.py del módulo de postprocesado. El método sobre el que se realizará el cambio será proportional_representation(). Donde tendremos que incluir un if() para que cuando el tipo de recuento sea Sainte-Lagüe, los votos se dividan por 1.4 antes de empezar a repatirlos. 
 ```
 for i in range(0, len(options)):
     quotient = 1.4 if type == "SAINTE_LAGUE" else 1      #Se usa un cociente de 1.4 si en Saint Lagüe
