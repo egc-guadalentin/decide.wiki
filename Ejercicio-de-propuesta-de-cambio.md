@@ -18,3 +18,4 @@ Una vez tenemos el cambio implementado debemos poner la tarea del tablón en **r
 ## Preparación de la versión
 A continuación tendremos, que crear la rama **release** en la cual terminaremos de preparar el cambio para incorporarlo a producción. En este caso al ser un cambio sencillo no tendremos nada más que hacer, por lo que cuando esté todo listo incorporaremos la rama a **develop** si finalmente se ha hecho algún otro cambio y posteriormente a **master**. Finalmente, crearemos un **tag** con la nueva versión.
 ## Despliegue
+Si hemos hecho todo correctamente y los test han pasado en la herramienta de integración continua, esta detectará automáticamente los cambios realizados y se desplegará el sistema en el servidor.
