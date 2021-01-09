@@ -3,7 +3,7 @@ El cambio que se propone es modificar la implementación existente del tipo de r
 ## Asignación de la tarea
 Lo primero que debemos hacer cuando llegue la solicitud de cambio será hablar con el coordinador para comunicar que nos vamos a asignar la tarea, y posteriormente asignárnosla desde el **[tablón de GitHub](https://github.com/egc-guadalentin/decide/projects/6)** o esperar a que él nos la asigne, según lo que nos diga. Después de esto tendremos que pasar la tarea a En Curso y entonces nos pondremos a trabajar en ella.
 ## Preparación del entorno de trabajo
-Lo siguiente será crearnos una rama en la que subiremos los cambios relativos a la implementación de la tarea. Esta rama se creará a partir de la rama develop del módulo correspondiente y será nombrada con la convención definida en la documentación del proyecto.
+Lo siguiente será crearnos una rama en la que subiremos los cambios relativos a la implementación de la tarea. Esta rama se creará a partir de la rama **develop** del módulo correspondiente y será nombrada con la convención definida en la **[documentación del proyecto](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#usage-model-gesti%C3%B3n-de-ramas-gu%C3%ADa-para-hacer-commit-y-restricciones)**.
 ## Implementación de la funcionalidad
 ## Preparación de la versión
 ## Despliegue
