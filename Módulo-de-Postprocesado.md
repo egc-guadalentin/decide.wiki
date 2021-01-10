@@ -6,6 +6,7 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 * [Soporte a distintos tipos de votación](Soporte-a-distintos-tipos-de-votación-postprocesado)
 * [Paridad](Paridad-postprocesado)
 * [Descripción del sistema](Descripción-del-sistema)
+* [Conclusiones y trabajo futuro](Conclusiones-y-trabajo-futuro)
 
 
 ## Actas de reunión
