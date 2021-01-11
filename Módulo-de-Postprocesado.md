@@ -20,3 +20,6 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 ## Gestión de la configuración del repositorio
 
 * [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-postprocesado)
+
+## Documentación
+- Ejercicio de propuesta de cambio módulo postprocesado [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio)
