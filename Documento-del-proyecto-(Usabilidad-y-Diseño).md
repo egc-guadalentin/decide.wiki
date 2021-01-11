@@ -108,19 +108,56 @@ Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miem
 6. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
+La gestión de incidencia se administra a través de tareas de GitHub. 
+Las incidencias se generan cuando un equipo encuentra un error, un problema dentro de la documentación o necesita soporte de otro subsistema. La creación de las mismas se realizará siguiendo la [Plantilla de incidencias](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.). 
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+La plantilla define la estructura de la incidencia, que consiste en la descripción del problema, la explicación de cómo replicar el problema, las necesidades del subsistema que generó la incidencia y su consecuente propuesta de mejora. Asimismo, las incidencias deben ser asignadas al coordinador del subsistema y todos los elementos de las incidencias se deberán definir a través de las etiquetas generadas en el proyecto.
 
-Cuando una incidencia esté relacionada con un commit, señalar el commit dentro de la propia incidencia y viceversa.
+A continuación, se detallan algunas tareas que han sido creadas siguiendo la estructura antes mencionada
+ 
+- Incidencia registrada desde el subsistema votaciones al subsistema cabina ([Issue 87](https://github.com/egc-guadalentin/decide/issues/87))
+- Incidencia registrada desde el subsistema visualización al subsistema votaciones ([Issue 147](https://github.com/egc-guadalentin/decide/issues/147))
+- Incidencia registrada desde el subsistema postprocesado al subsistema visualización ([Issue 146](https://github.com/egc-guadalentin/decide/issues/146))
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
 
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+Tras recibir una incidencia, si al equipo no le queda claro el soporte que debe ofrecer, debe ponerse en contacto con el otro subsistema mediante una llamada en el canal de Discord de Decide Guadalentín. A continuación, ambos subsistemas acordarían los detalles de la incidencia y propuestas de resolución. Para resolver la incidencia, el equipo deberá crear una rama con el nombre de la incidencia o abreviatura de la misma. Tras haber resuelto la incidencia, el equipo que la registró revisará que cumple con la petición solicitada.
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
+### Plantilla de incidencia
+
+#### Título: 
+
+Soporte a [nombre de funcionalidad] (subsistema origen -> subsistema destino)
+
+#### Cuerpo: 
+
+**Descripción del problema**
+
+Ejemplo: Al implementar la funcionalidad [nombre de la funcionalidad], nos hemos dado cuenta de la necesidad de x cosas de este subsistema.
+Ejemplo: Al solicitar la visualización de los resultados de una votación de orden de preferencia, los resultados obtenidos no son los esperados debido a y cosas.
+
+**Especificación del problema (opcional, siempre que se pueda visualizar un error)**
+
+Ejemplo: Enumeración de los pasos a seguir para comprender el problema propuesto.
+1. Creas una votación de múltiple opción.
+2. Realizas varios votos.
+3. Ejecutas el recuento de la votación.
+4. Visualizas los resultados y todos son cero.
+
+**Necesidades del subsistema**
+
+Ejemplo: Se espera recibir una fecha de fin de la votación, para realizar un filtrado por ese atributo y mostrar a los usuarios las votaciones dentro de un rango.
+
+**Propuestas de mejora**
+
+Ejemplo: Tras analizar las alternativas, creemos que es necesario añadir un atributo de fecha de fin de la votación y que sea obligatorio al crearla.
+
+#### Asignado a:
+
+Todas las incidencias se le asignarán al coordinador del subsistema destino.
+
+#### Etiquetas:
+
+Será necesario añadir una etiqueta de prioridad (alta, media o baja), otra de estado (abierta o cerrada) y por último una de tipo (documentación, incremento funcional, resolución de errores o informativa).
 
 ## Gestión del código fuente (1.500 palabras aproximadamente)
 ### Usage Model: Gestión de ramas, guía para hacer commit y restricciones
