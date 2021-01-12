@@ -209,12 +209,12 @@ Este es el [enlace](https://www.travis-ci.com/github/egc-guadalentin/decide) al 
 
 #### Indicadores de calidad:
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
-* *Cobertura*: 
-* *Código no usado*:
-* *Complejidad*:
-* *Duplicación*:
-* *Seguridad*: 
-* *Code Style*:
+* **Cobertura**: Porcentaje de líneas de código cubiertas por los test
+* **Código no usado**: Líneas de código que se han implementado pero que no se usan ni se llaman en ningún sitio
+* **Complejidad**: Porcentajde archivos complejos
+* **Duplicación**: Porcentajde archivos duplicados
+* **Seguridad**: Total de archivos con posible código no seguro, por ejemplo: contraseñas fáciles de adivinar, código generado pseudoaleatoriamente que puede dar problema al codificar, etc
+* **Code Style**: Declaraciones de código que varían de la forma estándar
 
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
