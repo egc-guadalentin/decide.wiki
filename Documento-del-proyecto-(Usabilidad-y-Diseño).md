@@ -74,7 +74,8 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 ## Entorno de desarrollo (800 palabras aproximadamente) - 259 palabras actuales
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
-Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miembros del equipo. Algunos miembros han optado por una instalación de Ubuntu directamente en el disco duro, mientras otros miembros han usado Ubuntu desde una máquina virtual. A continuación se detallan ambos entornos de desarrollo:
+Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miembros del equipo. Algunos miembros han optado por una instalación de Ubuntu directamente en el disco duro, mientras otros miembros han usado Ubuntu desde una máquina virtual. En este último caso, la mayoria de los miembros del equipo han trabajado solamente desde la máquina virtual. Sin embargo, otros miembros han conectado el Ubunto de la máquina virtual con el sistema operativo original de su ordenador (Windows) para poder editar los archivos desde Windows y desplegar también ahí la plataforma.
+A continuación se detallan ambos entornos de desarrollo:
 
 ### Instalación de Ubuntu
 
@@ -106,6 +107,30 @@ Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miem
 4. Descargar todas las actualizaciones a través de la terminal para evitar conflictos (sudo apt get update, sudo apt get upgrade).
 5. Descargar e instalar Visual Studio Code.
 6. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
+
+### Ubuntu en Máquina Virtual con Putty
+
+#### Herramientas usadas para este entorno de desarrollo:
+* [Virtual Box 6.0](https://www.virtualbox.org/wiki/Downloads)
+* [Iso de Ubuntu 20.04](https://ubuntu.com/download/desktop)
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Sistema Decide](https://github.com/EGCETSII/decide)
+* [PuTTY](https://www.putty.org/)
+
+#### Pasos a seguir:
+1. Descargar e instalar Virtual Box (versión 6.0 o superior).
+2. Descargar el ISO de Ubuntu (versión 20.04 o superior).
+3. Crear una nueva máquina virtual en Virtual Box con el ISO de Ubuntu descargado anteriormente.
+4. Descargar e instalar PuTTY como cliente SSH para conectar Windows con el Ubuntu de nuestra máquina virtual.
+5. Abrir la configuración de puertos de la máquina virtual.
+6. Para PuTTY (SSH) se escribe 22 en el puerto de la máquina virtual y 2223 en el anfitrión (Windows). Para el despliegue, se escribe 8000 en el puerto de la máquina virtual y del anfitrión.
+7. Abrir la configuración de PuTTY.
+8. Indicar en host: localhost Port: 2223.
+9. Introducir los datos pedidos del usuario.
+10. Abrir Ubuntu en la máquina virtual.
+11. Descargar todas las actualizaciones a través de la terminal para evitar conflictos (sudo apt get update, sudo apt get upgrade).
+12. Descargar e instalar Visual Studio Code.
+13. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
 La gestión de incidencia se administra a través de tareas de GitHub. 
