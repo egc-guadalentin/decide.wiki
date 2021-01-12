@@ -7,6 +7,7 @@
 | [Raposo Díaz, Jorge](https://github.com/jorrapdia) | 67 | 15 | 569 | 10 | 8 | Este miembro del equipo ha incluido el recuento de igualdad y el recuento Droop al módulo de postprocesado, y ha realizado refactorización de código. Ha realizado la descripción del sistema y las conclusiones y trabajo futuro de la documentación |
 | [Ruiz-Mateos Ruiz de Lacanal, José Manuel](https://github.com/Pruizma) | 45 | [1](https://github.com/egc-guadalentin/decide/commits/develop?author=pruizma)* | 46* | 1* | 4 | Este miembro del equipo ha incluido el recuento de Hare al módulo de postprocesado. Ha realizado el entorno de desarrollo de la documentación |
 | [Sánchez Baleyrón, Daniel](https://github.com/danimilles) | 68 | [13](https://github.com/egc-guadalentin/decide/commits/develop?author=danimilles)* | 491 | 9 | 9 | Este miembro del equipo ha incluido el recuento Borda y el recuento Sainte-Laguë al módulo de postprocesado, y ha realizado refactorización de código. Ha realizado la gestión del código fuente y el ejercicio de propuesta de cambio de la documentación  |
+| **TOTAL** |  | | | | |
 
 ### Integración con otros equipos
 Este grupo forma parte del proyecto decide-full-guadalentín, del cual forman parte otros cuatro equipos. A continuación, se explicará la integración realizada con estos grupos:
