@@ -16,5 +16,5 @@
 
 ### Resumen de reuniones
 
-* Total de reuniones:
-* Actas de reuniones
+* Total de reuniones: 9
+* [Actas de reuniones](https://github.com/egc-guadalentin/decide/wiki/Actas-de-reuni%C3%B3n-%22cabina%22)
