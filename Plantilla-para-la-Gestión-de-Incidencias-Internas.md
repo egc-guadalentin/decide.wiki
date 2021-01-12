@@ -2,7 +2,7 @@
 
 ### Título: 
 
-**Task ###**: Resumen de la funcionalidad, corrección o prueba a implementar(siendo ### un identificador de la tarea en el tablero Kanban).
+**Task i###**: Resumen de la funcionalidad, corrección,prueba a implementar o documento a redactar(siendo i el identificador del tipo de tarea que se trata [Ver política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-votaciones) y ### un identificador de la tarea en el tablero Kanban).
 ### Cuerpo: 
 
 **Descripción de la incidencia**
