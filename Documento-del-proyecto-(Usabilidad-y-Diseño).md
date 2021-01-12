@@ -9,10 +9,10 @@
 
 * [Díaz Fernández, Marta](https://github.com/mardiafer13)
 * [Ferández González, Marco Antonio](https://github.com/marfergon23)
-* [Marín Serrano, María](https://github.com/Seelenfur)
+* [Marín Serrano, María](https://github.com/Seelenfur) 9
 * [Parras Moreno, Alberto](https://github.com/albparmor2)
 * [Romero Romo, Moisés](https://github.com/moiromrom)
-* [Sánchez León, Sergio](https://github.com/sersanleo)
+* [Sánchez León, Sergio](https://github.com/sersanleo) 10
 
 ## Enlaces de interés:
 
