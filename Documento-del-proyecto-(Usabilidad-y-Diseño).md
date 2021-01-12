@@ -209,12 +209,14 @@ Este es el [enlace](https://www.travis-ci.com/github/egc-guadalentin/decide) al 
 
 #### Indicadores de calidad:
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
-* **Cobertura**: Porcentaje de líneas de código cubiertas por los test
+* **Cobertura**: Porcentaje de líneas de código cubiertas por los test realizados
 * **Código no usado**: Líneas de código que se han implementado pero que no se usan ni se llaman en ningún sitio
-* **Complejidad**: Porcentajde archivos complejos
-* **Duplicación**: Porcentajde archivos duplicados
+* **Complejidad**: Porcentaje de archivos con complejidad ciclomática. Codacy calcula esta complejidad analizando los bucles y el coste computacional del código
+* **Duplicación**: Porcentaje de archivos duplicados en el código: archivos que tienen la misma funcionalidad y es innecesario mantener ambos.
 * **Seguridad**: Total de archivos con posible código no seguro, por ejemplo: contraseñas fáciles de adivinar, código generado pseudoaleatoriamente que puede dar problema al codificar, etc
 * **Code Style**: Declaraciones de código que varían de la forma estándar
+* **Issue**: Cambios como problemas, mejoras o fallos que se detectan al analizar el código y se deben solucionar. Codacy cuenta los issues añadidos a cada commit y los que ya existian y se han resuelto.
+
 
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
