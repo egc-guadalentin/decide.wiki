@@ -2,7 +2,7 @@
 
 ### Título: 
 
-Task ###: Resumen de la funcionalidad, corrección o prueba a implementar(siendo ### un identificador de la tarea en el tablero Kanban).
+**Task ###**: Resumen de la funcionalidad, corrección o prueba a implementar(siendo ### un identificador de la tarea en el tablero Kanban).
 ### Cuerpo: 
 
 **Descripción de la incidencia**
