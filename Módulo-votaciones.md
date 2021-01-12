@@ -10,6 +10,7 @@ Wiki del equipo de desarrollo del subsistema de votaciones.
 * [Acta 28/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-28-12-2020-Votaciones)
 * [Acta 02/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-02-01-2021-Votaciones)
 * [Acta 06/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-06-01-2021-Votaciones)
+* [Acta 11/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-11-01-2021-Votaciones)
 
 ## Gestión de la configuración del repositorio
 
