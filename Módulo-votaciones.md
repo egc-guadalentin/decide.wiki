@@ -12,7 +12,7 @@ Wiki del equipo de desarrollo del subsistema de votaciones.
 ## Gestión de la configuración del repositorio
 
 * [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-votaciones)
-* [Plantilla para la Gestión de Incidencias Internas](https://github.com/egc-guadalentin/decide/wiki/Plantilla para la Gestión de Incidencias Internas)
+* [Plantilla para la Gestión de Incidencias Internas](https://github.com/egc-guadalentin/decide/wiki/Plantilla%20para%20la%20Gestión%20de%20Incidencias%20Internas)
 
 
 ## Gestión de pruebas del proyecto
