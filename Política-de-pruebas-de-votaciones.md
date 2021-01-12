@@ -4,10 +4,10 @@ Para la creación y ejecución de pruebas de cada una de las funcionalidades imp
 
 Para cada **funcionalidad implementada**, entendiendo como funcionalidad implementada cualquier cambio que influya en el funcionamiento de la aplicación, ya sea agregando una nueva función a esta, añadiendo un cambio visual notable o introduciendo un ajuste de un error en el código fuente que cambie por completo una funcionalidad ya implementada. Las pruebas a introducir serán:
 
-- Un **caso positivo** y un **caso negativo** en pruebas unitarias por cada funcionalidad.
-- Un **caso positivo** y un **caso negativo** en pruebas de modelo por cada funcionalidad.
-- Un **caso positivo** y un **caso negativo** en pruebas APIs por cada funcionalidad.
-- Un **caso positivo** y un **caso negativo** en pruebas navegación por cada funcionalidad(en caso de ser posible).
+- **Mínimo** un **caso positivo** y un **caso negativo** en pruebas unitarias por cada funcionalidad.
+- **Mínimo** un **caso positivo** y un **caso negativo** en pruebas de modelo por cada funcionalidad.
+- **Mínimo** un **caso positivo** y un **caso negativo** en pruebas APIs por cada funcionalidad.
+- **Mínimo** un **caso positivo** y un **caso negativo** en pruebas navegación por cada funcionalidad(en caso de ser posible).
 
 ### Creación de ramas para realizar las pruebas
 
