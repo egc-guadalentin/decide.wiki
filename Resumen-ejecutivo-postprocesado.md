@@ -10,7 +10,7 @@
 
 ### Integración con otros equipos
 Este grupo forma parte del proyecto decide-full-guadalentín, del cual forman parte otros cuatro equipos. A continuación, se explicará la integración realizada con estos grupos:
-* decide-full.guadalentín-cabina
+* decide-full-guadalentín-cabina
 * decide-full-guadalentín-usabilidad
 * decide-full-guadalentín-visualización
 * decide-full-guadalentín-votaciones
