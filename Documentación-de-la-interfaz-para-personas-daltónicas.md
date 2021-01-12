@@ -1,5 +1,3 @@
-# DOCUMENTACIÓN EGC – CABINA VOTACIÓN DALTONISMO 
-
 ## Tareas a realizar  
 
 1) Estudiar alternativas existentes en el mercado sobre cómo se construyen páginas web para personas daltónicas y documentarlo 
