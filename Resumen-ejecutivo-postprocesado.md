@@ -4,6 +4,13 @@
 | -----------------------------------------|:-----:|:-------:|:----------------:|:----:|:------:|------------|
 | García de la Poza, Raúl | 25 | [1](https://github.com/egc-guadalentin/decide/commits/develop?author=raugarde)* | * | * | 3 | |
 | Fernández de la Rosa, José Ramón | 70 | [28](https://github.com/egc-guadalentin/decide/commits/develop?author=josferde5)* | * | * | 8 | |
-| Raposo Díaz, Jorge                       | 62    | | 491 | 10 | 8 | |
+| Raposo Díaz, Jorge                       | 67    | 15 | 491 | 10 | 8 | |
 | Ruiz-Mateos Ruiz de Lacanal, José Manuel | 45    | [1](https://github.com/egc-guadalentin/decide/commits/develop?author=pruizma)* | * | * | 4 | |
-| Sánchez Baleyrón, Daniel                 | 63    | [4](https://github.com/egc-guadalentin/decide/commits/develop?author=danimilles)* | * | * | 9 | |
+| Sánchez Baleyrón, Daniel                 | 68    | [4](https://github.com/egc-guadalentin/decide/commits/develop?author=danimilles)* | * | * | 9 | |
+
+### Integración con otros equipos
+Este grupo forma parte del proyecto decide-full-guadalentín, del cual forman parte otros cuatro equipos. A continuación, se explicará la integración realizada con estos grupos:
+* decide-full.guadalentín-cabina
+* decide-full-guadalentín-usabilidad
+* decide-full-guadalentín-visualización
+* decide-full-guadalentín-votaciones
