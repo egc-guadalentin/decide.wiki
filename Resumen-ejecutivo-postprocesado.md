@@ -1,4 +1,11 @@
 ## Resumen ejecutivo
+Nuestro equipo usó como base para las propuestas de mejora el [documento publicado en el repositorio](https://github.com/EGCETSII/decide/blob/master/doc/issues.md#post-procesado) con las posibles tareas a desarrollar. En un principio se propusieron todos los cambios incluidos para nuestro módulo en el documento, pero una vez inmersos en el proceso de desarrollo nos dimos cuenta que estos cambios eran insuficientes para llegar a la métricas mínimas exigidas en la asignatura, por lo que añadimos nuevas funcionalidades. A continuación se detallan brevemente los incrementos introducidos.
+* **Recuento de votaciones por orden de preferencia.**
+* **Recuento de votaciones con múltiples preguntas.**
+* **Recuento igualitario.**
+* **Recuento Borda.**
+* **Recuentos proporcionales de resto mayor.**
+* **Recuentos proporcionales de promedio mayor.**
 ### Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
@@ -8,6 +15,10 @@
 | [Ruiz-Mateos Ruiz de Lacanal, José Manuel](https://github.com/Pruizma) | 45* | [1](https://github.com/egc-guadalentin/decide/commits/develop?author=pruizma)* | 46* | 1* | 4 | Este miembro del equipo ha incluido el recuento de Hare al módulo de postprocesado. Ha realizado el entorno de desarrollo de la documentación |
 | [Sánchez Baleyrón, Daniel](https://github.com/danimilles) | 68 | [13](https://github.com/egc-guadalentin/decide/commits/develop?author=danimilles)* | 491 | 9 | 9 | Este miembro del equipo ha incluido el recuento Borda y el recuento Sainte-Laguë al módulo de postprocesado, y ha realizado refactorización de código. Ha realizado la gestión del código fuente y el ejercicio de propuesta de cambio de la documentación  |
 | **TOTAL** | 290* | 64* | 1545* | 28 | 32 | |
+
+#### Evidencias de las métricas
+
+#### Herramientas usadas para la medición de las métricas
 
 ### Integración con otros equipos
 Este grupo forma parte del proyecto decide-full-guadalentín, del cual forman parte otros cuatro equipos.  A continuación, se explicará la integración realizada con estos grupos:
