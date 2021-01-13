@@ -10,7 +10,7 @@
 | **TOTAL** | 290* | 64* | 1545* | 28 | 32 | |
 
 ### Integración con otros equipos
-Este grupo forma parte del proyecto decide-full-guadalentín, del cual forman parte otros cuatro equipos. A continuación, se explicará la integración realizada con estos grupos:
+Este grupo forma parte del proyecto decide-full-guadalentín, del cual forman parte otros cuatro equipos.  A continuación, se explicará la integración realizada con estos grupos:
 * decide-full-guadalentín-cabina:
 * decide-full-guadalentín-usabilidad:
 * decide-full-guadalentín-visualización: Los cambios realizados en el JSON que nos envía el módulo de votaciones también afectan al módulo de visualización, ya que el JSON que nuestro módulo les manda tiene la misma estructura. Por tanto, el módulo de visualización ha tenido que cambiar parte de su documentación para poder hacer uso de los datos que les envía nuestro módulo. También hemos tenido que adaptar nuestro módulo para aportarles algunos datos que nos han pedido ([#146](https://github.com/egc-guadalentin/decide/issues/146)).
