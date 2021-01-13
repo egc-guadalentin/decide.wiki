@@ -11,3 +11,7 @@ Para cada incidencia, se detalla una descripción del problema, las necesidades 
 La herramienta usada para la publicación y gestión de incidencias es GitHub, a través de su funcionalidad para crear proyectos con tableros Kanban, como puede observarse en la siguiente imagen.
 
 <img src="https://i.imgur.com/e8qftet.png" title="Tablero Kanban" />
+
+Las incidencias no contemplan únicamente incrementos funcionales y resolución de errores; también pueden crearse para tareas de documentación y desarrollo de pruebas.
+
+### Preparación del entorno de trabajo e implementación de la incidencia
