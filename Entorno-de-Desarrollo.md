@@ -1,8 +1,16 @@
-Pagina en proceso de Creación
 
-# Gestión del código fuente
-## Herramienta de gestión de repositorio
-La tecnología de gestión de repositorios que se usará para el seguimiento y control del código será **[Git](https://git-scm.com/)**, y el repositorio se alojará en **[GitHub](https://github.com/)** **([Decide Guadalentin](https://github.com/egc-guadalentin/decide))**. Este repositorio contendrá el proyecto sobre el que trabajaremos todos los grupos. <br>
+# Entorno de Desarrollo
+El entorno de desarrollo utilizado para el progreso exitoso del proceso software puede variar según la opción que haya utilizado cada miembro del grupo. Principalmente se recomienda el uso de Linux como sistema operativo debido a que tiene soporte de docker, pero teniendo en cuenta que la mayoría del equipo no dispone del sistema operativo se abren dos opciones igual de válidas, por una parte la instalación de una máquina virtual desplegada en VirtualBox y la otra, Windows Subsystem for Linux (WSL), es una capa de compatibilidad desarrollada por Microsoft para correr ejecutables de Linux.
+A continuación, se expondrán los pasos para la correcta instalación, teniendo en cuenta los subsistemas necesarios para tener el entorno de desarrollo totalmente operativo.
+
+## VirtualVox
+Para empezar expondremos un manual de configuración del entorno en virtualbox con el objetivo de tener una máquina virtual de Ubuntu 20.4 Server desplegada. También expondremos la instalación del subsistema de PuTTY en el sistema anfitrión para interactuar con la máquina virtual de manera más ágil. 
+    Los prerrequisitos para poder empezar son:
+* Tener **[VirtualBox](https://www.virtualbox.org/wiki/Downloads)** instalado en el equipo. Se precisa la versión 6.0 o superior.
+* Tener una imagen del sistema operativo **[Ubuntu 20.04 Server](https://ubuntu.com/download/server)**. Se requiere un archivo .iso que está disponible en la tercera opción del link.
+* Instalar **[PuTTY 0.74](https://www.putty.org/)**.
+
+<br>
 ## Usage Model: Gestión de ramas, guía para hacer commit y restricciones
 El proceso que seguiremos para la gestión de las ramas será **[GitFlow](https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow)** adaptado a las particularidades del proyecto. Contaremos con cinco tipos de ramas, la rama **master**, la rama **develop**, las ramas de funcionalidad (**feature**), las ramas de parches (**hotfix**) y las ramas de versionado (**release**). A nivel de proyecto se comparte la gestión de las ramas **master** y **develop**, mientras que la gestión del resto de ramas será específica de nuestro módulo (**postprocesado**):
 * La rama **[master](https://github.com/egc-guadalentin/decide/tree/master)** contendrá las versiones estables del proyecto. Todo commit que hagamos a esta rama debe ser estable y estar listo para su despliegue y puesta en producción. Únicamente se subirán cambios a esta rama en los dos siguientes casos: En el lanzamiento de una nueva versión, en cuyo caso el commit realizado será resultado de la incorporación a **master** de la correspondiente rama **release**, o en caso de aplicar un parche que solucione una incidencia de producción, donde el commit resultará de la incorporación de una rama **hotfix**. Los commits a master solo los podrán hacer los coordinadores de los grupos, y tendrán que ser revisados por el resto de coordinadores para conseguir una aprobación unánime. De master se sacarán la rama **develop** común, y cuando se del caso, las **hotfix**.
