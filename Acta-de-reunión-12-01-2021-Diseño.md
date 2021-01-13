@@ -16,7 +16,7 @@
 
 **Desarrollo:**
 En esta reunión se ha realizado el reparto de las tareas de realización de la documentación, quedando así:
-Queda por documentar:
+
 * Descripción del sistema (1500 palabras) - MOISÉS Y MARTA
 * Visión global del proceso de desarrollo (1500 palabras) - ALBERTO Y MARCO
 * Entorno de desarrollo (extender un poco más) - MARÍA
