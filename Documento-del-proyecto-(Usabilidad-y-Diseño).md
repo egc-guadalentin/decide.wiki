@@ -48,7 +48,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipos son los siguientes:
 
 * [Decide-Full-Guadalentin-Votacion](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones): implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones.
-* [Decide-Full-Guadalentin-Postprocesado](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado): se han encargado de añadir distintos tipos de recuentos de votos en el _backend_.
+* [Decide-Full-Guadalentin-Postprocesado](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado): se han encargado de añadir distintos tipos de recuentos de votos en el backend.
 * [Decide-Full-Guadalentin-Cabina](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n): crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la vista "home" creada por nuestro equipo.
 * [Decide-Full-Guadalentin-Visualizacion](): muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la vista "home" creada por nuestro equipo.
 
@@ -214,26 +214,41 @@ Por último, se ha establecido como recomendación, aunque no como obligación e
 Si no se desea hacer uso de ningún cliente también puede usarse la **[consola](https://codigofacilito.com/articulos/commits-administrar-tu-repositorio)** de Git.
 
 ## Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
-
 Para implementar integración continua en el proyecto se han estudiado las diversas técnicas posibles que se podían implementar y las herramientas que se podían utilizar para ello.  
 
-Finalmente, se ha decidido implementar un sistema de integración continua que permitiera ejecutar el pipeline definido en el repositorio por cada push o pull a este, realizando una build que procesa todos los tests del proyecto y los ejecuta, y que ha sido **Travis-CI** y otro sistema de integración continua que permitiera realizar un análisis continuo de código y aportar datos acerca de distintos factores de calidad de los que dispone el proyecto, para lo cual se ha optado por implementar la herramienta **Codacy**.
+Finalmente, se ha decidido implementar un sistema de integración continua que permitiera ejecutar el pipeline definido en el repositorio por cada push o pull request a este, realizando una build que procesa todos los tests del proyecto y los ejecuta, y que ha sido **Travis-CI**; y otro sistema de integración continua que permitiera realizar un análisis continuo de código y aportar datos acerca de distintos factores de calidad de los que dispone el proyecto, para lo cual se ha optado por implementar la herramienta **Codacy**.
 
 Con ello, se han cubierto diferentes principios de la integración continua, cómo son mantener un repositorio único para todos los grupos, automatizar los builds o hacer que sean auto-testeables.
 
 Respecto a la herramienta Travis-CI, se ha configurado de forma que cada vez que se hace pull o push del repositorio se ejecuten las pruebas del proyecto, de forma que continuamente se esté comprobando si las pruebas funcionan correctamente. 
 
-Esta herramienta, tras terminar de ejecutar las pruebas, se ha configurado para que envíe a los coordinadores de la asignatura un correo electrónico indicando el estado que se ha obtenido en el build, ya sea satisfactorio o no. Además soporta la ejecución de pruebas con Selenium.
+Esta herramienta, tras terminar de ejecutar las pruebas, se ha configurado para que envíe a los coordinadores de cada grupo de la integración un correo electrónico indicando el estado que se ha obtenido en el build, ya sea satisfactorio o no. Además, soporta la ejecución de pruebas con Selenium.
 
 Este es el [enlace](https://www.travis-ci.com/github/egc-guadalentin/decide) al repositorio de la asignatura en la herramienta.
+
+En cuanto a Codacy, se ha habilitado la integración con el repositorio conjunto de todos los grupos. Se ha configurado para que el sistema analice de manera automática las ramas _master_ y _develop_, y las ramas equivalentes para cada subsistema. Además, se ha modificado la configuración acerca de la calidad del repositorio, concretamente la cobertura mínima de las pruebas: el valor requerido ha pasado de ser del 60% al 85%, para asegurar que el porcentaje de líneas de código probadas no disminuye del valor inicial del sistema previo a la modificación.
+
+Este es el [enlace](https://app.codacy.com/gh/egc-guadalentin/decide) al repositorio de la asignatura en la herramienta.
+
+También se ha llevado a cabo la integración de ambas herramientas, utilizando la Project API aportada por Codacy, y se ha modificado el README.md del proyecto para que muestre el estado de la integración aportado por Travis y Codacy.
+
+Además de las build de integración, es necesario llevar a cabo **builds privadas** antes de subir cambios al repositorio para comprobar que los cambios realizados funcionan bien y no interfieren con otros componentes de los subsistemas modificados, con el objetivo de evitar futuros _hotfixes_. En ningún caso se deberán subir cambios sin antes haber realizado una build, por muy inocuos que pudieran parecer. Se recomienda también que, una vez se realice un merge en la rama dev del subsistema, se descargue dicha rama y se vuelvan a realizar las comprobaciones pertinentes. Deberá realizarse obligatoriamente en caso de que al hacerlo aparezcan conflictos que hayan que resolver manualmente, o si el merge se realiza en la rama develop general. Esto se debe a que, por muy bien desarrolladas que estén las pruebas, la cobertura nunca será del 100%.
+
+Tras realizar el merge, aquellos que lo hayan llevado a cabo tendrán que verificar que tanto la build de Travis CI y el análisis de Codacy ha sido satisfactorio. En caso contrario, tendrán que observar qué metrica de Codacy no cumple con los requisitos de calidad o qué test/tests han fallado en la build de Travis.
+En caso de que el error provenga de Travis, se deberá analizar las causas del mismo, y bien:
+
+a)  abrir y resolver una incidencia, si el fallo de la(s) prueba(s) es causado por los cambios introducidos
+
+b)  derivar una incidencia al debido subsistema, si el fallo es causado por una mala construcción de los tests por parte de un subsistema distinto al nuestro 
+
+En caso de que el problema provenga de Codacy, se deberá identificar el causante del problema, y corregirlo (si no se trata de un falso positivo).
 
 #### Herramientas usadas:
 * [Travis](https://travis-ci.com/)
 * [Codacy](https://www.codacy.com/)
 
 #### Indicadores de calidad:
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+* Los indicadores de calidad de los builds utilizados.
 * **Cobertura**: Porcentaje de líneas de código cubiertas por los test realizados
 * **Código no usado**: Líneas de código que se han implementado pero que no se usan ni se llaman en ningún sitio
 * **Complejidad**: Porcentaje de archivos con complejidad ciclomática. Codacy calcula esta complejidad analizando los bucles y el coste computacional del código
