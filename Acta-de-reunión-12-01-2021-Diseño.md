@@ -1,4 +1,4 @@
-**Fecha: 12/01/2021 (17-00 - 17.40)**
+**Fecha: 12/01/2021 (17:00 - 17:40)**
 
 **Asistentes:**
 * Sergio Sánchez León
