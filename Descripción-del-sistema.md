@@ -99,10 +99,141 @@ El recuento *Borda* es un proceso electoral ideado en el año 1770 por el matem�
 Aplicado a nuestro sistema, el recuento *Borda* sólo se podrá efectuar sobre las preguntas del tipo orden de preferencia, puesto que es necesario para aplicar este recuento. Adicionalmente, el parámetro *n* será siempre igual al número de opciones de la pregunta, para simplificar el uso del recuento por parte del usuario. En la siguiente tabla se detalla el funcionamiento explicado anteriormente con un *n* igual a 5:
 
 |  Preferencia  |   Opción      | Fórmula | Puntaje |
-| ------------- |:-------------:| :------:| -------:|
+| :-----------: |:-------------:| :------:|:-------:|
 |      1º       |      A        |    n    |    5    |
 |      2º       |      B        |   n-1   |    4    |
 |      3º       |      C        |   n-2   |    3    |
 |      4º       |      D        |   n-3   |    2    |
 |      5º       |      E        |   n-4   |    1    |
+
+Habiendo explicado el funcionamiento del recuento, se pasa a mostrar su implementación:
+
+```python
+def borda(self, options):
+        out = []
+
+        if len(options) == 0:
+            raise(Exception('Bad request: There no options'))
+
+        for opt in options:
+            votes = 0
+            options_number = len(options)
+            for i in range(0, options_number):
+                votes += opt['votes'][i] * (options_number - i)
+            out.append({
+                **opt,
+                'postproc': votes,
+            })
+
+        out.sort(key=lambda x: -x['postproc'])
+        return out
+```
+
+El método *borda*, al ser de respuesta por preferencia, recibirá en el campo *votes* de cada opción de la pregunta una lista de tamaño igual al número de opciones, cuyo contenido tendrá como primer valor el número de veces que un votante ha elegido esa opción como su preferida, como segundo valor el número de veces que un votante la ha elegido como la segunda más preferida, y así sucesivamente.
+
+Analizando en detalle su funcionamiento, primero comprueba que las opciones de la pregunta no se encuentren vacías, ya que en tal caso no se podría realizar el recuento. Luego, calcula la *n*, la cual siempre será igual al número de opciones de la pregunta. Luego, calcula la puntuación total de cada opción mediante un bucle, en el que por cada una de las opciones se va acumulando su valor total aplicando el método del recuento *Borda*. Por último, se añade el resultado calculado al JSON y se ordena por la puntuación obtenida para enviarlo al módulo de *visualización*.
+
+### Recuento por Paridad
+
+El recuento por *paridad* ha sido implementado para que, en caso de ser elegido, se asegure que los votos de las personas de género masculino y los de las personas de género femenino valgan exactamente lo mismo. Este tipo de recuento puede ser muy útil para aquellas votaciones en las que sea muy importante que la representación de ambos géneros sea la misma, sin tener que limitar para ello la participación de ninguna persona en el caso probable de que el número de participantes de ambos géneros no sea el mismo.
+
+Para lograr su implementación, se ha incluido en el módulo *autenticación* el código necesario para que se guarde el género con el que se identifica cada usuario registrado en el sistema, lo cual permitirá relacionar el género de la persona que ha emitido el voto con la opción votada. La implementación del recuento es la siguiente:
+
+```python
+def equality(self, options):
+        out = []
+        n_women = 0
+        n_men = 0
+
+        if len(options) == 0:
+            raise(Exception('Bad request: There are no options'))
+
+        for opt in options:
+            n_women += opt['votes_fem']
+            n_men += opt['votes_masc']
+        
+        if n_men == 0 or n_women == 0:
+            for opt in options:
+                votes = opt['votes_fem'] + opt['votes_masc']
+                out.append({
+                    **opt,
+                    'postproc': votes,
+                })
+        else:
+            for opt in options:
+                if n_women > n_men:
+                    votes = opt['votes_masc'] + opt['votes_fem'] * (n_men / n_women)
+                else:
+                    votes = opt['votes_fem'] + opt['votes_masc'] * (n_women / n_men)
+
+                out.append({
+                    **opt,
+                    'postproc': round(votes),
+                })
+
+        out.sort(key=lambda x: -x['postproc'])
+
+        return out
+```
+
+Se ha implementado el recuento de manera que en cada opción de cada pregunta se recibe el número de votos masculinos y el número de votos femeninos que ha obtenido. Con estos datos se puede calcular el número total de participantes masculinos y femeninos de la votación, para hallar así la proporción que hay entre ellos. Luego, se reduce el valor de cada voto del género mayoritario en esa proporción calculada, igualando así el valor de los votos de ambos géneros. Matemáticamente sería de la forma:
+
+![Formula paridad](https://i.ibb.co/SvkyBBB/formula-paridad.png)
+
+Previamente a realizar este recuento, el método comprueba si la pregunta contiene opciones, pues de lo contrario no se podrá ejecutar. Otra cosa que comprueba es si alguno de los dos géneros no tiene representación alguna (0 votantes), lo cual sería desastroso, pues podría provocar divisiones entre 0. Si esto sucede, el método se encarga de no aplicar cociente, pues es imposible igualar los votos ya que el otro género no existe en la votación.
+
+Una vez realizado el recuento de cada opción, se añade el campo 'postproc' al JSON y se envía al módulo de *visualización*.
+
+### Recuento por métodos de promedios mayores: Sainte-Laguë y D'Hondt
+
+Los métodos de recuento *Sainte-Laguë* y *D’Hondt* son pertenecientes al método de promedios mayores, el cual es un conjunto de fórmulas electorales utilizadas para asignar escaños en sistemas de representación proporcional.
+
+Este método se caracteriza por dividir a través de distintos cocientes los totales de los votos obtenidos por las distintas opciones de la pregunta, produciéndose secuencias de cocientes decrecientes para cada opción a medida que se le van asignando escaños para finalmente asignárselos a los promedios que resulten más altos, es decir, se asignarán más escaños a las opciones que más votos hayan obtenido, las cuáles serán las que hayan resultado seguir teniendo un mayor número de votos que el resto tras las sucesivas divisiones de ellos entre el cociente empleado, cociente el cual irá siendo cada vez menor a medida que a la opción se le van asignando escaños.
+
+Este aumento del divisor del cociente se producirá solo si el número de escaños asignados a esa opción aumenta, por lo que permitirá a opciones que no han conseguido tantos votos y por tanto tantos escaños obtener también algunos. Los distintos cocientes a emplear son los que reciben el nombre de *Sainte-Laguë* o *D’Hondt*, manteniéndose el método del reparto de escaños inalterado entre ellos.
+
+El método o cociente de *Sainte-Laguë* debe su nombre al matemático francés André Sainte-Laguë. Este método resulta ser uno de los que consiguen una mayor proporcionalidad a la hora de asignar escaños. Esto es debido a que no se pueden asignar a las distintas opciones un número decimal de escaños, por lo que nunca se podrá alcanzar una proporcionalidad exacta. En consecuencia, se han ideado múltiples métodos para el reparto de escaños y ha resultado ser que Sainte-Laguë es uno de los más proporcionales. Este método es aplicado en Alemania, Noruega, Suecia y Dinamarca, entre otros países y su cociente es expresado de la siguiente manera:
+
+![Fórmula Sainte-Laguë](https://i.ibb.co/72p4jvM/sdsd.png)
+
+Por otro lado, el método o cociente *D’Hondt* fue creado por el jurista belga Victor d’Hondt en el año 1878. En contraposición con *Sainte-Laguë*, *D’Hondt* tiende a favorecer un poco más a las opciones con más votos, siendo así un poco menos proporcional. Como se comentó en la introducción, el sistema *D’Hondt* es empleado en multitud de países. La fórmula de su cociente es la siguiente:
+
+![Fórmula D'Hondt](https://i.ibb.co/n3SgJZw/dhondt.png)
+
+La implementación de estos métodos de recuento en decide se ha llevado a cabo de la siguiente manera:
+
+```python
+def proportional_representation(self, options, type):
+        out = []
+        votes = []
+        points_for_opt = []
+        multiplier = 2 if type == 'SAINTE_LAGUE' else 1
+        points = options[0]['points']
+        zero_votes = True
+
+        for i in range(0, len(options)):
+            votes.append(options[i]['votes'])
+            points_for_opt.append(0)
+            if zero_votes is True and options[i]['votes'] != 0:
+                zero_votes = False
+
+        if zero_votes is False:
+            for i in range(0, points):
+                max_index = votes.index(max(votes))
+                points_for_opt[max_index] += 1
+                votes[max_index] = options[max_index]['votes'] / (multiplier * points_for_opt[max_index] + 1)
+
+        for i in range(0, len(options)):
+            out.append({
+                **options[i],
+                'postproc': points_for_opt[i],
+            })
+
+        out.sort(key=lambda x: (-x['postproc'], -x['votes']))
+        return out
+```
+
+Puesto que ambos métodos se realizan de la misma manera y sus cocientes son tan parecidos, se ha optado por implementarlos ambos en el mismo método, con el fin de no generar código repetido. En este método, se comprueba qué tipo de recuento hay que aplicar, y en función de él se declara el valor de la variable ‘multiplier’, la cual será 2 en el caso de *Sainte-Laguë* y 1 en el caso de *D’Hondt*. Esta variable se encargará de adecuar el cociente al tipo de recuento en cuestión que haya que aplicarse. Luego, se comprueba que la pregunta contenga opciones, de lo contrario no se podría ejecutar el recuento.
+
+Una vez que todo está configurado y comprobado, se procede a realizar el algoritmo de recuento, el cual ejecuta el comportamiento del promedio mayor explicado anteriormente. Terminado el recuento, se añade el número de escaños correspondientes a cada opción al JSON y se envía al módulo de *visualización*.
 
