@@ -186,7 +186,7 @@ Una vez realizado el recuento de cada opción, se añade el campo 'postproc' al 
 
 ### Recuento por métodos de promedios mayores: Sainte-Laguë y D'Hondt
 
-Los métodos de recuento *Sainte-Laguë* y *D’Hondt* son pertenecientes al método de promedios mayores, el cual es un conjunto de fórmulas electorales utilizadas para asignar escaños en sistemas de representación proporcional.
+Los métodos de recuento *Sainte-Laguë* y *D’Hondt* son pertenecientes al *método de promedios mayores*, el cual es un conjunto de fórmulas electorales utilizadas para asignar escaños en sistemas de representación proporcional.
 
 Este método se caracteriza por dividir a través de distintos cocientes los totales de los votos obtenidos por las distintas opciones de la pregunta, produciéndose secuencias de cocientes decrecientes para cada opción a medida que se le van asignando escaños para finalmente asignárselos a los promedios que resulten más altos, es decir, se asignarán más escaños a las opciones que más votos hayan obtenido, las cuáles serán las que hayan resultado seguir teniendo un mayor número de votos que el resto tras las sucesivas divisiones de ellos entre el cociente empleado, cociente el cual irá siendo cada vez menor a medida que a la opción se le van asignando escaños.
 
@@ -237,3 +237,95 @@ Puesto que ambos métodos se realizan de la misma manera y sus cocientes son tan
 
 Una vez que todo está configurado y comprobado, se procede a realizar el algoritmo de recuento, el cual ejecuta el comportamiento del promedio mayor explicado anteriormente. Terminado el recuento, se añade el número de escaños correspondientes a cada opción al JSON y se envía al módulo de *visualización*.
 
+### Recuento por métodos del resto mayor: cocientes Hare, Droop e Imperiali
+
+Al igual que ocurre con los métodos de *Sainte-Laguë* y *D’Hondt*, los métodos *Hare*, *Droop* e *Imperiali* pertenecen a un conjunto de métodos, en este caso llamados de *resto mayor* o *métodos de cociente y residuo electoral*. Y de nuevo estamos frente a métodos que son un conjunto de fórmulas electorales utilizadas para asignar escaños en sistemas de representación proporcional.
+
+El *método del resto mayor* consiste en dividir el número de votos totales emitidos de la pregunta entre un cociente determinado (*Droop*, *Imperiali* o *Hare*), el cual representará el número de votos necesarios para obtener un escaño. El resultado de calcular este cociente para cada opción de la pregunta estará compuesto normalmente por una parte entera y un resto fraccional. Una vez que se tiene la parte entera y el resto, se le asigna a cada opción un número de escaños igual a su parte entera. Esto dejará normalmente algunos escaños sin asignar, por lo que entonces se reordenan las opciones en función de sus restos, de mayor a menor, y se les van asignando los escaños que faltaban por repartir hasta que se repartan todos. A continuación, se detallarán los tres cocientes implementados.
+
+El cociente *Hare* fue desarrollado por el matemático alemán Niemeyer y promovido por el jurista inglés Sir Thomas Hare. Su efecto es menos favorable a las opciones con mayor número de votos si lo comparamos con *Droop* o *Imperiali*. La fórmula del cociente es la siguiente:
+
+![Cociente Hare](https://i.ibb.co/R9Vtw6n/hare.png)
+
+Por otro lado, el cociente *Droop* desencadena un efecto más favorable a las opciones con un mayor número de votos, aunque menos que con el sistema *Imperiali*. Se usa en varios países, como Irlanda, Malta o Australia. La fórmula de su cociente es:
+
+![Cociente Droop](https://i.ibb.co/4NQVKDj/droop.png)
+
+Por último, el cociente Imperiali tiene el efecto más favorable a las opciones con un mayor número de votos de los tres cocientes implementados. Fue usado por Italia. Su cociente es:
+
+![Cociente Imperiali](https://i.ibb.co/1rfvnmS/imperiali.png)
+
+Como *Hare*, *Droop* e *Imperiali* son recuentos que se realizan de la misma forma y solo varía su cociente, se han implementado de manera que los tres comparten un método principal llamado *largest_remainder*, el cual ejecutará el reparto de escaños según dicta el método del resto mayor tras comprobar que la pregunta entrante contiene opciones en su JSON. El cociente a usar le llega a este método a través de tres métodos secundarios, uno para cada tipo de cociente (*Hare*, *Droop* o *Imperiali*), en los que el cociente es calculado. Todo el código se muestra a continuación:
+
+```python
+def largest_remainder(self, options, q, points, zero_votes):
+        out = []
+        e = []
+        r = []
+
+        if not zero_votes:
+            if len(options) == 0:
+                raise(Exception('Bad request: There are no options'))
+
+            for opt in options:
+                ei = math.floor(opt['votes'] / q)
+                e.append(ei)
+                r.append(opt['votes'] - q * ei)
+
+            k = points - sum(e)
+
+            for x in range(k):
+                grtst_rest_index = r.index(max(r))
+                e[grtst_rest_index] = e[grtst_rest_index] + 1
+                r[grtst_rest_index] = -1
+
+        cont = 0
+        for opt in options:
+            out.append({
+                **opt,
+                'postproc': 0 if zero_votes else e[cont],
+            })
+            cont += 1
+
+        out.sort(key=lambda x: (-x['postproc'], -x['votes']))
+        return out
+```
+```python
+def hare(self, options):
+        total_votes = 0
+        points = None
+
+        for opt in options:
+            if points is None: points = opt['points']
+            total_votes += opt['votes']
+
+        q = round(total_votes / points)
+
+        return self.largest_remainder(options, q, points, total_votes == 0)
+```
+```python
+def droop(self, options):
+        total_votes = 0
+        points = None
+
+        for opt in options:
+            if points is None: points = opt['points']
+            total_votes += opt['votes']
+
+        q = round(1 + total_votes / (points + 1))
+
+        return self.largest_remainder(options, q, points, total_votes == 0)
+```
+```python
+def imperiali(self, options):
+        total_votes = 0
+        points = None
+
+        for opt in options:
+            if points is None: points = opt['points']
+            total_votes += opt['votes']
+
+        q = round(total_votes / (points + 2))
+
+        return self.largest_remainder(options, q, points, total_votes == 0)
+```
