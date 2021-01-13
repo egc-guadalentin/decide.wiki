@@ -93,8 +93,7 @@ Crear rama para la tarea: Se crea una rama a través de la web de GitHub en nues
 11. **Cambio listo para subir a rama develop general:** Una vez hemos comprobado que el cambio se ha hecho de forma correcta y que este no contiene errores, el cambio estará listo para ser subido a la rama “develop”, es decir, a la rama de desarrollo donde se subirán todos los cambios realizados por todos los grupos. Pero para añadir estos cambios a la rama develop general se han marcado distintas fechas acordadas por todos los equipos, donde se subirán todos los cambios completos y sin errores realizados hasta el momento.
 
 
-## Entorno de desarrollo (800 palabras aproximadamente) - 509 palabras actuales
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+## Entorno de desarrollo (800 palabras aproximadamente) - 711 palabras actuales
 
 Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miembros del equipo. Algunos miembros han optado por una instalación de Ubuntu directamente en el disco duro, mientras otros miembros han usado Ubuntu desde una máquina virtual. En este último caso, la mayoria de los miembros del equipo han trabajado solamente desde la máquina virtual. Sin embargo, otros miembros han conectado el Ubunto de la máquina virtual con el sistema operativo original de su ordenador (Windows) para poder editar los archivos desde Windows y desplegar también ahí la plataforma.
 A continuación se detallan ambos entornos de desarrollo:
