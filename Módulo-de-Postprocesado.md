@@ -6,6 +6,7 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 * [Soporte a distintos tipos de votación](Soporte-a-distintos-tipos-de-votación-postprocesado)
 * [Paridad](Paridad-postprocesado)
 * [Descripción del sistema](Descripción-del-sistema)
+* Ejercicio de propuesta de cambio módulo postprocesado [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio)
 * [Conclusiones y trabajo futuro](Conclusiones-y-trabajo-futuro)
 
 
@@ -20,6 +21,3 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 ## Gestión de la configuración del repositorio
 
 * [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-postprocesado)
-
-## Documentación
-- Ejercicio de propuesta de cambio módulo postprocesado [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio)
