@@ -77,6 +77,19 @@ Estos pasos se describen en el gráfico siguiente, lo cual se explicará despué
 
 ![](https://i.postimg.cc/sx8hMQxK/egc-1.png)
 
+En el gráfico aparece cada uno de los bloques/pasos numerados, para explicarlos a continuación. Los pasos a seguir que aparecen en el gráfico son los siguientes:
+1. **Cambio:** Identificamos el cambio que queremos realizar en el sistema.
+2. **Comentar el cambio a los miembros del equipo:** Comunicamos al grupo, ya sea convocando una reunión en caso de ser muy importante, o mensajería para cambios más leves. Este cambio se comentará con el grupo para que todos los integrantes aporten el visto bueno en un principio al cambio.
+3. **Realizar un estudio sobre el cambio:** Se estudia si el cambio es viable o no y si de verdad lo requiere el producto, y se determina su respuesta.
+4. **No se hace el cambio:** Tras realizar el estudio sobre el cambio, se determina que el cambio no es viable para el sistema, por lo que no se admite y acabaría la acción de cambio.
+5. **Comentar al equipo cómo se implementará el cambio:** Se comenta el estudio realizado sobre el cambio con el equipo, de esta forma los integrantes podrán aportar nuevas ideas y su opinión sobre cómo se va a implementar el cambio.
+6. **Dividir el cambio en tareas:** Se crean las diversas tareas que se requieren para alcanzar la solución del cambio, y se llevan a cabo.
+7. **Tarea n:** Se definen las “n” tareas requeridas para llegar a la solución del cambio o añadido. Estas tareas se definen en el tablero de GitHub, donde se administrarán y se llevará en todo momento un control de sí estas tareas han sido finalizadas o no. Cada una de estas tareas será asignada a un miembro del equipo para que este se encargue de la siguiente acción (Proceso de realización de una tarea).
+8. **Proceso de realización de una tarea:** En el gráfico aparece un paso, cuyo nombre es proceso de realización de una tarea. Para ello se ha creado un nuevo gráfico para explicarlo en profundidad. 
+Crear rama para la tarea: Se crea una rama a través de la web de GitHub en nuestro repositorio(también se podría crear desde la ventana de comandos), con el nombre de “usabilidad-xxx” (usabilidad ya que ese es el grupo en el que estamos) donde “xxx” representa el id de la tarea escogida en el sprint backlog. Esta rama debe de salir de nuestra rama “usabilidad-dev”.
+9. **Comprobar que el cambio es correcto:** Comprobamos que el cambio que hemos realizado, es decir, el conjunto de todas las tareas, proporciona lo que queríamos y sin errores. Si este tiene errores, habrá que tomar acciones para arreglar esos errores antes de finalizar el cambio.
+10. **Tarea hotfix:** Al comprobar el cambio, puede ser que este contenga errores, por lo cual debamos hacer modificaciones para arreglarlos. Para realizar estos cambios, se creará una nueva tarea (tarea hotfix) para arreglar los errores. La nueva rama para esta tarea, tendrá el nombre “usabilidad-hxxx”, donde xxx representa el id de la tarea escogida en el sprint backlog. Se seguirá el proceso de realización de una tarea (punto 8).
+11. Cambio listo para subir a rama develop general: Una vez hemos comprobado que el cambio se ha hecho de forma correcta y que este no contiene errores, el cambio estará listo para ser subido a la rama “develop”, es decir, a la rama de desarrollo donde se subirán todos los cambios realizados por todos los grupos. Pero para añadir estos cambios a la rama develop general se han marcado distintas fechas acordadas por todos los equipos, donde se subirán todos los cambios completos y sin errores realizados hasta el momento.
 
 
 ## Entorno de desarrollo (800 palabras aproximadamente) - 509 palabras actuales
