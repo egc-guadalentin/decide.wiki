@@ -19,4 +19,4 @@ A continuación, se listan los cambios que se han desarrollado en el sistema *de
 
 Una vez realizada la introducción y listados todos los cambios que se han llevado a cabo, se va a explicar la situación del subsistema de postprocesado dentro del sistema *decide*, con el fin de aportar el contexto arquitectónico en el que se encuentra el subsistema. El flujo de datos que se lleva a cabo internamente entre los distintos subsistemas es el indicado en la siguiente imagen:
 
-![Diagrama sistema Decide](https://ibb.co/xXXTLVF)
+![Diagrama sistema Decide](https://i.ibb.co/zQQvxK6/egc-sistemas.png)
