@@ -125,10 +125,11 @@ A continuación se detallan ambos entornos de desarrollo:
 #### Pasos a seguir:
 1. Descargar e instalar Virtual Box (versión 6.0 o superior).
 2. Descargar el ISO de Ubuntu (versión 20.04 o superior).
-3. Crear una nueva máquina virtual en Virtual Box con el ISO de Ubuntu descargado anteriormente.
+3. Crear una nueva máquina virtual en Virtual Box con el ISO de Ubuntu descargado anteriormente (Máquina -> Agregar -> Seleccionar el ISO).
 4. Descargar todas las actualizaciones a través de la terminal para evitar conflictos (sudo apt get update, sudo apt get upgrade).
-5. Descargar e instalar Visual Studio Code.
-6. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
+5. Crear un entorno virtual usando en la terminal "python3 -m venv".
+6. Descargar e instalar Visual Studio Code.
+7. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
 
 ### Ubuntu en Máquina Virtual con Putty
 
@@ -151,8 +152,24 @@ A continuación se detallan ambos entornos de desarrollo:
 9. Introducir los datos pedidos del usuario.
 10. Abrir Ubuntu en la máquina virtual.
 11. Descargar todas las actualizaciones a través de la terminal para evitar conflictos (sudo apt get update, sudo apt get upgrade).
-12. Descargar e instalar Visual Studio Code.
-13. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
+12. Crear un entorno virtual usando en la terminal "python3 -m venv".
+13. Descargar e instalar Visual Studio Code.
+14. Descargar la rama en la que queramos trabajar de nuestro fork de Decide.
+
+### Arrancar el proyecto
+Sea cual sea la instalación realizada, para trabajar con nuestro proyecto decide hay que seguir los siguientes pasos para arrancarlo:
+1. Abrir la terminal.
+2. Seleccionar nuestro entorno virtual con "source/bin/activate.
+3. Acceder a la carpeta en la que queremos clonar el repositorio con "cd source".
+4. Clonar el repositorio con "git clone --single-branch --branch NOMBREDELBRANCH ENLACE DEL REPOSITORIO".
+5. Añadir el archivo local_settings.py a la carpeta del proyecto.
+6. Instalar los requisitos con "pip install -r requirements.txt".
+7. Crear un usuario para la base de datos con "sudo su -postgres" + "psql -c "create user NAME with password 'PASSWORD'"".
+8. Crear la base de datos con dentro del postgres con "psql -c "create database DATABASE owner NAME"".
+9. Salir del postgres con "exit".
+10. Migrar la base de datos con "./manage.py migrate" (si da problemas, probar antes "./manage.py makemigrations --merge" + "./manage.py makemigrations" + "./manage.py migrate".
+11. Crear un superuser con "./manage.py createsuperuser", rellenando los campos que nos pide.
+12. Ejecutar con "./manage.py runserver".
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
 La gestión de incidencia se administra a través de tareas de GitHub. 
