@@ -69,7 +69,13 @@ En cuanto a la integración de los miembros del equipo, hemos estado todos en co
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción.
+Cuando se trabaja en equipo es importante seguir un proceso de desarrollo claro e idéntico para la realización de todos los cambios en el proyecto. Seguir cada miembro un proceso distinto, puede conseguir que el proyecto no finalice o que no se consiga con la calidad esperada. Para ello, en nuestro subsistema hemos realizado siempre una serie de pasos para conseguir disminuir lo máximo posible el número de conflictos cuando se realiza un nuevo cambio.
+
+En este punto trataremos todo el proceso de desarrollo con detalle, explicando todos los pasos realizados desde que se plantea un cambio hasta que se pone realmente en producción. Esta política ha sido seguida en todo momento por el equipo, para mejorar la comunicación de este, promoviendo que los cambios que se vayan a realizar sean aprobados por todos los miembros del equipo. De esta forma, si algún miembro del equipo no considera uno de los cambios planteados viable para el proyecto puede dar su opinión y su pensamiento sobre modificaciones para este cambio.
+
+Estos pasos se describen en el gráfico siguiente, lo cual se explicará después cada paso del gráfico detalladamente, con las herramientas que se utilizan, cómo se realiza y de qué manera cada punto del gráfico:
+
+
 
 ## Entorno de desarrollo (800 palabras aproximadamente) - 509 palabras actuales
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
