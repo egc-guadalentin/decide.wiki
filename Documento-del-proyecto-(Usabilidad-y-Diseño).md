@@ -75,6 +75,8 @@ En este punto trataremos todo el proceso de desarrollo con detalle, explicando t
 
 Estos pasos se describen en el gráfico siguiente, lo cual se explicará después cada paso del gráfico detalladamente, con las herramientas que se utilizan, cómo se realiza y de qué manera cada punto del gráfico:
 
+![](https://i.postimg.cc/sx8hMQxK/egc-1.png)
+
 
 
 ## Entorno de desarrollo (800 palabras aproximadamente) - 509 palabras actuales
