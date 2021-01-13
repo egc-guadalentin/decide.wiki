@@ -1,11 +1,17 @@
 ## Resumen ejecutivo
-Nuestro equipo usó como base para las propuestas de mejora el [documento publicado en el repositorio](https://github.com/EGCETSII/decide/blob/master/doc/issues.md#post-procesado) con las posibles tareas a desarrollar. En un principio se propusieron todos los cambios incluidos para nuestro módulo en el documento, pero una vez inmersos en el proceso de desarrollo nos dimos cuenta que estos cambios eran insuficientes para llegar a la métricas mínimas exigidas en la asignatura, por lo que añadimos nuevas funcionalidades. A continuación se detallan brevemente los incrementos introducidos.
-* **Recuento de votaciones por orden de preferencia.**
-* **Recuento de votaciones con múltiples preguntas.**
-* **Recuento igualitario.**
-* **Recuento Borda.**
-* **Recuentos proporcionales de resto mayor.**
-* **Recuentos proporcionales de promedio mayor.**
+Nuestro equipo usó como base para las propuestas de mejora el [documento publicado en el repositorio](https://github.com/EGCETSII/decide/blob/master/doc/issues.md#post-procesado) con las posibles tareas a desarrollar. En un principio se propusieron todos los cambios incluidos para nuestro módulo en el documento, pero una vez inmersos en el proceso de desarrollo nos dimos cuenta que estos cambios eran insuficientes para llegar a la métricas mínimas exigidas en la asignatura, por lo que añadimos nuevas funcionalidades. A continuación se detallan brevemente los incrementos introducidos. Estos cambios se explican con mayor detalle en la descripción del sistema.
+#### Recuento de votaciones por orden de preferencia
+Para dar soporte a las votaciones por orden de preferencia diseñadas por el módulo de votaciones, nuestro equipo ha tenido que adaptar nuestro módulo para poder realizar el recuento de estas votaciones. En este tipo de preguntas, el parámetro ``votes`` del JSON, que contiene los votos emitidos para cada opción, es una lista en vez de un número, cambio que se ha tenido que gestionar e implementar.
+#### Recuento de votaciones con múltiples preguntas
+Para dar soporte a las votaciones con múltiples preguntas diseñadas por el módulo de votaciones, nuestro equipo ha tenido que adaptar nuestro módulo para poder realizar el recuento de estas votaciones. En este tipo de preguntas, el JSON es una lista de objetos pregunta en vez de un único objeto pregunta, cambio que se ha tenido que gestionar e implementar.
+#### Recuento igualitario
+Este tipo de recuento da el mismo valor a los votos de las personas de género masculino y los votos de las personas de género femenino. Para incluir esta funcionalidad, se ha tenido que modificar el módulo de autenticación para habilitar la elección del género en los usuarios, creando un modelo de usuario personalizado. 
+#### Recuento Borda
+Es un algoritmo que permite realizar recuentos a preguntas por orden de preferencia. Este tipo de recuento sólo puede ser usado en el caso de que se realice una pregunta por orden de preferencia.
+#### Recuentos proporcionales de resto mayor
+Son algoritmos de recuento que asignan escaños a las opciones en base a los votos que reciben. Concretamente, los recuentos de resto mayor dividen el total de votos emitidos entre un cociente; el resultado marca el mínimo de votos necesario para obtener un escaño. Los cocientes implementados son los de Hare, Droop e Imperiali.
+#### Recuentos proporcionales de promedio mayor
+Son algoritmos de recuento que asignan escaños a las opciones en base a los votos que reciben. Estos son algoritmos iterativos que no reparten los escaños en base a los votos totales, sino en base al número de votos obtenidos por cada opción. Los algoritmos de promedio mayor implementados son los de Hondt y Sainte-Laguë.
 ### Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
