@@ -26,9 +26,9 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | XX  | YY  | ZZ  | 6  | **Editar css actual** y **Editar css para daltónicos** según los estudios de accesibilidad  |
+| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | XX  | YY  | ZZ  | 6  | **Editar css actual y css para daltónicos** según los estudios de accesibilidad e **Implementar** la traducción de la web al español |
 | [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | XX  | YY  | ZZ  | 4  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
-| [Marín Serrano, María](https://github.com/Seelenfur)  | 32  | XX  | YY  | ZZ  | 8  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web e **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web  |
+| [Marín Serrano, María](https://github.com/Seelenfur)  | 32  | XX  | YY  | ZZ  | 8  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
 | [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | XX  | YY  | ZZ  | 4  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector  |
 | [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | ZZ  | 4  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión  |
 | [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | ZZ  | 7  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
@@ -43,6 +43,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 #### Herramientas usadas para medir los indicadores:
 * **Github** para medir la cantidad de aportaciones al código y las tareas de cada miembro del equipo.
 * **Clockify** para medir el tiempo empleado en cada tarea y en total por cada miembro del equipo.
+* **Consola de comandos** para medit los commits hechos por cada miembro y las líneas de código añadidas y eliminadas por estos. (Comando usado: git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}')
 
 ### Integración con otros equipos
 Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipos son los siguientes:
