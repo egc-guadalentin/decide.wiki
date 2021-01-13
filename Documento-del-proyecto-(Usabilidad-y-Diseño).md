@@ -17,7 +17,7 @@
 ## Enlaces de interés:
 
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
-* [Sistema desplegado]()
+* Sistema desplegado
 * Cualquier otro enlace de interés
 
 ## Resumen ejecutivo (800 palabras aproximadamente) - 641 palabras actuales
