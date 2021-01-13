@@ -23,7 +23,7 @@ Son algoritmos de recuento que asignan escaños a las opciones en base a los vot
 | **TOTAL** | 290* | 64* | 1545* | 28 | 32 | |
 
 #### Evidencias de las métricas
-
+##### Evidencias de líneas de código
 #### Herramientas usadas para la medición de las métricas
 
 ### Integración con otros equipos
