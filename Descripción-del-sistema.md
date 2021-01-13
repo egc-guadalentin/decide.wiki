@@ -32,7 +32,7 @@ Para poder entender el funcionamiento del código del subsistema de *postprocesa
 
 ```
 [{
-   type: IDENTITY | EQUALITY | DROOP | IMPERIALI | SAINTE_LAGUE | DHONDT | HARE
+   type: IDENTITY | EQUALITY | DROOP | IMPERIALI | SAINTE_LAGUE | HONDT | HARE
    options: [{
 	 question: str,
 	 question_id: int,
