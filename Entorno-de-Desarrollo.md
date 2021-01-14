@@ -51,8 +51,9 @@ Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos 
 <br><br>
 Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera vez que iniciamos una distribución de Linux recién instalada, se abrirá una ventana de la consola y tendremos que esperar que los archivos se descompriman y se almacenen en nuestro equipo. 
 <br>
-Llegados a este punto, tendremos que crear una cuenta de usuario principal con su respectiva contraseña, y ya habremos instalado y configurado correctamente una distribución de Linux integrada con Windows.
 <br>
+Llegados a este punto, tendremos que crear una cuenta de usuario principal con su respectiva contraseña, y ya habremos instalado y configurado correctamente una distribución de Linux integrada con Windows.
+
 
 ## Ubuntu
 Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen de dicho Sistema Operativo, para ello lo aconsejable es entrar en Canonical, y desde allí descargar la ultima versión de Ubuntu disponible. 
