@@ -72,7 +72,7 @@ El asistente de instalación nos permite elegir una serie de opciones, donde pod
 Cuando esté todo listo, haremos clic sobre instalar para comenzar el proceso de instalación. Tendremos la posibilidad de ver un resumen con las particiones y puntos de montaje que vamos a usar. Si todo lo hemos realizado correctamente, continuamos y comenzará la copia de los datos del Sistema Operativo. Mientras se copian los datos de nuestro Ubuntu y se aplican las configuraciones seleccionadas, tendremos que terminar algunas configuraciones. 
 Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
 
-<br> Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo.<br>
+Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo.<br>
 <br>
 Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
