@@ -12,6 +12,10 @@
 * [Romero Romo, Moisés](https://github.com/moiromrom)
 * [Sánchez León, Sergio](https://github.com/sersanleo) 10
 
+## Documentación del proyecto
+* [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-proyecto-(Usabilidad-y-Dise%C3%B1o))
+* [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Equipo-(Dise%C3%B1o-y-Usabilidad))
+
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
 * Sistema desplegado
