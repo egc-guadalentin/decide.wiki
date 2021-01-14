@@ -6,7 +6,10 @@ Las incidencias pueden ser publicadas por el coordinador del grupo o por otros m
 
 <img src="https://i.imgur.com/f6AUTru.png" title="Incidencia 268" />
 
-Para cada incidencia, se detalla una descripción del problema, las necesidades del subsistema y propuestas de mejora relacionadas con la incidencia. A continuación, esta incidencia es asignada, en este caso a [Jorge Raposo Díaz](https://github.com/jorrapdia). Por último, a esta incidencia se le añaden etiquetas que identifican el estado de la incidencia, el tipo de incidencia y la prioridad de la misma. Concretamente, esta incidencia tiene como estado _abierta_, una prioridad _alta_ y es de tipo _resolución error_.
+Para cada incidencia, se detalla una descripción del problema, las necesidades del subsistema y propuestas de mejora relacionadas con la incidencia.
+<!-- TODO: Explicar la asignación de tareas y qué hacer si una tarea no se acaba a tiempo/si la persona asignada desaparece -->
+
+A continuación, esta incidencia es asignada, en este caso a [Jorge Raposo Díaz](https://github.com/jorrapdia). Por último, a esta incidencia se le añaden etiquetas que identifican el estado de la incidencia, el tipo de incidencia y la prioridad de la misma. Concretamente, esta incidencia tiene como estado _abierta_, una prioridad _alta_ y es de tipo _resolución error_.
 
 La herramienta usada para la publicación y gestión de incidencias es GitHub, a través de su funcionalidad para crear proyectos con tableros Kanban, como puede observarse en la siguiente imagen.
 
