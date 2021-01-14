@@ -23,3 +23,6 @@ Para la implementación, nuestro equipo usa la herramienta [PyCharm](https://www
 
 ### Gestión de ramas e integración continua
 Cada commit que se realiza al repositorio provoca una ejecución de los servicios de integración continua existentes en el repositorio. 
+
+### Publicación de una nueva versión
+### Despliegue
