@@ -9,7 +9,7 @@ Las incidencias pueden ser publicadas por el coordinador del grupo o por otros m
 
 Para cada incidencia, se detalla una descripción del problema, las necesidades del subsistema y propuestas de mejora relacionadas con la incidencia.
 
-<!-- TODO: Explicar la asignación de tareas y qué hacer si una tarea no se acaba a tiempo/si la persona asignada desaparece -->
+_TODO: Explicar la asignación de tareas y qué hacer si una tarea no se acaba a tiempo/si la persona asignada desaparece_
 
 A continuación, esta incidencia es asignada, en este caso a [Jorge Raposo Díaz](https://github.com/jorrapdia). Por último, a esta incidencia se le añaden etiquetas que identifican el estado de la incidencia, el tipo de incidencia y la prioridad de la misma. Concretamente, esta incidencia tiene como estado _abierta_, una prioridad _alta_ y es de tipo _resolución error_.
 
@@ -24,7 +24,7 @@ En el caso de que el entorno de desarrollo esté preparado, la única tarea que 
 
 Una vez realizada la implementación, se deben actualizar las pruebas unitarias en base a los cambios realizados, para adaptarlos y evitar que fallen. Seguidamente, se deben ejecutar las pruebas para comprobar que la adaptación se ha realizado correctamente y que la implementación realizada no ha introducido un _bug_ en nuestro módulo, lo cual se realiza con el comando ``python manage.py test postproc``.
 
-<!-- TODO: Qué hacer si fallan los tests, por cualquier razón, o si se sube sin hacer tests -->
+_Qué hacer si fallan los tests, por cualquier razón, o si se sube sin hacer tests_
 
 Si las pruebas se ejecutan sin fallos, la funcionalidad está lista para ser subida al repositorio. Para ello, se realizará un _commit_ siguiendo la política de _commits_ del equipo de trabajo y se subirá a la rama de feature.
 
