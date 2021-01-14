@@ -65,22 +65,23 @@ Después de tener preparada la imagen, lo que tenemos que hacer es apagar el ord
 <br><br>
 En la primera pantalla indicaremos el idioma. Después hacemos doble clic sobre el icono de instalar Ubuntu, para lanzar el asistente de instalación. Lo primero que encontraremos será con la posibilidad de elegir el idioma del instalador. 
 <br><br>
-Continuamos, y en el siguiente paso el asistente nos permitirá configurar el idioma y distribución del teclado. Podemos elegirlo nosotros mismos de la lista, o dejar que el programa lo detecte automáticamente. Seguimos con la instalación, donde en el siguiente punto nos permitirá elegir el tipo de instalación que queremos hacer. <br>
-Elegimos como opción recomendada la instalación normal, donde también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.<br>
+Continuamos, y en el siguiente paso el asistente nos permitirá configurar el idioma y distribución del teclado. Podemos elegirlo nosotros mismos de la lista, o dejar que el programa lo detecte automáticamente. 
+<br><br>
+Seguimos con la instalación, donde en el siguiente punto nos permitirá elegir el tipo de instalación que queremos hacer. Elegimos como opción recomendada la instalación normal, donde también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
+<br><br>
 En el siguiente paso podremos elegir cómo instalar Ubuntu en el disco duro. Si tenemos otro sistema operativo ya instalado, el asistente nos dará la opción de instalarlo junto a él, pudiendo iniciar cualquiera de los Sistemas Operativos instalados en la computadora al iniciar el ordenador. 
-El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones que queramos usar. 
-<br> También podemos ponerlo en modo automático, que es lo mas aconsejable, y crear al menos las siguientes particiones:<br>
+El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones que queramos usar. También podemos ponerlo en modo automático, que es lo mas aconsejable, y crear al menos las siguientes particiones:
+<br><br>
 /home - aquí guardaremos todos nuestros datos personales, y será la partición de más tamaño.<br>
-/boot - aquí instalaremos el gestor de arranque.<br>
-
+/boot - aquí instalaremos el gestor de arranque.
+<br><br>
 Cuando esté todo listo, haremos clic sobre instalar para comenzar el proceso de instalación. Tendremos la posibilidad de ver un resumen con las particiones y puntos de montaje que vamos a usar. Si todo lo hemos realizado correctamente, continuamos y comenzará la copia de los datos del Sistema Operativo. Mientras se copian los datos de nuestro Ubuntu y se aplican las configuraciones seleccionadas, tendremos que terminar algunas configuraciones. 
 Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
-
-Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo.<br>
-<br>
+<br><br>
+Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo.
+<br><br>
 Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
 ``` sudo apt update && sudo apt upgrade ```
 <br>
-
 Cuando acabemos de bajar las actualizaciones ya tendremos nuestro sistema al día.
