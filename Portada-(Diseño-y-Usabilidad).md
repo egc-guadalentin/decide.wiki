@@ -1,20 +1,19 @@
-# Nombre del proyecto, por ejemplo: Decide-Ganimedes-Visualización
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1 o 2 según sea mañana o tarde)
-* [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/XXXX): el número asignado al proyecto (el de la URL)
+# Decide-Full-Guadalentin-Usabilidad
+* Grupo 1
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
-* Milestone en el que se entrega la documentación: M3/M4
-## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* Milestone en el que se entrega la documentación: M3
+
+## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+* [Díaz Fernández, Marta](https://github.com/mardiafer13)
+* [Ferández González, Marco Antonio](https://github.com/marfergon23)
+* [Marín Serrano, María](https://github.com/Seelenfur) 9
+* [Parras Moreno, Alberto](https://github.com/albparmor2)
+* [Romero Romo, Moisés](https://github.com/moiromrom)
+* [Sánchez León, Sergio](https://github.com/sersanleo) 10
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/loquesea) 
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [Repositorio de código](https://github.com/egc-guadalentin/decide)
+* Sistema desplegado
+* [Estudio de accesibilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-accesibilidad-(Dise%C3%B1o-y-Usabilidad))
+* [Estudio de usabilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-usabilidad-(Dise%C3%B1o-y-Usabilidad))
