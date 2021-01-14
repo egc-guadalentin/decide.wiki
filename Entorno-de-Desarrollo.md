@@ -42,6 +42,7 @@ Antes de instalar distribuciones de Linux en Windows, tendremos que habilitar la
 <br>
 <br>
 Para instalar y actualizar a WSL 2, esperamos a reiniciar la máquina, ejecutamos Windows 10, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión y el numero de compilación, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos. Si tenemos una versión no actualizada, podríamos hacer uso del asistente de actualización de Windows Update para actualizar nuestra versión.<br>
+<br>
 Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello antes de instalar WSL 2, tendremos que abrir de nuevo PowerShell como administrador y ejecutamos el siguiente código:  <br><br>
 ``` dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart ``` <br><br>
 Acto seguido, reiniciamos para completar la instalación de WSL y la actualización. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Usaremos la versión mas reciente para evitar problemas. <br>
