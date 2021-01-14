@@ -35,48 +35,49 @@ Una vez aplicado los cambios es momento de iniciar PuTTY, en la interfaz deberem
 Una vez hecha todas estos cambios y teniendo el tipo de conexión en SSH, es hora de iniciar PuTTY. Debes tener en cuenta que tienes que tener iniciada la máquina virtual para poder establecer la conexión.<br>
 Una vez conectado, se nos pedirá usuario y contraseña que son los mismos que se indicaron en la instalación. Y con esto ya estaría todo operativo.<br>
 ## WSL
-WSL son las siglas para Windows Subsystem for Linux, que no es más que una capa de compatibilidad para entornos nativos Linux dentro de Windows.<br>
-Antes de instalar distribuciones de Linux en Windows, tenemos que habilitar la característica opcional “Subsistema de Windows para Linux”, abrimos PowerShell como administrador y ejecutamos el siguiente código:
+Las siglas de WSL se definen como Windows Subsystem for Linux, que resumidamente es una capa de compatibilidad para entornos nativos Linux dentro de Windows. Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2, por ello vamos a explicar como instalarlo.<br>
+Antes de instalar distribuciones de Linux en Windows, tendremos que habilitar la característica “Subsistema de Windows para Linux”, donde tendremos que abrir PowerShell como administrador y ejecutamos el siguiente código:
 <br><br>
 ```  dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart ``` 
 <br><br>
-Teniendo en cuenta que dos miembros de nuestro grupo tiene la versión WSL 2, vamos a explicar cómo instalarlo.  <br>
-
-Para actualizar a WSL 2, esperamos a reiniciar la máquina, ejecutamos Windows 10, y procederemos a la comprobación de los requisitos para ejecutar WSL 2, donde para sistemas x64, la versión 1903 o posterior, con la compilación 18362 o posterior, para sistemas ARM64, la versión 2004 o posterior, con la compilación 19041 o posterior. Para comprobar la versión y el numero de compilacion, seleccionamos la tecla del logotipo de Windows +R, escribimos winver y seleccionamos Aceptar. <br>
-Ahora tendremos que habilitar la característica opcional plataforma de máquina virtual, para ello antes de instalar WSL 2, abrimos PowerShell como administrador y ejecutamos el siguiente código:  <br><br>
+<br>
+Para instalar y actualizar a WSL 2, esperamos a reiniciar la máquina, ejecutamos Windows 10, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión y el numero de compilación, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos. Si tenemos una versión no actualizada, podríamos hacer uso del asistente de actualización de Windows Update para actualizar nuestra versión.<br>
+Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello antes de instalar WSL 2, tendremos que abrir de nuevo PowerShell como administrador y ejecutamos el siguiente código:  <br><br>
 ``` dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart ``` <br><br>
-Acto seguido, reiniciamos la máquina para completar la instalación de WSL y la actualización a WSL 2. Ahora descargamos el paquete de actualización del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Usaremos la versión mas reciente. <br>
+Acto seguido, reiniciamos para completar la instalación de WSL y la actualización. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Usaremos la versión mas reciente para evitar problemas. <br>
 Ejecutamos el paquete de actualización el cual hemos especificado, para ello hacemos doble clic para ejecutarlo. 
-Una vez completada la instalación, abrimos PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada al instalar una nueva distribución de Linux:<br><br>
+Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:<br><br>
 ``` wsl --set-default-version 2 ```
 <br><br>
-Ahora abrimos Microsoft Store y seleccionamos la distribución de Linux favorita, para ello seleccionamos Ubuntu en la página de la distribución, y seleccionamos obtener. La primera vez que inicies una distribución de Linux recién instalada, se abrirá una ventana de la consola, y tendremos que esperar un minuto o dos para que los archivos se descompriman y se almacenen en tu equipo. Todos los inicios posteriores deberían tardar menos de un segundo en completarse.
+Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera vez que iniciamos una distribución de Linux recién instalada, se abrirá una ventana de la consola y tendremos que esperar que los archivos se descompriman y se almacenen en nuestro equipo. 
 <br>
-Tendremos que crear una cuenta de usuario y una contraseña para la nueva distribución de Linux. Una vez realizado este paso habremos instalado y configurado correctamente una distribución de Linux completamente integrada con el sistema operativo Windows.
+Llegados a este punto, tendremos que crear una cuenta de usuario principal con su respectiva contraseña, y ya habremos instalado y configurado correctamente una distribución de Linux integrada con Windows.
 <br>
 
 ## Ubuntu
-Para la instalación de Ubuntu, lo primero que debemos hacer es descargar el programa, para ello lo aconsejable es que entremos en Canonical, y desde allí descargamos el enlace que hay disponible.<br>
+Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen de dicho Sistema Operativo, para ello lo aconsejable es entrar en Canonical, y desde allí descargar la ultima versión de Ubuntu disponible. 
+Una vez descargado, veremos que en nuestro ordenador tendremos una imagen .ISO de dicho Sistema Operativo, acto seguido podremos grabar la ISO en una memoria USB, para este proceso tendremos que usar un programa externos, como por ejemplo Rufus, donde nos permitirá crear una memoria USB de arranque a partir de cualquier imagen ISO. 
+Después de tener preparada la imagen, lo que tenemos que hacer es apagar el ordenador, configurar la BIOS para que el ordenador arranque desde dicha memoria USB, y comenzará el proceso de instalación de Ubuntu.
+<br>
+En la primera pantalla indicaremos el idioma. Después hacemos doble clic sobre el icono de instalar Ubuntu, para lanzar el asistente de instalación. Lo primero que encontraremos será con la posibilidad de elegir el idioma del instalador. <br>
+Continuamos, y en el siguiente paso el asistente nos permitirá configurar el idioma y distribución del teclado. Podemos elegirlo nosotros mismos de la lista, o dejar que el programa lo detecte automáticamente. 
+Seguimos con la instalación, donde en el siguiente punto nos permitirá elegir el tipo de instalación que queremos hacer. <br>
+Elegimos como opción recomendada la instalación normal, donde también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.<br>
+En el siguiente paso podremos elegir cómo instalar Ubuntu en el disco duro. Si tenemos otro sistema operativo ya instalado, el asistente nos dará la opción de instalarlo junto a él, pudiendo iniciar cualquiera de los Sistemas Operativos instalados en la computadora al iniciar el ordenador. 
+El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones que queramos usar. 
+<br>
+También podemos ponerlo en modo automático, que es lo mas aconsejable, y crear al menos las siguientes particiones:<br>
+/home - aquí guardaremos todos nuestros datos personales, y será la partición de más tamaño.<br>
+/boot - aquí instalaremos el gestor de arranque.<br>
 
-Una vez descargado, veremos que en nuestro ordenador se ha descargado una carpeta .ISO, acto seguido podremos grabar la ISO en una memoria USB, para este proceso tendremos que usar un programa externos, como por ejemplo Rufus, donde nos permitirá crear una memoria USB de arranque a partir de cualquier imagen ISO. Después de tener preparada la imagen, lo único que nos quedará hacer es apagar el ordenador, configurar la BIOS para que el ordenador arranque desde dicha memoria USB, y comenzará el proceso de instalación de Ubuntu.
-<br>
-En la primera pantalla indicaremos el idioma. Después hacemos doble clic sobre instalar ubuntu, para lanzar el asistente de instalación. Lo primero que encontraremos será con la posibilidad de elegir el idioma del instalador. <br>
-Continuamos, y en el siguiente paso el asistente nos permitirá configurar el idioma y distribución del teclado. Podemos elegirlo nosotros mismos de la lista, o dejar que el programa lo detecte automáticamente. Seguimos con la instalación, donde en el siguiente punto nos va a permitir elegir el tipo de instalación que queremos hacer. <br>
-Elegimos como opción recomendada la instalación normal. Además, también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.<br>
-En el siguiente paso podremos elegir cómo instalar Ubuntu en el disco duro. Si tenemos otro sistema operativo ya instalado, el asistente nos dará la opción de instalarlo junto a él. El asistente de instalación nos permite elegir si queremos usar un sistema de cifrado de datos. Si elegimos más opciones, en vez de utilizar todo el disco, podremos abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones que queramos usar, también podemos ponerlo en modo automático. 
-<br>
-Si elegimos el modo automatico os recomendamos crear, al menos, las siguientes particiones:<br>
-/home - dónde guardaremos todos nuestros datos personales. Tiene que ser la partición de más tamaño.<br>
-/boot - lugar donde instalaremos el gestor de arranque.<br>
-Cuando esté todo listo, haremos clic sobre instalar ahora para comenzar el proceso de instalación. Y podremos ver un resumen con las particiones y puntos de montaje que vamos a usar. Si todo está correcto, continuamos y comenzará la copia de los datos del sistema operativo. Pero, aunque ya se están copiando los archivos, aún no hemos acabado de configurar Ubuntu.<br>
+Cuando esté todo listo, haremos clic sobre instalar para comenzar el proceso de instalación. Tendremos la posibilidad de ver un resumen con las particiones y puntos de montaje que vamos a usar. Si todo lo hemos realizado correctamente, continuamos y comenzará la copia de los datos del Sistema Operativo. Mientras se copian los datos de nuestro Ubuntu y se aplican las configuraciones seleccionadas, tendremos que terminar algunas configuraciones. 
+Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
 
-Mientras se copian los datos de nuestro Ubuntu y se aplican las configuraciones seleccionadas, tendremos que terminar algunas configuraciones esenciales. La primera de ellas será elegir nuestra región, donde vivimos. Tendremos que crear nuestro usuario principal, el cual estará formado por un nombre de usuario, una contraseña y el nombre que queremos darle al PC.
-<br> Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo. Esto puede tardar más o menos según el hardware del PC y si hemos elegido bajar, o no, las actualizaciones durante este proceso.<br>
+<br> Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo.<br>
 <br>
-Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que la distro está al día, con todos los parches instalados. Esto podemos hacerlo fácilmente abriendo un terminal y ejecutando el siguiente comando: 
+Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
 ``` sudo apt update && sudo apt upgrade ```
 <br><br>
-
 
 Cuando acabemos de bajar las actualizaciones ya tendremos nuestro sistema al día.
