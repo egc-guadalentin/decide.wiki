@@ -22,7 +22,7 @@ Una vez realizada la introducción y listados todos los cambios que se han lleva
 
 ![Diagrama sistema Decide](https://i.ibb.co/zQQvxK6/egc-sistemas.png)
 
-En este esquema, se puede ver cómo el subsistema *votaciones* prepara un JSON con un formato determinado para el subsistema de *postprocesado*, el cual contendrá todos los datos necesarios de las preguntas y sus respectivas opciones para llevar a cabo el procesamiento de los votos y la consecuente aplicación del método de recuento elegido por el usuario. Una vez que dicho JSON llega al subsistema de *postprocesado*, se procede a efectuar el tipo de recuento en cuestión, donde se aplicarán fórmulas matemáticas y algoritmia a los votos recibidos para calcular la nueva cantidad de votos de cada opción o los escaños que han resultado corresponder a cada una de las opciones. Una vez que el postprocesado se ha efectuado, se añade al JSON procedente del módulo *votaciones* un campo en adicional *options* llamado ‘postproc’, en el cual se indicará el número de votos o escaños correspondientes a cada opción tras el postprocesado. Posteriormente, este JSON es enviado al módulo de *visualización* para que sean mostrados los resultados al usuario.
+En este esquema, se puede ver cómo el subsistema *votaciones* prepara un JSON con un formato determinado para el subsistema de *postprocesado*, el cual contendrá todos los datos necesarios de las preguntas y sus respectivas opciones para llevar a cabo el procesamiento de los votos y la consecuente aplicación del método de recuento elegido por el usuario. Una vez que dicho JSON llega al subsistema de *postprocesado*, se procede a efectuar el tipo de recuento en cuestión, donde se aplicarán fórmulas matemáticas y algoritmia a los votos recibidos para calcular la nueva cantidad de votos de cada opción o los escaños que han resultado corresponder a cada una de las opciones. Una vez que el postprocesado se ha efectuado, se añade al JSON procedente del módulo *votaciones* un campo en adicional *options* llamado ``postproc``, en el cual se indicará el número de votos o escaños correspondientes a cada opción tras el postprocesado. Posteriormente, este JSON es enviado al módulo de *visualización* para que sean mostrados los resultados al usuario.
 
 ## Punto de vista funcional
 
@@ -58,9 +58,9 @@ Para poder entender el funcionamiento del código del subsistema de *postprocesa
          }]
 }]
 ```
-Como se puede apreciar, todos los JSON’s son iguales a excepción del del recuento *Borda*, ya que este requerirá que los votos vengan agrupados en arrays, tal y como se explicará más adelante. El resto de los campos de las opciones de la pregunta son autodescriptivos, a excepción del campo ‘points’, el cual hace referencia al número de escaños totales asignables a las opciones de la pregunta (será un valor distinto de 0 siempre y cuando se vaya a aplicar un recuento que emplee escaños). En el caso de que la votación tenga más de una pregunta, en el JSON vendrá una lista de preguntas, con el mismo formato indicado anteriormente (cada una con su tipo de recuento y sus opciones).
+Como se puede apreciar, todos los JSON’s son iguales a excepción del del recuento *Borda*, ya que este requerirá que los votos vengan agrupados en arrays, tal y como se explicará más adelante. El resto de los campos de las opciones de la pregunta son autodescriptivos, a excepción del campo ``points``, el cual hace referencia al número de escaños totales asignables a las opciones de la pregunta (será un valor distinto de 0 siempre y cuando se vaya a aplicar un recuento que emplee escaños). En el caso de que la votación tenga más de una pregunta, en el JSON vendrá una lista de preguntas, con el mismo formato indicado anteriormente (cada una con su tipo de recuento y sus opciones).
 
-Por otro lado, en el controlador *views.py* del módulo de *postprocesado*, existe un método llamado *post*, el cual controla qué recuento es aplicado a cada pregunta entrante mediante el parámetro *type* indicado en el JSON. Una vez leído el tipo de recuento, el método post llama a la función correspondiente para que se aplique, tal y como se puede observar en el siguiente código:
+Por otro lado, en el controlador ``views.py`` del módulo de *postprocesado*, existe un método llamado ``post``, el cual controla qué recuento es aplicado a cada pregunta entrante mediante el parámetro ``type`` indicado en el JSON. Una vez leído el tipo de recuento, el método post llama a la función correspondiente para que se aplique, tal y como se puede observar en el siguiente código:
 
 ```python
 def post(self, request):
@@ -130,13 +130,13 @@ def borda(self, options):
         return out
 ```
 
-El método *borda*, al ser de respuesta por preferencia, recibirá en el campo *votes* de cada opción de la pregunta una lista de tamaño igual al número de opciones, cuyo contenido tendrá como primer valor el número de veces que un votante ha elegido esa opción como su preferida, como segundo valor el número de veces que un votante la ha elegido como la segunda más preferida, y así sucesivamente.
+El método *Borda*, al ser de respuesta por preferencia, recibirá en el campo ``votes`` de cada opción de la pregunta una lista de tamaño igual al número de opciones, cuyo contenido tendrá como primer valor el número de veces que un votante ha elegido esa opción como su preferida, como segundo valor el número de veces que un votante la ha elegido como la segunda más preferida, y así sucesivamente.
 
 Analizando en detalle su funcionamiento, primero comprueba que las opciones de la pregunta no se encuentren vacías, ya que en tal caso no se podría realizar el recuento. Luego, calcula la *n*, la cual siempre será igual al número de opciones de la pregunta. Luego, calcula la puntuación total de cada opción mediante un bucle, en el que por cada una de las opciones se va acumulando su valor total aplicando el método del recuento *Borda*. Por último, se añade el resultado calculado al JSON y se ordena por la puntuación obtenida para enviarlo al módulo de *visualización*.
 
 ### Recuento por Paridad
 
-El recuento por *paridad* ha sido implementado para que, en caso de ser elegido, se asegure que los votos de las personas de género masculino y los de las personas de género femenino valgan exactamente lo mismo. Este tipo de recuento puede ser muy útil para aquellas votaciones en las que sea muy importante que la representación de ambos géneros sea la misma, sin tener que limitar para ello la participación de ninguna persona en el caso probable de que el número de participantes de ambos géneros no sea el mismo.
+El recuento por *Paridad* ha sido implementado para que, en caso de ser elegido, se asegure que los votos de las personas de género masculino y los de las personas de género femenino valgan exactamente lo mismo. Este tipo de recuento puede ser muy útil para aquellas votaciones en las que sea muy importante que la representación de ambos géneros sea la misma, sin tener que limitar para ello la participación de ninguna persona en el caso probable de que el número de participantes de ambos géneros no sea el mismo.
 
 Para lograr su implementación, se ha incluido en el módulo *autenticación* el código necesario para que se guarde el género con el que se identifica cada usuario registrado en el sistema, lo cual permitirá relacionar el género de la persona que ha emitido el voto con la opción votada. La implementación del recuento es la siguiente:
 
@@ -183,7 +183,7 @@ Se ha implementado el recuento de manera que en cada opción de cada pregunta se
 
 Previamente a realizar este recuento, el método comprueba si la pregunta contiene opciones, pues de lo contrario no se podrá ejecutar. Otra cosa que comprueba es si alguno de los dos géneros no tiene representación alguna (0 votantes), lo cual sería desastroso, pues podría provocar divisiones entre 0. Si esto sucede, el método se encarga de no aplicar cociente, pues es imposible igualar los votos ya que el otro género no existe en la votación.
 
-Una vez realizado el recuento de cada opción, se añade el campo 'postproc' al JSON y se envía al módulo de *visualización*.
+Una vez realizado el recuento de cada opción, se añade el campo ``postproc`` al JSON y se envía al módulo de *visualización*.
 
 ### Recuento por métodos de promedios mayores: Sainte-Laguë y D'Hondt
 
@@ -193,7 +193,7 @@ Este método se caracteriza por dividir a través de distintos cocientes los tot
 
 Este aumento del divisor del cociente se producirá solo si el número de escaños asignados a esa opción aumenta, por lo que permitirá a opciones que no han conseguido tantos votos y por tanto tantos escaños obtener también algunos. Los distintos cocientes a emplear son los que reciben el nombre de *Sainte-Laguë* o *D’Hondt*, manteniéndose el método del reparto de escaños inalterado entre ellos.
 
-El método o cociente de *Sainte-Laguë* debe su nombre al matemático francés André Sainte-Laguë. Este método resulta ser uno de los que consiguen una mayor proporcionalidad a la hora de asignar escaños. Esto es debido a que no se pueden asignar a las distintas opciones un número decimal de escaños, por lo que nunca se podrá alcanzar una proporcionalidad exacta. En consecuencia, se han ideado múltiples métodos para el reparto de escaños y ha resultado ser que Sainte-Laguë es uno de los más proporcionales. Este método es aplicado en Alemania, Noruega, Suecia y Dinamarca, entre otros países y su cociente es expresado de la siguiente manera:
+El método o cociente de *Sainte-Laguë* debe su nombre al matemático francés André Sainte-Laguë. Este método resulta ser uno de los que consiguen una mayor proporcionalidad a la hora de asignar escaños. Esto es debido a que no se pueden asignar a las distintas opciones un número decimal de escaños, por lo que nunca se podrá alcanzar una proporcionalidad exacta. En consecuencia, se han ideado múltiples métodos para el reparto de escaños y ha resultado ser que *Sainte-Laguë* es uno de los más proporcionales. Este método es aplicado en Alemania, Noruega, Suecia y Dinamarca, entre otros países y su cociente es expresado de la siguiente manera:
 
 ![Fórmula Sainte-Laguë](https://i.ibb.co/72p4jvM/sdsd.png)
 
@@ -234,7 +234,7 @@ def proportional_representation(self, options, type):
         return out
 ```
 
-Puesto que ambos métodos se realizan de la misma manera y sus cocientes son tan parecidos, se ha optado por implementarlos ambos en el mismo método, con el fin de no generar código repetido. En este método, se comprueba qué tipo de recuento hay que aplicar, y en función de él se declara el valor de la variable ‘multiplier’, la cual será 2 en el caso de *Sainte-Laguë* y 1 en el caso de *D’Hondt*. Esta variable se encargará de adecuar el cociente al tipo de recuento en cuestión que haya que aplicarse. Luego, se comprueba que la pregunta contenga opciones, de lo contrario no se podría ejecutar el recuento.
+Puesto que ambos métodos se realizan de la misma manera y sus cocientes son tan parecidos, se ha optado por implementarlos ambos en el mismo método, con el fin de no generar código repetido. En este método, se comprueba qué tipo de recuento hay que aplicar, y en función de él se declara el valor de la variable ``multiplier``, la cual será 2 en el caso de *Sainte-Laguë* y 1 en el caso de *D’Hondt*. Esta variable se encargará de adecuar el cociente al tipo de recuento en cuestión que haya que aplicarse. Luego, se comprueba que la pregunta contenga opciones, de lo contrario no se podría ejecutar el recuento.
 
 Una vez que todo está configurado y comprobado, se procede a realizar el algoritmo de recuento, el cual ejecuta el comportamiento del promedio mayor explicado anteriormente. Terminado el recuento, se añade el número de escaños correspondientes a cada opción al JSON y se envía al módulo de *visualización*.
 
@@ -258,7 +258,7 @@ Por último, el cociente Imperiali tiene el efecto más favorable a las opciones
 
 ![Cociente Imperiali](https://i.ibb.co/1rfvnmS/imperiali.png)
 
-Como *Hare*, *Droop* e *Imperiali* son recuentos que se realizan de la misma forma y solo varía su cociente, se han implementado de manera que los tres comparten un método principal llamado *largest_remainder*, el cual ejecutará el reparto de escaños según dicta el método del resto mayor tras comprobar que la pregunta entrante contiene opciones en su JSON. El cociente a usar le llega a este método a través de tres métodos secundarios, uno para cada tipo de cociente (*Hare*, *Droop* o *Imperiali*), en los que el cociente es calculado. Todo el código se muestra a continuación:
+Como *Hare*, *Droop* e *Imperiali* son recuentos que se realizan de la misma forma y solo varía su cociente, se han implementado de manera que los tres comparten un método principal llamado ``largest_remainder``, el cual ejecutará el reparto de escaños según dicta el método del resto mayor tras comprobar que la pregunta entrante contiene opciones en su JSON. El cociente a usar le llega a este método a través de tres métodos secundarios, uno para cada tipo de cociente (*Hare*, *Droop* o *Imperiali*), en los que el cociente es calculado. Todo el código se muestra a continuación:
 
 ```python
 def largest_remainder(self, options, q, points, zero_votes):
