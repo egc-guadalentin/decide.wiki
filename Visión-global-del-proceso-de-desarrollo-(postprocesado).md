@@ -24,7 +24,7 @@ En el caso de que el entorno de desarrollo esté preparado, la única tarea que 
 
 Una vez realizada la implementación, se deben actualizar las pruebas unitarias en base a los cambios realizados, para adaptarlos y evitar que fallen. Seguidamente, se deben ejecutar las pruebas para comprobar que la adaptación se ha realizado correctamente y que la implementación realizada no ha introducido un _bug_ en nuestro módulo, lo cual se realiza con el comando ``python manage.py test postproc``.
 
-_Qué hacer si fallan los tests, por cualquier razón, o si se sube sin hacer tests_
+_TODO: Qué hacer si fallan los tests, por cualquier razón, o si se sube sin hacer tests_
 
 Si las pruebas se ejecutan sin fallos, la funcionalidad está lista para ser subida al repositorio. Para ello, se realizará un _commit_ siguiendo la política de _commits_ del equipo de trabajo y se subirá a la rama de feature.
 
