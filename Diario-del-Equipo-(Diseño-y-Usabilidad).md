@@ -13,7 +13,7 @@
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 7
-* Total de tiempo empleado en reuniones: **PONER**
+* Total de tiempo empleado en reuniones: 7:15
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
