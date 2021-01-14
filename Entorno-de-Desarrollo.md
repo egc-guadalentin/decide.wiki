@@ -57,6 +57,7 @@ Llegados a este punto, tendremos que crear una cuenta de usuario principal con s
 
 
 ## Ubuntu
+<br>
 Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen de dicho Sistema Operativo, para ello lo aconsejable es entrar en **[Canonical](https://canonical.com/)**, y desde allí dentro de "Products" descargar la ultima versión de **[Ubuntu](https://ubuntu.com/#download)** disponible. 
 <br>
 Una vez descargado, veremos que en nuestro ordenador tendremos una imagen .ISO de dicho Sistema Operativo, acto seguido podremos grabar la ISO en una memoria USB, para este proceso tendremos que usar un programa externos, como por ejemplo **[Rufus](https://rufus.ie/)**, donde nos permitirá crear una memoria USB de arranque a partir de cualquier imagen ISO fácilmente. 
