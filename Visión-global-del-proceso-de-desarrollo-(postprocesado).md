@@ -21,6 +21,5 @@ Una vez realizada la implementación, se deben actualizar las pruebas unitarias 
 
 Para la implementación, nuestro equipo usa la herramienta [PyCharm](https://www.jetbrains.com/es-es/pycharm/), un IDE de Python desarrollado por JetBrains. Para la obtención de la rama y la realización del commit y la subida al repositorio se utiliza el cliente de Git [GitKraken](https://www.gitkraken.com/). Por último, para el despliegue local de la aplicación _decide_, nuestro equipo usa dos entornos distintos, dependiendo de las preferencias de los miembros del equipo: VirtualBox con Ubuntu Server 20.04 o WSL2.
 
-
-
-### 
+### Gestión de ramas e integración continua
+Cada commit que se realiza al repositorio provoca una ejecución de los servicios de integración continua existentes en el repositorio. 
