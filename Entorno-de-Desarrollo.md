@@ -65,8 +65,7 @@ Seguimos con la instalación, donde en el siguiente punto nos permitirá elegir 
 Elegimos como opción recomendada la instalación normal, donde también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.<br>
 En el siguiente paso podremos elegir cómo instalar Ubuntu en el disco duro. Si tenemos otro sistema operativo ya instalado, el asistente nos dará la opción de instalarlo junto a él, pudiendo iniciar cualquiera de los Sistemas Operativos instalados en la computadora al iniciar el ordenador. 
 El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones que queramos usar. 
-<br>
-También podemos ponerlo en modo automático, que es lo mas aconsejable, y crear al menos las siguientes particiones:<br>
+<br> También podemos ponerlo en modo automático, que es lo mas aconsejable, y crear al menos las siguientes particiones:<br>
 /home - aquí guardaremos todos nuestros datos personales, y será la partición de más tamaño.<br>
 /boot - aquí instalaremos el gestor de arranque.<br>
 
