@@ -70,7 +70,8 @@ Continuamos, y en el siguiente paso el asistente nos permitirá configurar el id
 <br><br>
 Seguimos con la instalación, donde en el siguiente punto nos permitirá elegir el tipo de instalación que queremos hacer. Elegimos como opción recomendada la instalación normal, donde también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
 <br><br>
-En el siguiente paso podremos elegir cómo instalar Ubuntu en el disco duro. Si tenemos otro sistema operativo ya instalado, el asistente nos dará la opción de instalarlo junto a él, pudiendo iniciar cualquiera de los Sistemas Operativos instalados en la computadora al iniciar el ordenador. 
+En el siguiente paso podremos elegir cómo instalar Ubuntu en el disco duro. 
+Si tenemos otro sistema operativo ya instalado, el asistente nos dará la opción de instalarlo junto a él, pudiendo iniciar cualquiera de los Sistemas Operativos instalados en la computadora al iniciar el ordenador. 
 El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones que queramos usar. También podemos ponerlo en modo automático, que es lo mas aconsejable, y crear al menos las siguientes particiones:
 <br><br>
 /home - aquí guardaremos todos nuestros datos personales, y será la partición de más tamaño.<br>
