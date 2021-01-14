@@ -52,7 +52,7 @@ Una vez completada la instalación, abrimos PowerShell y ejecutamos este comando
 <br><br>
 Ahora abrimos Microsoft Store y seleccionamos la distribución de Linux favorita, para ello seleccionamos Ubuntu en la página de la distribución, y seleccionamos obtener. La primera vez que inicies una distribución de Linux recién instalada, se abrirá una ventana de la consola, y tendremos que esperar un minuto o dos para que los archivos se descompriman y se almacenen en tu equipo. Todos los inicios posteriores deberían tardar menos de un segundo en completarse.
 <br>
-Tendremos que crear una cuenta de usuario y una contraseña para la nueva distribución de Linux y, ¡felicidades!. Hemos instalado y configurado correctamente una distribución de Linux completamente integrada con el sistema operativo Windows.
+Tendremos que crear una cuenta de usuario y una contraseña para la nueva distribución de Linux. Una vez realizado este paso habremos instalado y configurado correctamente una distribución de Linux completamente integrada con el sistema operativo Windows.
 <br>
 
 ## Ubuntu
@@ -71,7 +71,7 @@ Si elegimos el modo automatico os recomendamos crear, al menos, las siguientes p
 Cuando esté todo listo, haremos clic sobre instalar ahora para comenzar el proceso de instalación. Y podremos ver un resumen con las particiones y puntos de montaje que vamos a usar. Si todo está correcto, continuamos y comenzará la copia de los datos del sistema operativo. Pero, aunque ya se están copiando los archivos, aún no hemos acabado de configurar Ubuntu.<br>
 
 Mientras se copian los datos de nuestro Ubuntu y se aplican las configuraciones seleccionadas, tendremos que terminar algunas configuraciones esenciales. La primera de ellas será elegir nuestra región, donde vivimos. Tendremos que crear nuestro usuario principal, el cual estará formado por un nombre de usuario, una contraseña y el nombre que queremos darle al PC.
-<br>¡Felicidades! Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo. Esto puede tardar más o menos según el hardware del PC y si hemos elegido bajar, o no, las actualizaciones durante este proceso.<br>
+<br> Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo. Esto puede tardar más o menos según el hardware del PC y si hemos elegido bajar, o no, las actualizaciones durante este proceso.<br>
 <br>
 Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que la distro está al día, con todos los parches instalados. Esto podemos hacerlo fácilmente abriendo un terminal y ejecutando el siguiente comando: 
 <br><br>
