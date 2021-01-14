@@ -31,8 +31,16 @@ Si las pruebas se ejecutan sin fallos, la funcionalidad está lista para ser sub
 Para la implementación, nuestro equipo usa la herramienta [PyCharm](https://www.jetbrains.com/es-es/pycharm/), un IDE de Python desarrollado por JetBrains. Para la obtención de la rama y la realización del commit y la subida al repositorio se utiliza el cliente de Git [GitKraken](https://www.gitkraken.com/). Por último, para el despliegue local de la aplicación _decide_, nuestro equipo usa dos entornos distintos, dependiendo de las preferencias de los miembros del equipo: VirtualBox con Ubuntu Server 20.04 o WSL2.
 
 ### Gestión de ramas e integración continua
-Cada commit que se realiza al repositorio provoca una ejecución de los servicios de integración continua existentes en el repositorio. 
+Cada commit que se realiza al repositorio provoca una ejecución de los servicios de integración continua existentes en el repositorio. Nuestro repositorio _decide_ hace uso de los servicios de [Travis CI](https://travis-ci.com/) y de [Codacy](https://www.codacy.com/).
 
+En primer lugar, Travis CI construye un entorno virtual preparado para arrancar el proyecto A continuación, se encarga de ejecutar todas las pruebas existentes en el sistema. Una vez ejecutadas, Codacy analiza el código fuente en busca de malos olores, problemas de seguridad y otras incidencias de código, además de usar el reporte de cobertura de código generado al ejecutar las pruebas para mostrar esta métrica.
+
+Es fundamental asegurar que el proceso de integración continua se ha ejecutado correctamente sin fallos para poder distribuir la funcionalidad implementada al resto de grupos, moviendo el código de la funcionalidad a otras ramas. Por ello, antes de realizar _pull request_ alguna, es imperativo comprobar que el _build_ de Travis reporta que todas las pruebas han pasado satisfactoriamente. En el caso de la incidencia #268 no se pudo realizar este proceso porque la integración continua no estaba configurada correctamente aún en el repositorio.
+
+Después de comprobar con la integración continua que las pruebas pasan y la integridad del sistema no ha sido corrompida por la nueva funcionalidad, el código debe ser distribuido para el equipo de trabajo. Para ello, se realiza una _pull request_, de nuestra rama a la rama ``postprocesado-dev``. Se recomienda la _pull request_ porque permite revisar los cambios implementados antes de incorporar los cambios a la rama. El coordinador se encarga, una vez realizada la pull request, de revisar los cambios y resolver los conflictos junto con el desarrollador asignado. Finalmente, la funcionalidad se incorpora a la rama ``postprocesado-dev``.
+
+En el momento en el que el equipo de trabajo considere que hay un incremento funcional desarrollado en ``postprocesado-dev`` suficiente, o si un coordinador de otro grupo lo solicita, se realizará una _pull request_ para incorporar los cambios realizados por nuestro módulo en la rama ``develop`` global. Esta _pull request_ se realizará desde la rama ``postprocesado``, por lo que habrá que realizar una pull request previa desde ``postprocesado-dev`` a ``postprocesado``. Otro coordinador revisará el código y solucionará los conflictos con el coordinador que ha publicado la _pull request_. Finalmente, la funcionalidad se incorpora a la rama ``develop``.
 ### Publicación de una nueva versión
 ### Despliegue
+_A completar cuando se defina la política de despliegue_
 ### ¿Y si se descubre que la implementación falla una vez está en producción?
