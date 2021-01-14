@@ -81,6 +81,6 @@ Ya hemos configurado Ubuntu, ahora solo nos queda esperar a que se complete el p
 Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
 ``` sudo apt update && sudo apt upgrade ```
-<br><br>
+<br>
 
 Cuando acabemos de bajar las actualizaciones ya tendremos nuestro sistema al día.
