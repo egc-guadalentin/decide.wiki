@@ -72,8 +72,8 @@ Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el
 <br><br>
 El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu , donde lo aconsejable es ponerlo en modo automatico, y crear al menos las particiones:
 <br><br>
-``` /home - aquí guardaremos todos nuestros propios datos particulares. ```<br><br>
-``` /boot** - aquí tendremos el gestor de arranque. ```
+``` /home - aquí guardaremos todos nuestros propios datos particulares. ```<br>
+``` /boot - aquí tendremos el gestor de arranque. ```
 <br><br>
 A medida que se copian los datos de nuestro Ubuntu y se usan las configuraciones seleccionadas, tendremos que concluir varias configuraciones. 
 <br><br>
