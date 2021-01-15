@@ -24,3 +24,5 @@ Wiki del equipo de desarrollo del subsistema de votaciones.
 
 ## Documento del Proyecto
 * [Visión global del proceso de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Visi%C3%B3n-global-del-proceso-de-desarrollo-m%C3%B3dulo-de-votaci%C3%B3n)
+
+* [Conclusiones y trabajo futuro en el módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-en-el-m%C3%B3dulo-votaciones)
