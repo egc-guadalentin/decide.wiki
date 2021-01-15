@@ -66,7 +66,7 @@ En este apartado se va a mostrar cómo se ha ejecutado el proceso de gestión de
 
 ![Incidencia 287](https://i.ibb.co/CPnXdRy/evidencia-issue.png)
 
-Como se puede observar en la imagen, el 9 de enero (6 días antes de la inclusión de la imagen) el coordinador de Postprocesado José Ramón Fernández de la Rosa creó la incidencia siguiendo la plantilla establecida, la añadió a la columna *To Do*, se la asignó a la persona encargada de completar la tarea y por último añadió las etiquetas correspondientes.
+Como se puede observar en la imagen, el 9 de enero (6 días antes de la toma de la captura) el coordinador de Postprocesado José Ramón Fernández de la Rosa creó la incidencia siguiendo la plantilla establecida, la añadió a la columna *To Do*, se la asignó a la persona encargada de completar la tarea y por último añadió las etiquetas correspondientes.
 
 Una vez que el miembro asignado comienza el desarrollo de la tarea un día después, movió la incidencia de la columna *To Do* a la columna *In Progress*, para indicar que esa incidencia estaba siendo atendida. Dos horas después, siguiendo las directrices del proyecto en cuanto a la gestión de la configuración, el miembro asignado realizó un *commit* dando solución a la incidencia y referenciándola en su título.
 
