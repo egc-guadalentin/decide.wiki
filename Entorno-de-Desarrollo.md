@@ -36,7 +36,7 @@ Una vez hecha todas estos cambios y teniendo el tipo de conexión en SSH, es hor
 Una vez conectado, se nos pedirá usuario y contraseña que son los mismos que se indicaron en la instalación. Y con esto ya estaría todo operativo.<br>
 
 ## WSL
-Las siglas de WSL se definen como Windows Subsystem for Linux, que resumidamente es una capa de compatibilidad para ámbitos Linux en Windows. Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2, por ello vamos a explicar como instalarlo.
+Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2.0, por ello vamos a explicar como instalarlo.
 <br><br>
 Antes de instalar Linux en Windows, tendremos que habilitar la característica “Subsistema de Windows para Linux”, donde tendremos que abrir PowerShell con permisos elevados y ejecutar el siguiente código:
 <br><br>
