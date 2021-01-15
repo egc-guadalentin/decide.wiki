@@ -95,7 +95,7 @@ Ahora se va a pasar a explicar en detalle en qué cosiste cada tipo de recuento 
 
 ### Recuento Borda
 
-El recuento *Borda* es un proceso electoral ideado en el año 1770 por el matemático francés Jean-Charles de Borda, en el cual se elige un determinado número *n* igual o inferior al número de candidatos u opciones existentes y a continuación cada elector hace una lista de *n* candidatos (u opciones) ordenados por preferencia. Al candidato preferido se le atribuyen *n* puntos, al segundo *n-1* y así sucesivamente, hasta que a la opción menos preferida se le asigna 1 punto. El resultado final de cada candidato u opción es la suma de los puntos que haya obtenido con cada voto por preferencia.
+El recuento *Borda* es un proceso electoral ideado en el año 1770 por el matemático francés Jean-Charles de Borda, en el cual se elige un determinado número *n* igual o inferior al número de candidatos u opciones existentes y a continuación cada elector hace una lista de *n* candidatos (u opciones) ordenados por preferencia. Al candidato u opción preferida se le atribuyen *n* puntos, al segundo *n-1* y así sucesivamente, hasta que a la opción menos preferida se le asigna 1 punto. El resultado final de cada candidato u opción es la suma de los puntos que haya obtenido con cada voto por preferencia.
 
 Aplicado a nuestro sistema, el recuento *Borda* sólo se podrá efectuar sobre las preguntas del tipo orden de preferencia, puesto que es necesario para aplicar este recuento. Adicionalmente, el parámetro *n* será siempre igual al número de opciones de la pregunta, para simplificar el uso del recuento por parte del usuario. En la siguiente tabla se detalla el funcionamiento explicado anteriormente con un *n* igual a 5:
 
