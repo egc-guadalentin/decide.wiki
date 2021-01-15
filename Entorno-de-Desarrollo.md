@@ -52,7 +52,7 @@ Acto seguido, reiniciamos para completar la instalación de WSL. Ahora descargam
 Ejecutamos el paquete especificado. Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:<br><br>
 ``` wsl --set-default-version 2 ```
 <br><br>
-Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera ocasión que iniciamos una repartición de Linux recién instalada, se abrirá una ventana de la consola y tendremos que aguardar que los archivos se descompriman y se almacenen en nuestro equipo.
+Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera ocasión que iniciamos una repartición de Linux, tendremos que esperar que los archivos se descompriman y se almacenen en nuestro equipo.
 <br>
 <br>
 Llegados a este punto, tendremos que crear una cuenta de usuario principal con su respectiva contraseña, y ya habremos instalado y configurado correctamente una distribución de Linux integrada con Windows.
