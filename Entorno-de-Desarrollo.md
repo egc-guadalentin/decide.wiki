@@ -60,9 +60,9 @@ Llegados a este punto, tendremos que crear una cuenta de usuario principal con s
 ## Ubuntu
 Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen del Sistema Operativo, para eso lo recomendable es entrar en **[Canonical](https://canonical.com/)**, y desde allí dentro de "Products" descargar la ultima versión de **[Ubuntu](https://ubuntu.com/#download)** disponible. 
 <br><br>
-Una vez descargado, observaremos que en nuestro ordenador tendremos una imagen .ISO de dicho Sistema Operativo, acto seguido tendremos la posibilidad de grabar la ISO en una memoria USB, para este proceso tendremos que utilizar un programa externo, como por ejemplo **[Rufus](https://rufus.ie/)**, donde nos permitirá crear una memoria USB de arranque a partir de cualquier imagen ISO fácilmente. 
+Una vez descargado, tendremos la posibilidad de grabar la ISO en una memoria USB, para este proceso tendremos que utilizar un programa externo, como por ejemplo **[Rufus](https://rufus.ie/)**, donde nos permitirá crear una memoria USB de arranque.
 <br><br>
-Después de tener preparada la imagen, lo que tenemos que hacer es apagar el ordenador, configurar la BIOS para que el ordenador arranque a partir de esa memoria USB, que deberemos seleccionar "Boot" que viene a ser el menú de arranque, donde se mostraran los disco duros o pendrives USB conectados, seleccionaos el USB correspondiente donde tenemos la imagen ISO de Ubuntu, guardamos la configuración, reiniciamos y comenzará el proceso de instalación de Ubuntu.
+Después de tener preparada la imagen, apagremos el ordenador y configuraremos la BIOS para que el ordenador arranque a partir de esa memoria USB, reiniciamos y comenzará el proceso de instalación de Ubuntu.
 <br><br>
 En la primera pantalla indicaremos el idioma. Después de ejecutar el icono de instalar Ubuntu, lo primero será la opcion de elegir el idioma del instalador. 
 <br><br>
@@ -70,15 +70,15 @@ Continuamos, y en el siguiente paso el ayudante nos dejará configurar el idioma
 <br><br>
 Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el tipo de instalación que deseamos hacer, como opción recomendada la instalación normal, donde podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
 <br><br>
-El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones, donde lo aconsejable es ponerlo en modo automatico, y crear al menos las siguientes particiones:
+El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones, donde lo aconsejable es ponerlo en modo automatico, y crear al menos las particiones:
 <br><br>
-**/home** - aquí guardaremos todos nuestros datos personales, y será la partición de más tamaño.<br>
-**/boot** - aquí instalaremos el gestor de arranque.
+**/home** - aquí guardaremos todos nuestros propios datos particulares.<br>
+**/boot** - aquí tendremos el gestor de arranque.
 <br><br>
 A medida que se copian los datos de nuestro Ubuntu y se usan las configuraciones seleccionadas, tendremos que concluir varias configuraciones. 
 <br><br>
 Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
-Despues de todo lo llevado a cabo habremos configurado Ubuntu, ahora solo nos queda aguardar a que se complete el proceso de instalación del sistema operativo.
+Después de todo lo llevado a cabo habremos configurado Ubuntu, ahora solo nos queda aguardar a que se complete el proceso de instalación del sistema operativo.
 <br><br>
 Lo primero que deberíamos hacer una vez finalizada la instalación es estar seguros de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
