@@ -5,6 +5,7 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 * [Algoritmos de recuento de votos](Algoritmos-de-recuento-de-votos-postprocesado)
 * [Soporte a distintos tipos de votación](Soporte-a-distintos-tipos-de-votación-postprocesado)
 * [Paridad](Paridad-postprocesado)
+* [Gestión de Incidencias](Gestión-de-incidencias-%5BMódulo-Postprocesado%5D)
 * [Descripción del sistema](Descripción-del-sistema)
 * Ejercicio de propuesta de cambio módulo postprocesado [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio)
 * [Conclusiones y trabajo futuro](Conclusiones-y-trabajo-futuro)
