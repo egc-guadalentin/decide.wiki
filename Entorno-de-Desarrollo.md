@@ -63,8 +63,6 @@ Una vez descargado, tendremos la posibilidad de grabar la ISO en una memoria USB
 <br><br>
 Después de tener preparada la imagen, apagremos el ordenador y configuraremos la BIOS para que el ordenador arranque a partir de esa memoria USB, reiniciamos y comenzará el proceso de instalación de Ubuntu.
 <br><br>
-En la primera pantalla indicaremos el idioma. Después de ejecutar el icono de instalar Ubuntu, lo primero será la opcion de elegir el idioma del instalador. 
-<br><br>
 Continuamos, y en el siguiente paso el ayudante nos dejará configurar el idioma y repartición del teclado
 <br><br>
 Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el tipo de instalación que deseamos hacer, como opción recomendada la instalación normal, donde podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
