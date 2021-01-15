@@ -1,19 +1,17 @@
+### Herramientas para Gestionar las incidencias
 
-## Gestión de incidencias
+La gestión de incidencia se administra a través de tareas de [GitHub](https://github.com/). En concreto, en el apartado de [issue](https://github.com/egc-guadalentin/decide/issues) del repositorio [Decide Guadalentín](https://github.com/egc-guadalentin/decide) se podrán crear y visualizar las incidencias generadas por los diferentes subsistemas.
 
-La gestión de incidencia se administra a través de tareas de GitHub. 
-Las incidencias se generan cuando un equipo encuentra un error, un problema dentro de la documentación o necesita soporte de otro subsistema. La creación de las mismas se realizará siguiendo la [Plantilla de incidencias](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.). 
+### Gestión de incidencias externas
 
-La plantilla define la estructura de la incidencia, que consiste en la descripción del problema, la explicación de cómo replicar el problema, las necesidades del subsistema que generó la incidencia y su consecuente propuesta de mejora. Asimismo, las incidencias deben ser asignadas al coordinador del subsistema y todos los elementos de las incidencias se deberán definir a través de las etiquetas generadas en el proyecto.
+Las incidencias se generan cuando un equipo encuentra un error en el código, un problema dentro de la documentación o necesita soporte de otro subsistema. Las tareas, serán generadas por el coordinador del equipo, para ello, se hará uso del apartado de [issue](https://github.com/egc-guadalentin/decide/issues) del repositorio siguiendo las indicaciones propuestas en [plantilla de incidencias](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.).
 
-A continuación, se detallan algunas tareas que han sido creadas siguiendo la estructura antes mencionada
- 
-- Incidencia registrada desde el subsistema votaciones al subsistema cabina ([Issue 87](https://github.com/egc-guadalentin/decide/issues/87))
-- Incidencia registrada desde el subsistema visualización al subsistema votaciones ([Issue 147](https://github.com/egc-guadalentin/decide/issues/147))
-- Incidencia registrada desde el subsistema postprocesado al subsistema visualización ([Issue 146](https://github.com/egc-guadalentin/decide/issues/146))
+La plantilla define la estructura de incidencia concreta para el grupo Decide Guadalentín, que consiste en la descripción del problema, la explicación de cómo replicar el problema, las necesidades del subsistema que generó la incidencia y su consecuente propuesta de mejora. De esta forma, el subsistema que recibe la incidencia será sabedor de que se le está solicitando y podrá replicar los pasos que producen el error, lo cual facilitará su resolución.
 
-Tras recibir una incidencia, si al equipo no le queda claro el soporte que debe ofrecer, debe ponerse en contacto con el otro subsistema mediante una llamada en el canal de Discord de Decide Guadalentín. A continuación, ambos subsistemas acordarían los detalles de la incidencia y propuestas de resolución. Para resolver la incidencia, el equipo deberá crear una rama con el nombre de la incidencia o abreviatura de la misma. Tras haber resuelto la incidencia, el equipo que la registró revisará que cumple con la petición solicitada.
+Por otro lado, las incidencias deben ser asignadas al coordinador del subsistema destinatario, el cual la gestionará internamente como una tarea cualquiera. A partir de este momento, será el equipo destinatario el responsable de modificar los elementos de estado de la tarea y de asignársela a la persona encargada de resolverla.
 
+Por último, todos los elementos (prioridad, estado y tipo) de las incidencias se deberán definir a través de las etiquetas generadas en el proyecto, tal y como se indica en la plantilla.
 
+Una vez cerrada la incidencia, el equipo destinatario deberá comunicar al equipo remitente que se ha completado la tarea para que pueda verificar que devuelve lo solicitado. Para ello, se hará uso de las reuniones semanales de los coordinadores o del grupo de comunicación de los coordinadores.
 
-
+En el caso de que algún equipo tenga alguna duda con respecto a cómo solucionar una incidencia o en su defecto sobre la resolución que se le ha dado a la incidencia, se deberá concertar una reunión de los subsistemas afectados y acordar como solucionarlo. Debe quedar registrado en la documentación de cada equipo la solución realizada.
