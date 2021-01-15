@@ -66,21 +66,21 @@ Después de tener preparada la imagen, lo que tenemos que hacer es apagar el ord
 <br><br>
 En la primera pantalla indicaremos el idioma. Después de ejecutar el icono de instalar Ubuntu, lo primero será la opcion de elegir el idioma del instalador. 
 <br><br>
-Continuamos, y en el siguiente paso el asistente nos permitirá configurar el idioma y distribución del teclado. Podemos elegirlo nosotros mismos de la lista, o dejar que el programa lo detecte automáticamente. 
+Continuamos, y en el siguiente paso el ayudante nos dejará configurar el idioma y repartición del teclado
 <br><br>
-Seguimos con la instalación, donde en el siguiente punto nos permitirá elegir el tipo de instalación que queremos hacer. Elegimos como opción recomendada la instalación normal, donde también podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
+Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el tipo de instalación que deseamos hacer, como opción recomendada la instalación normal, donde podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
 <br><br>
 El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones, donde lo aconsejable es ponerlo en modo automatico, y crear al menos las siguientes particiones:
 <br><br>
 **/home** - aquí guardaremos todos nuestros datos personales, y será la partición de más tamaño.<br>
 **/boot** - aquí instalaremos el gestor de arranque.
 <br><br>
-Cuando esté todo listo, haremos clic sobre instalar para comenzar el proceso de instalación. Tendremos la posibilidad de ver un resumen con las particiones y puntos de montaje que vamos a usar. Si todo lo hemos realizado correctamente, continuamos y comenzará la copia de los datos del Sistema Operativo. Mientras se copian los datos de nuestro Ubuntu y se aplican las configuraciones seleccionadas, tendremos que terminar algunas configuraciones. 
+A medida que se copian los datos de nuestro Ubuntu y se usan las configuraciones seleccionadas, tendremos que concluir varias configuraciones. 
 <br><br>
 Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
-Despues de todo lo realizado habremos configurado Ubuntu, ahora solo nos queda esperar a que se complete el proceso de instalación del sistema operativo.
+Despues de todo lo llevado a cabo habremos configurado Ubuntu, ahora solo nos queda aguardar a que se complete el proceso de instalación del sistema operativo.
 <br><br>
-Lo primero que deberíamos hacer una vez finalizada la instalación es asegurarnos de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
+Lo primero que deberíamos hacer una vez finalizada la instalación es estar seguros de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
 ``` sudo apt update && sudo apt upgrade ```
 <br><br>
