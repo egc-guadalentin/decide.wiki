@@ -58,11 +58,11 @@ Llegados a este punto, tendremos que crear una cuenta de usuario principal con s
 
 
 ## Ubuntu
-Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen de dicho Sistema Operativo, para ello lo aconsejable es entrar en **[Canonical](https://canonical.com/)**, y desde allí dentro de "Products" descargar la ultima versión de **[Ubuntu](https://ubuntu.com/#download)** disponible. 
+Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen del Sistema Operativo, para eso lo recomendable es entrar en **[Canonical](https://canonical.com/)**, y desde allí dentro de "Products" descargar la ultima versión de **[Ubuntu](https://ubuntu.com/#download)** disponible. 
 <br><br>
-Una vez descargado, veremos que en nuestro ordenador tendremos una imagen .ISO de dicho Sistema Operativo, acto seguido podremos grabar la ISO en una memoria USB, para este proceso tendremos que usar un programa externos, como por ejemplo **[Rufus](https://rufus.ie/)**, donde nos permitirá crear una memoria USB de arranque a partir de cualquier imagen ISO fácilmente. 
+Una vez descargado, observaremos que en nuestro ordenador tendremos una imagen .ISO de dicho Sistema Operativo, acto seguido tendremos la posibilidad de grabar la ISO en una memoria USB, para este proceso tendremos que utilizar un programa externo, como por ejemplo **[Rufus](https://rufus.ie/)**, donde nos permitirá crear una memoria USB de arranque a partir de cualquier imagen ISO fácilmente. 
 <br><br>
-Después de tener preparada la imagen, lo que tenemos que hacer es apagar el ordenador, configurar la BIOS para que el ordenador arranque desde dicha memoria USB, que deberemos seleccionar "Boot" que viene a ser el menú de arranque, donde se mostraran los disco duros o pendrives USB conectados, seleccionaos el USB correspondiente donde tenemos la imagen ISO de Ubuntu, guardamos la configuración, reiniciamos y comenzará el proceso de instalación de Ubuntu.
+Después de tener preparada la imagen, lo que tenemos que hacer es apagar el ordenador, configurar la BIOS para que el ordenador arranque a partir de esa memoria USB, que deberemos seleccionar "Boot" que viene a ser el menú de arranque, donde se mostraran los disco duros o pendrives USB conectados, seleccionaos el USB correspondiente donde tenemos la imagen ISO de Ubuntu, guardamos la configuración, reiniciamos y comenzará el proceso de instalación de Ubuntu.
 <br><br>
 En la primera pantalla indicaremos el idioma. Después de ejecutar el icono de instalar Ubuntu, lo primero será la opcion de elegir el idioma del instalador. 
 <br><br>
