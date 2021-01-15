@@ -67,18 +67,14 @@ Continuamos, y en el siguiente paso el ayudante nos dejará configurar el idioma
 <br><br>
 Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el tipo de instalación que deseamos hacer, como opción recomendada la instalación normal, donde podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
 <br><br>
-El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu , donde lo aconsejable es ponerlo en modo automatico, y crear al menos las particiones:
+El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu , donde lo aconsejable es ponerlo en modo automático, y crear al menos las particiones:
 <br><br>
 ``` /home - aquí guardaremos todos nuestros propios datos particulares. ```<br>
 ``` /boot - aquí tendremos el gestor de arranque. ```
 <br><br>
-A medida que se copian los datos de nuestro Ubuntu y se usan las configuraciones seleccionadas, tendremos que concluir varias configuraciones. 
+Mientras se copian los datos y se aplican las configuraciones seleccionadas, tendremos que concluir varias configuraciones, como elegir nuestra región, y la de crear una cuenta de usuario principal con su respectiva contraseña. Después de todo lo llevado a cabo habremos configurado Ubuntu.
 <br><br>
-Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
-Después de todo lo llevado a cabo habremos configurado Ubuntu.
-<br><br>
-Lo primero que deberíamos hacer una vez finalizada la instalación es estar seguros de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
+Una vez finalizada la instalación deberíamos comprobar si tenemos la ultima versión, podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
 ``` sudo apt update && sudo apt upgrade ```
 <br><br>
-Cuando acabemos de bajar las actualizaciones ya tendremos nuestro sistema al día.
