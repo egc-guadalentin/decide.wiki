@@ -36,28 +36,26 @@ Una vez hecha todas estos cambios y teniendo el tipo de conexión en SSH, es hor
 Una vez conectado, se nos pedirá usuario y contraseña que son los mismos que se indicaron en la instalación. Y con esto ya estaría todo operativo.<br>
 
 ## WSL
-Las siglas de WSL se definen como Windows Subsystem for Linux, que resumidamente es una capa de compatibilidad para ámbitos originarios Linux en Windows. Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2, por ello vamos a explicar como instalarlo.
+Las siglas de WSL se definen como Windows Subsystem for Linux, que resumidamente es una capa de compatibilidad para ámbitos Linux en Windows. Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2, por ello vamos a explicar como instalarlo.
 <br><br>
-Antes de instalar distribuciones de Linux en Windows, tendremos que habilitar la característica “Subsistema de Windows para Linux”, donde tendremos que abrir PowerShell como administrador y ejecutamos el siguiente código:
+Antes de instalar Linux en Windows, tendremos que habilitar la característica “Subsistema de Windows para Linux”, donde tendremos que abrir PowerShell con permisos elevados y ejecutar el siguiente código:
 <br><br>
 ```  dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart ``` 
 <br>
 <br>
-Para instalar y actualizar a WSL 2, esperamos a reiniciar la máquina, ejecutamos Windows 10, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión y el numero de compilación, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos.
+Para instalar y actualizar a WSL 2, esperamos a reiniciar, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos.
 <br>
 <br>
-Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello antes de instalar WSL 2, tendremos que abrir de nuevo PowerShell como administrador y ejecutamos el siguiente código:  <br><br>
+Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello tendremos que abrir de nuevo PowerShell con permisos elevados y ejecutamos el siguiente código:  <br><br>
 ``` dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart ``` <br><br>
-Acto seguido, reiniciamos para completar la instalación de WSL y la actualización. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Usaremos la versión mas reciente para evitar problemas. <br>
-Ejecutamos el paquete de actualización el cual hemos especificado, para ello hacemos doble clic para ejecutarlo. 
-Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:<br><br>
+Acto seguido, reiniciamos para completar la instalación de WSL. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Usaremos la versión mas reciente para evitar problemas. <br>
+Ejecutamos el paquete especificado. Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:<br><br>
 ``` wsl --set-default-version 2 ```
 <br><br>
-Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera vez que iniciamos una distribución de Linux recién instalada, se abrirá una ventana de la consola y tendremos que esperar que los archivos se descompriman y se almacenen en nuestro equipo. 
+Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera ocasión que iniciamos una repartición de Linux recién instalada, se abrirá una ventana de la consola y tendremos que aguardar que los archivos se descompriman y se almacenen en nuestro equipo.
 <br>
 <br>
 Llegados a este punto, tendremos que crear una cuenta de usuario principal con su respectiva contraseña, y ya habremos instalado y configurado correctamente una distribución de Linux integrada con Windows.
-
 
 ## Ubuntu
 Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen del Sistema Operativo, para eso lo recomendable es entrar en **[Canonical](https://canonical.com/)**, y desde allí dentro de "Products" descargar la ultima versión de **[Ubuntu](https://ubuntu.com/#download)** disponible. 
