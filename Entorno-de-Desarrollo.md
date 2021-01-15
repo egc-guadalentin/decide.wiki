@@ -48,8 +48,7 @@ Para instalar y actualizar a WSL 2, esperamos a reiniciar, y tendremos que proce
 <br>
 Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello tendremos que abrir de nuevo PowerShell con permisos elevados y ejecutamos el siguiente código:  <br><br>
 ``` dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart ``` <br><br>
-Acto seguido, reiniciamos para completar la instalación de WSL. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Usaremos la versión mas reciente para evitar problemas. <br>
-Ejecutamos el paquete especificado. Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:<br><br>
+Acto seguido, reiniciamos para completar la instalación de WSL. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Ejecutamos el paquete especificado. Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:<br><br>
 ``` wsl --set-default-version 2 ```
 <br><br>
 Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos. Si es la primera ocasión que iniciamos una repartición de Linux, tendremos que esperar que los archivos se descompriman y se almacenen en nuestro equipo.
