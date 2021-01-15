@@ -35,4 +35,4 @@ Todas las incidencias se le asignarán al coordinador del subsistema destino.
 
 ### Etiquetas:
 
-Será necesario añadir una etiqueta de prioridad (alta, media o baja), otra de estado (abierta o cerrada) y por último una de tipo (documentación, incremento funcional, resolución de errores o informativa).
+Será necesario añadir una etiqueta de prioridad (alta, media o baja), otra de estado (abierta o cerrada) y por último una de tipo (documentación, incremento funcional, resolución de errores, informativa o test).
