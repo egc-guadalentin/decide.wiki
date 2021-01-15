@@ -78,7 +78,7 @@ El asistente de instalación nos permite elegir una serie de opciones, donde pod
 A medida que se copian los datos de nuestro Ubuntu y se usan las configuraciones seleccionadas, tendremos que concluir varias configuraciones. 
 <br><br>
 Primero elegimos nuestra región, luego tendremos que crear una cuenta de usuario principal con su respectiva contraseña.
-Después de todo lo llevado a cabo habremos configurado Ubuntu, ahora solo nos queda aguardar a que se complete el proceso de instalación del sistema operativo.
+Después de todo lo llevado a cabo habremos configurado Ubuntu.
 <br><br>
 Lo primero que deberíamos hacer una vez finalizada la instalación es estar seguros de que todo esta en la versión mas reciente. Esto podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
 <br><br>
