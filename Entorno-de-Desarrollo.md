@@ -70,7 +70,7 @@ Continuamos, y en el siguiente paso el ayudante nos dejará configurar el idioma
 <br><br>
 Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el tipo de instalación que deseamos hacer, como opción recomendada la instalación normal, donde podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
 <br><br>
-El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu. Y desde aquí podremos crear las particiones, donde lo aconsejable es ponerlo en modo automatico, y crear al menos las particiones:
+El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu , donde lo aconsejable es ponerlo en modo automatico, y crear al menos las particiones:
 <br><br>
 **/home** - aquí guardaremos todos nuestros propios datos particulares.<br>
 **/boot** - aquí tendremos el gestor de arranque.
