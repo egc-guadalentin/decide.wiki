@@ -34,15 +34,17 @@ Una vez hecho esto se abrirá una pestaña donde tendremos que ingresar dos puer
 Una vez aplicado los cambios es momento de iniciar PuTTY, en la interfaz deberemos modificar el “Host Name” por “localhost”, el “Port” por “2223” y, por último, antes de abrir la conexión en “Saved” Sessions” introducir “UbuntuLocal”. <br>
 Una vez hecha todas estos cambios y teniendo el tipo de conexión en SSH, es hora de iniciar PuTTY. Debes tener en cuenta que tienes que tener iniciada la máquina virtual para poder establecer la conexión.<br>
 Una vez conectado, se nos pedirá usuario y contraseña que son los mismos que se indicaron en la instalación. Y con esto ya estaría todo operativo.<br>
+
 ## WSL
-Las siglas de WSL se definen como Windows Subsystem for Linux, que resumidamente es una capa de compatibilidad para entornos nativos Linux dentro de Windows. Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2, por ello vamos a explicar como instalarlo.
+Las siglas de WSL se definen como Windows Subsystem for Linux, que resumidamente es una capa de compatibilidad para ámbitos originarios Linux en Windows. Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2, por ello vamos a explicar como instalarlo.
 <br><br>
 Antes de instalar distribuciones de Linux en Windows, tendremos que habilitar la característica “Subsistema de Windows para Linux”, donde tendremos que abrir PowerShell como administrador y ejecutamos el siguiente código:
 <br><br>
 ```  dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart ``` 
 <br>
 <br>
-Para instalar y actualizar a WSL 2, esperamos a reiniciar la máquina, ejecutamos Windows 10, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión y el numero de compilación, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos. Si tenemos una versión no actualizada, podríamos hacer uso del asistente de actualización de Windows Update para actualizar nuestra versión.<br>
+Para instalar y actualizar a WSL 2, esperamos a reiniciar la máquina, ejecutamos Windows 10, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión y el numero de compilación, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos.
+<br>
 <br>
 Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello antes de instalar WSL 2, tendremos que abrir de nuevo PowerShell como administrador y ejecutamos el siguiente código:  <br><br>
 ``` dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart ``` <br><br>
