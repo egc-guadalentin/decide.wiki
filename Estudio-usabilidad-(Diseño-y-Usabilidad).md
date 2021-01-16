@@ -130,7 +130,7 @@ En cuanto a la arquitectura, decide cuenta con un total de 9 módulos todos ello
 
 A continuación, nos centraremos en las vistas e iremos mostrando posibles cambios necesarios para mejorar la experiencia del usuario en la plataforma.
 
-###VISTA 1 – ADMINISTRACIÓN DEL SITIO EN DJANGO
+##VISTA 1 – ADMINISTRACIÓN DEL SITIO EN DJANGO
 ![](https://i.postimg.cc/DyjSn1St/1-2.png)
 
 En esta vista nos encontramos un panel de administración de la aplicación donde podemos realizar diferentes funcionalidades actuando como desarrolladores de la plataforma. 
