@@ -113,3 +113,200 @@ Como no todos los dispositivos admiten javascript y necesitamos llegar a la mayo
 El equipo ha decidido que es importante añadir una vista home para que el usuario pueda navegar desde ella a los sitios importantes de forma fácil.
 Para esto, se ha creado una nueva vista y un nuevo html y se han editado las configuraciones para que al desplegar la web te lleve directamente a esta vista.
 Esta vista debe incluir un mensaje de bienvenida, un menú, un footer, un mensaje con indicaciones para que el usuario pueda entender mejor el funcionamiento de la web, y botones intuitivos para que redirijan al usuario a la vista deseada.
+
+## Estudio de las vistas de la aplicación
+En este informe mostraremos aspectos importantes en cuanto a la arquitectura y diseño de la aplicación en la que vamos a trabajar, concretamente, decide, una plataforma de voto electrónico. Este sistema surge a partir de la necesidad de tomar decisiones y aunque existen diferentes formas de llevarlo a cabo, no centraremos en el voto electrónico.
+
+En cuanto a la arquitectura, decide cuenta con un total de 9 módulos todos ellos independientes y conectados mediante peticiones API (requests).
+1.	Base
+2.	Auth
+3.	Census
+4.	Voting
+5.	Booth
+6.	Mixnet
+7.	Store
+8.	Postproc
+9.	Visualizer
+
+A continuación, nos centraremos en las vistas e iremos mostrando posibles cambios necesarios para mejorar la experiencia del usuario en la plataforma.
+
+#VISTA 1 – ADMINISTRACIÓN DEL SITIO EN DJANGO
+![](https://i.postimg.cc/DyjSn1St/1-2.png)
+
+En esta vista nos encontramos un panel de administración de la aplicación donde podemos realizar diferentes funcionalidades actuando como desarrolladores de la plataforma. 
+
+*	En AUTH TOKEN podemos añadir o modificar tokens existentes
+*	En AUTHENTICATION AND AUTHORIZATION podemos añadir y modificar usuarios o grupos para implementar la autenticación de votantes.
+*	En BASE podemos añadir y modificar autorizaciones y claves actuando este módulo como librería.
+*	En CENSUS se guarda quién puede votar y quién ha votado pudiendo añadir y modificar registros.
+*	En MIXNET se realiza la encriptación de los votos.
+*	En STORE se puede tanto añadir como modificar votos.
+*	En VOTING se pueden añadir y modificar las preguntas o votaciones.
+
+Posibles cambios a realizar
+
+1.	Podríamos hacer un panel de administración visualmente más llamativo aportando a cada un modulo un color y aportando otra distribución.
+2.	Podría aparecer una ventana emergente o pop up con más información en cuanto a la funcionalidad que se puede realizar en el mismo.
+3.	Se pueden aportar datos ya creados como por ejemplo en el módulo de “voting” que aparezcan las preguntas que están almacenadas.
+
+#VISTA 2 – VISTA DE TOKENS
+En esta vista aparecen todos los tokens asociados a la aplicación, y en ella se puede tanto ver los que hay como eliminar o añadir otros.
+
+![](https://i.postimg.cc/kXBbVjPn/2-2.png)
+
+![](https://i.postimg.cc/XJ90D65V/3-2.png)
+
+La visualización de la funcionalidad de eliminar resulta bastante ineficiente porque se debe poner primero la acción en el selector de arriba nombrado como action, después seleccionar el/los token/s a borrar y luego darle al botón de go. 
+
+Por otro lado, el botón de añadir está en un color poco llamativo por lo que no destaca en esta vista y uno se debe fijar más para poder reconocerlo.
+
+Posibles cambios a realizar
+
+1.	Podríamos incorporar en cada fila de los tokens un símbolo de eliminar para eliminarlo directamente sin necesidad de utilizar un selector.
+2.	Se debe modificar el botón de “añadir” por otro que destaque más visualmente.
+
+#VISTA 3 – VISTA DE AÑADIR UN NUEVO TOKEN
+
+En esta vista podemos modificar un token que aparezca en el selector o añadir uno nuevo. Se presenta como una interfaz poco intuitiva ya que parece que el selector se puede referir también a un nuevo token y podría separarse ambas funcionalidades.
+
+![](https://i.postimg.cc/j5t8Kp9q/4-2.png)
+
+Posibles cambios a realizar
+
+1.	Cambiar la estética de la interfaz.
+2.	Separar la funcionalidad editar con el selector del añadir para evitar confusiones.
+3.	Cambiar el color y diseño de los botones ya que los dos primeros cuesta leer lo que hay en su interior al haber poco contraste entre fondo y letra.
+
+#VISTA 4 – VISTA AUTHENTICATION AND AUTHORIZATION ADMINISTRATION
+
+En esta vista se muestran todos los usuarios que podrán tener ciertos privilegios dentro de la aplicación según se especifique y también se pueden crear o modificar los grupos. No queda bastante reflejado todo lo que se puede hacer en este modulo y es por ello que debería mostrar más información. 
+
+![](https://i.postimg.cc/B6bKxNPc/5.png)
+
+Posibles cambios a realizar
+
+1.	Cambiar la estética de la interfaz y aportar información de ayuda.
+2.	Añadir palabras claves como roles y otros datos de los mismos que sea importante a tener en cuenta.
+
+#VISTA 5 – VISTA DE GROUPS
+
+Esta interfaz resulta poco usable para el usuario debido a que se debe introducir el nombre o las iniciales exactas del grupo que se desea buscar. Esto puede resultar algo complejo si no nos acordamos como es exactamente.
+
+![](https://i.postimg.cc/HW7tRsj0/6.png)
+
+Posibles cambios a realizar
+
+1.	Cambiar la estética y diseño de la interfaz aportando colores diferentes y una colocación distinta.
+2.	Mostrar cuales son los grupos existentes.
+
+#VISTA 6 – VISTA DE AÑADIR UN GRUPO
+
+Esta interfaz resulta bastante intuitiva, pero carece de una buena estética por lo que sería conveniente aportar otro diseño. Además, se podría añadir información adicional que pudiera ser de gran utilidad o incluso de necesidad como, por ejemplo, definir en qué consiste cada permiso. 
+
+![](https://i.postimg.cc/KY61MFFF/7.png)
+
+#VISTA 7 – VISTA DE AÑADIR, MODIFICAR O BORRAR UN USUARIO
+
+En esta vista se puede añadir todos los usuarios que podrán acceder a la aplicación de decide tanto para votar como para acceder teniendo una serie de permisos superiores.
+Esta interfaz es bastante fácil de comprender ya que es muy intuitiva y además se muestran todos los usuarios registrados por lo que resulta bastante fácil el hecho de buscar uno concreto. 
+Sería recomendable cambiar el estilo y modificar el selector por botones, por ejemplo, uno para borrar, otro para editar y así con todas las operaciones generadas del selector superior. No debemos olvidar que el botón de “Add User” presenta un color con el que es difícil discernir las letras del fondo por lo que sería mejor cambiarle la apariencia.
+
+![](https://i.postimg.cc/76NqZyZK/8.png)
+
+Sería recomendable además especificar en que consiste cada permiso o estado de un usuario ya que puede ser necesario a la hora de registrar un nuevo usuario como un rol determinado.
+
+#VISTA 8 – VISTA DE MODIFICAR UN USUARIO
+
+Esta interfaz es muy sencilla ya que se sabe perfectamente lo que se pide en cada campo. Se debería modificar el color de los botones y la estética en general. Además, el link para modificar la contraseña es muy pequeño y no se puede ver a simple vista por lo que habría que mostrarlo más grande pudiendo mejorar su apariencia con por ejemplo un botón.
+
+![](https://i.postimg.cc/sDMCtW76/9.png)
+
+#VISTA 9 – VISTA DE BASE ADMINISTRATION
+
+En base administration se mostrará todo lo relativo a las autorizaciones y claves, pero a simple vista no se puede visualizar todo lo que puede ofrecer este módulo. Por lo que sería recomendable incorporar información adicional. 
+
+![](https://i.postimg.cc/0Nx32KKq/10.png)
+
+#VISTA 10 – VISTA DE SELECCIÓN DE AUTH
+
+Esta vista es muy similar a la de añadir un usuario y lo más importante sería modificar la apariencia incorporando colores diferente y una colocación diferente para los elementos de la vista.
+
+![](https://i.postimg.cc/2yBTxCLw/11.png)
+
+#VISTA 11 – VISTA DE AÑADIR NUEVA AUTORIZACION
+
+Esta vista debería ofrecer un patrón de ayuda para el campo Url ya que no es facil saber el formato y las características que debe tener este mismo. Además, se debería ofrecer información adicional y de esta forma saber para qué utilizaremos este dato.
+
+![](https://i.postimg.cc/13y2yNq1/12.png)
+
+#VISTA 12 – VISTA DE AÑADIR O MODIFICAR KEY
+
+Esta vista ofrece poca información sobre las funcionalidades que se pueden realizar y resulta ilegible saber qué hacer realmente si no tenemos un conocimiento claro de su finalidad. Se podría incorporar pop ups para ayudar al usuario en su comprensión.
+
+![](https://i.postimg.cc/ZYrw05Zb/13.png)
+
+#VISTA 13 – VISTA DE AÑADIR KEY
+
+Al igual que en la vista anterior, se debería incorporar información de ayuda para comprender mejor cada entrada del formulario. Además, se podría modificar el nombre de cada campo en vez de utilizar solamente una inicial.
+
+![](https://i.postimg.cc/pLyQQWNn/14.png)
+
+#VISTA 14 – VISTA DE CENSUS ADMINISTRATION
+
+En este módulo se implementará quienes serán los usuarios que pueden votar en determinadas votaciones y a continuación mostraremos los posibles cambios de las vistas que presenta.
+
+![](https://i.postimg.cc/Wb10jN1f/15.png)
+
+#VISTA 15 – VISTA DE AÑADIR O MODIFICAR UN CENSO
+
+En esta vista se deberá mejorar la estética implementada teniendo muy en cuenta el botón de añadir censo porque resulta difícil leer el texto de su interior. 
+
+![](https://i.postimg.cc/4xh7Nmkw/16.png)
+
+#VISTA 16 – VISTA DE AÑADIR UN CENSO 
+
+En esta vista sería recomendable mostrar cuales son las votaciones ya registradas en la aplicación, así como los usuarios existentes porque resulta complejo acordarse del id de cada elemento y además se podría permitir el seleccionar varios id de una determinada votación. Además, se podría mostrar el id acompañado de un guion con el nombre del usuario y del nombre de la votación en el caso acompañado al id de la votación. 
+
+![](https://i.postimg.cc/rynK1SqQ/17.png)
+
+#VISTA 17 – VISTA DE ASOCIAR VOTACIÓN A VOTANTE 
+
+En esta vista se podría aportar información extra para saber a que se refiere los campos A y B. También se podría mostrar un selector que cuente con todos los votantes existentes en la base de datos, así como las votaciones.
+
+![](https://i.postimg.cc/VNf8ZVRM/18.png)
+
+#VISTA 18 – VISTA DE CAMBIAR LA CONTRASEÑA 
+
+En esta vista se debería seguir el patrón de diseño establecido para el resto de vistas y además, en ella se podría mostrar colores cuando se va obteniendo una contraseña adecuada en el cambio.
+
+![](https://i.postimg.cc/SxqRqVdQ/19.png)
+
+#VISTA 19 – VISTA DE LOGIN
+
+En esta vista se podría cambiar considerablemente el aspecto modificando colores y el tipo de letra por ejemplo y además esta vista podría llevar a la interfaz de administración si tienes permiso para ello o llevarte a la interfaz de cabina si por el contrario no tienes ese privilegio.
+
+![](https://i.postimg.cc/Pfw5w0Fr/20.png)
+
+#VISTA 20 – VISTA DE USER EN AUTENTICACION 
+
+Esta es la vista relativa al usuario que interactuará con la aplicación y además de poder brindarle funcionalidades extras como modificar sus datos o ver su información personal podría ver cuales son las votaciones ya cerradas en las que ha participado y el resultado final de cada una. 
+
+![](https://i.postimg.cc/tgc91z3x/21.png)
+
+#VISTA 21 – VISTA DE REGISTRO 
+
+El usuario debe poder visualizar una vista donde pueda registrarse de la forma más intuitiva posible aportando patrones de ayuda si fuera necesario. 
+
+![](https://i.postimg.cc/3JhYDNvn/22.png)  
+
+#VISTA 22 – VISTA DE RECUENTO (POST PROCESADO) 
+
+En esta vista se debería de visualizar el resultado de las votaciones, es decir, el recuento final obtenido, aportando gráficas y contenido visual atractivo.
+
+![](https://i.postimg.cc/CLwpx232/23.png) 
+
+#VISTA 23 – VISTA DE VOTING 
+
+En esta vista se podría definir cuáles serán las futura votaciones y preguntas de la aplicación todo ello siguiendo los colores y armonía del resto de vistas.
+ 
+![](https://i.postimg.cc/bJfFFD85/24.png)
