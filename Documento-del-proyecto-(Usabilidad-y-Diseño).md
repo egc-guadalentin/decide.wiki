@@ -73,6 +73,8 @@ Este proyecto está formado mayoritariamente por código HTML, Bootstrap y archi
 
 En primer lugar se ha creado una vista de registro de usuarios para facilitar dicha actividad. En esta vista se proporciona al usuario la opción de seleccionar si tiene algún tipo de problema relacionado con el daltonismo, alojándose dicha información en la base de datos para su posterior consideración a la hora de mostrar todo el contenido de la web.
 ![](https://i.postimg.cc/3xKYsmcG/imagen1.png) 
+
+
 Las opciones son las siguientes:
 *	N. Estilo normal, para usuarios sin problemas de visión.
 *	T. Estilo x, para usuarios que tengan este tipo de daltonismo.	
@@ -82,23 +84,56 @@ La página de registro envía los datos de igual forma que el formulario de modi
 Se consideró también necesaria la creación de un index dónde el usuario sea redirigido cuando inicia decide, haciendo más fácil el uso de la aplicación y el inicio de sesión en esta.
 Se tuvo también en cuenta a las personas con dificultad de visión, para las que la letra por defecto de Decide pueda resultar complicada de ver. Para ello incorporamos dos botones para poder aumentar y disminuir el tamaño de la fuente al gusto del usuario. Para incorporar esta funcionalidad se utilizó código Javascript.
 Estos botones llaman a una función Javascript (cada uno de ellos tiene una función propia) que accede a los campos del estilo de cada elemento de texto de la vista en la que se encuentre el usuario en ese momento y los modifica aumentando o disminuye el valor actual según desee el usuario. Se estableció un máximo y un mínimo fijo, evitando así que la vista en cuestión perdiese su forma, ya que el aumento del tamaño de fuente ocasionaba el desorden de los elementos.
+
+
 ![](https://i.postimg.cc/zBDh3yvH/imagen2.png) 
+
+
 Ambas funciones tienen el mismo funcionamiento. El aumento o disminución será de 0.04 cada vez que el usuario haga click. Para cada elemento de texto de la página se crea un array que contiene todos los elementos con dicha etiqueta (en el primer bucle for se trabaja con la etiqueta HTML body) mediante un bucle for. Dentro del bucle se aumenta cada elemento de la página que contenga dicha etiqueta modificando el atributo style.fontSize de dicho elemento, que afecta al tamaño de la fuente.
+
+
 ![](https://i.postimg.cc/L8dZLChp/imagen3.png)
+
+
 Tanto la función de aumento como la de disminución llaman a otras dos funciones Javascript. Dichas funciones hacen lo siguiente: comprueban si se ha alcanzado el máximo que se ha establecido para el atributo “font-size” de la etiqueta <body>, que es la métrica que hemos seleccionado; si el font-size de <body> ha alcanzado dicho máximo o mínimo, la función coloca la propiedad disabled=disabled en el elemento HTML <button> correspondiente, de lo contrario, si no se ha alcanzado dicho máximo elimina dicha propiedad del elemento mencionado; en el caso de que no exista esa propiedad, este último paso no tiene ningún efecto sobre el elemento. Deshabilitando el botón impedimos que el usuario modifique la letra haciéndola demasiado pequeña o demasiado grade.
 Se ha incorporado también una guía para el uso de asistentes de voz recomendados. En todas las vistas se ha incorporado un botón para dicha función. El botón mencionado lleva a una nueva vista dónde el usuario podrá encontrar una guía detallada de instalación y uso de varios asistentes de voz recomendados para nuestra página.
+
+
 ![](https://i.postimg.cc/YCfjgtJ6/imagen4.png)
+
+
 El botón declarado mediante Bootstrap redirige de forma directa mediante el atributo onclick y href a la vista “helpvoiceassistant”.
+
+
 ![](https://i.postimg.cc/tC65Vmp3/imagen5.png)
+
+
 Dicha vista, además de contener texto plano explicativo e imágenes como guía de instalación de un asistente proporcionan links directos de instalación mediante el atributo href para instalar los asistentes recomendados.
 En cuanto a la nueva página de inicio creada, se ha incorporado un pop up de login, ya que atendiendo a la parte de diseño que también engloba este subsistema se creía que era más estético.
+
+
 ![](https://i.postimg.cc/cJxM2xYh/imagen6.png)
+
+
 Utilizando Bootstrap se ha creado el formulario que muestra el botón login una vez que el usuario hace click en él.
+
+
+
 ![](https://i.postimg.cc/VLXqNrW4/imagen7.png)
+
+
 Una vez el usuario envía el formulario, username y password se envían a la url que muestra la imagen mediane this.postData(“/gateway/authentication/page-login/”, this.form).
+
+
 ![](https://i.postimg.cc/85qvpNFq/imagen8.png)
+
+
 En el archivo urls.py del subsistema authentication se ha asignado la función PageLoginView al path ‘page-login’ que es dónde han sido enviados los datos del formulario cumplimentado.
+
+
 ![](https://i.postimg.cc/zDgWdb65/imagen9.png)
+
+
 La función PageLoginView en Python toma los datos del formulario haciendo uso de request.data.get y los asigna a una variable. Mediante comunicación con la API de Decide se hacen dos peticiones JSON, en primer lugar, obtenemos el token correspondiente al usuario y contraseña introducidos en el formulario y lo asignamos a la variable token y más tarde obtenemos la información del votante (el usuario en cuestión) mediante otra petición JSON.  A continuación, se comprueba si el campo “id” del votante obtenido está vacío; en ese caso significa que no se ha obtenido ningún usuario con los datos introducidos y por tanto el formulario devolverá un error HTTP 400 BAD REQUEST y no podrá iniciar sesión. En caso contrario, el token, id y username del usuario se almacenarán en una variable de sesión y el votante podrá iniciar sesión en la plataforma.
 Una vez que el usuario se ha logueado, se muestra la página principal de Decide. En la barra superior, se ha incorporado un selector que permite cambiar el modo de vista entre los estilos disponibles.
 ![](https://i.postimg.cc/mgbH2dD2/imagen10.png)
