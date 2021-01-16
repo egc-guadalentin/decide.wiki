@@ -130,7 +130,7 @@ En cuanto a la arquitectura, decide cuenta con un total de 9 módulos todos ello
 
 A continuación, nos centraremos en las vistas e iremos mostrando posibles cambios necesarios para mejorar la experiencia del usuario en la plataforma.
 
-#VISTA 1 – ADMINISTRACIÓN DEL SITIO EN DJANGO
+###VISTA 1 – ADMINISTRACIÓN DEL SITIO EN DJANGO
 ![](https://i.postimg.cc/DyjSn1St/1-2.png)
 
 En esta vista nos encontramos un panel de administración de la aplicación donde podemos realizar diferentes funcionalidades actuando como desarrolladores de la plataforma. 
@@ -149,7 +149,7 @@ Posibles cambios a realizar
 2.	Podría aparecer una ventana emergente o pop up con más información en cuanto a la funcionalidad que se puede realizar en el mismo.
 3.	Se pueden aportar datos ya creados como por ejemplo en el módulo de “voting” que aparezcan las preguntas que están almacenadas.
 
-#VISTA 2 – VISTA DE TOKENS
+###VISTA 2 – VISTA DE TOKENS
 En esta vista aparecen todos los tokens asociados a la aplicación, y en ella se puede tanto ver los que hay como eliminar o añadir otros.
 
 ![](https://i.postimg.cc/kXBbVjPn/2-2.png)
