@@ -2,7 +2,7 @@ Wiki del equipo de desarrollo del subsistema de visualización.
 
 ## Documentación
 
-[Descripción del sistema](https://github.com/egc-guadalentin/decide/wiki/Descripci%C3%B3n-del-sistema-visualizaci%C3%B3n)
+* [Descripción del sistema](https://github.com/egc-guadalentin/decide/wiki/Descripci%C3%B3n-del-sistema-visualizaci%C3%B3n)
 
 ## Actas de reunión
 
