@@ -105,10 +105,12 @@ Una vez que el usuario se ha logueado, se muestra la página principal de Decide
 El desplegable declarado mediante Bootstrap muestra todos los estilos disponibles en Decide recorriéndolos mediante el for indicado en la imagen y mostrando cada uno de ellos. Mediante la propiedad :active se muestra cuál es el que el usuario tiene ahora mismo asignado. Si el usuario selecciona un nuevo estilo, mediante la propiedad v-on:click:onChangeStyle, el desplegable llama a la función onChangeStyle que asignará el nuevo estilo seleccionado al usuario en cuestión.
 ![](https://i.postimg.cc/zXkyMnjm/imagen11.png)
 La función a la que se le pasa como parámetro el nuevo estilo seleccionado por el usuario en el desplegable envía dicha información junto al token del usuario almacenado en la variable de sesión a la url indicada en el método postData.
-![](https://i.postimg.cc/T10TkcXC/imagen12.png)
 En el fichero urls.py del subsistema authentication, se encuentra la url dónde se ha enviado la información anterior. Dicha url tiene asignada la función ChangeStyleView que se encuentra en views.py del mismo subsistema.
-![](https://i.postimg.cc/RZpfqc2r/imagen13.png)
+![](https://i.postimg.cc/T10TkcXC/imagen12.png)
 En primer lugar se valida tanto el token como el estilo seleccionado. De esta forma utilizando Python y JSON comprobamos que el estilo seleccionado pertenece a los disponibles en Decide y que el usuario está registrado en la plataforma como votante. A continuación, obtenemos mediante Python el usuario almacenado en la base de datos correspondiente al id obtenido mediante el token que se ha enviado en el postData anterior (UserProfile.objects.get(pk=user_id)) y accedemos a la propiedad style del usuario y la modificamos, asignando de esta forma el nuevo estilo seleccionado por el usuario en el desplegable y actualizamos de nuevo utilizando Python la propiedad en la base de datos mediante u.save(update_fields=[‘style’]).
+Además, no solo hemos querido hacer una aplicación más accesible para los votantes de la propia plataforma sino también para aquellos administradores que puedan hacer uso de la misma y no sepan con exactitud a que se refiere cada módulo de la aplicación decide. Hemos tenido esto muy presente a lo largo del desarrollo de nuestros estudios y es por ello que decidimos implementar en la vista de administración un pop up o también conocido como ventana emergente que hace referencia a un elemento a modo de publicidad con un objetivo principal el cual es aportar información extra en esa vista.
+![](https://i.postimg.cc/RZpfqc2r/imagen13.png)
+
 ![](https://i.postimg.cc/3NZ0hp2c/imagen14.png)
 Para realizar el pop up hemos hecho uso de etiquetas HTML donde se especifica el contenido que tendrá y ademas también hemos hecho uso de javaScript que reaccionará a los eventos producidos. 
 ![](https://i.postimg.cc/nrTrgxJ8/imagen15.png)
