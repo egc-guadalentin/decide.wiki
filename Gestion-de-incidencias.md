@@ -28,9 +28,9 @@ Será necesario añadir una etiqueta de prioridad (alta, media o baja), otra de 
 Mediante esta plantilla un equipo crea una incidencia dentro del repositorio del proyecto al subsistema al cual quiere informar de esta, se asignaría a los coordinadores externos de cada equipo y se le añadirían las etiquetas indicando la prioridad, estado y de qué tipo es la incidencia.
  
 Algunos ejemplos de incidencia creadas a lo largo del desarrollo son las siguientes:
-Del subsistema visualización al subsistema votaciones: https://github.com/egc-guadalentin/decide/issues/147
-
-Del subsistema votaciones al subsistema cabina: https://github.com/egc-guadalentin/decide/issues/87
+Del subsistema visualización al subsistema votaciones: [https://github.com/egc-guadalentin/decide/issues/147](https://github.com/egc-guadalentin/decide/issues/147)
+![Visualizacion a votaciones](https://lh6.googleusercontent.com/kqz99l0xGYwCyxg-MBSHXyR2SrQTEHndw5fJL_cb23GmJOW6HmpVZofCl42zIi69OUZGbqghyYCZBTa25JCSCUcVsIp8tov_g3gGFOdwhfaQMXxW7spS4nYcvkWSL2R6ivgRUnPS)
+Del subsistema votaciones al subsistema cabina: [https://github.com/egc-guadalentin/decide/issues/87](https://github.com/egc-guadalentin/decide/issues/87)
  
 Si tras recibir una incidencia un equipo no tuviese claro el soporte que debe ofrecer, los subsistemas se pondrían en contacto mediante una llamada en el canal de Discord de Decide Guadalentín. En esta llamada ambos equipos concretarán los detalles de la incidencia y se pondrían de acuerdo en como se requiere que se resuelva. Luego de que una incidencia haya sido resuelta el equipo que creó esa incidencia pasará a comprobar los cambios y aprobara la resolución de la incidencia.
  
@@ -44,6 +44,6 @@ Las personas involucradas realizarán los cambios oportunos en su rama correspon
 Una vez finalizado el cambio la persona que creó dicha issue validará los mismos.
 Si se cumple con la petición la persona que creó la issue la cerrará, dando por finalizado el proceso de gestión de incidencia.
 Un ejemplo de incidencia interna puede ser el siguiente:
-
+![Ejemplo de incidencia interna](https://lh3.googleusercontent.com/ua-0-gVwezAu2pqpkGT4CS7iDM99RtwcUNCqOjwSBOMeOI3gj1VyN6Q1XO2PnyF6WDfnP9WisI4sOO-pG7fDhhHxE93GFDFPGmYiEZzNBYLqOupzr4kRggziCETD4h6dAIUcatJo)
 En este caso el que crea la issue es el mismo asignado a ella, esto se puede dar, ya que hay que tener un registro de todos los cambios y modificaciones del proyecto y si una persona encuentra dentro de su misma tarea algún cambio que vea necesario para el proyecto deberá crear una incidencia para si mismo.
 
