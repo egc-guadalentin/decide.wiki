@@ -391,7 +391,7 @@ Por último, se ha establecido como recomendación, aunque no como obligación e
 
 Si no se desea hacer uso de ningún cliente también puede usarse la **[consola](https://codigofacilito.com/articulos/commits-administrar-tu-repositorio)** de Git.
 
-## Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+## Gestión de la construcción e integración contínua
 ### Introducción
 Para implementar integración continua en el proyecto se han estudiado las diversas técnicas posibles que se podían implementar y las herramientas que se podían utilizar para ello.
 
