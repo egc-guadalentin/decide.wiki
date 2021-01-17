@@ -60,7 +60,7 @@ Un ejemplo de incidencia creada se detalla en la siguiente imagen, se puede obse
 
 A continuación, en este apartado, se va a detallar mediante un ejemplo real el proceso completo de gestión de incidencias internas. En concreto la incidencia descrita en la imagen anterior, por la que atravesaremos todos los pasos hasta su completa finalización.
 
-![Ejemplo proceso de incidencia](https://drive.google.com/file/d/1t9oNPPvYvRgOM7Cd9wGpsqHVQyQ_MLhS/view?usp=sharing) 
+![Ejemplo proceso de incidencia](http://drive.google.com/uc?export=view&id=1t9oNPPvYvRgOM7Cd9wGpsqHVQyQ_MLhS) 
 
 El primer paso para la creación de la incidencia fue la asignación de forma interna, al miembro del equipo Gonzalo Guerrero, la realización de las pruebas de vistas para la creación de votaciones y su filtrado. Una vez fuese nombrado encargado y responsable de realizar la tarea la incidencia comenzó a ser detallada. 
 
