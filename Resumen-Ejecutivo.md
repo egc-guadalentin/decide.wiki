@@ -22,7 +22,7 @@ A esta tarea se ha dedicado José Manuel.
 | Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------------- | ----- | ------- | --- | ---- | ------ | ---------- |
 | Maria del Carmen (acabar)  | 52  | 6 |  ++567 --337  |  4  |  7  |  Gráficas votación 'Equality'  |
-| Alberto (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
+| Alberto (acabar)  | 69  | 18  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Diego (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Carlos (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Adrián (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
