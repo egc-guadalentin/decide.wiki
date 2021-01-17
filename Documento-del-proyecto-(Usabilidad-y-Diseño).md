@@ -183,7 +183,7 @@ Ambos botones tienen como clase “translate” y en el script JavaScript podemo
 
 ![](https://i.postimg.cc/DyHnZ05j/imagen16.png)
 
-
+En este [enlace](https://github.com/Orick08/Multilenguaje-JSON) podrá ver el repositorio del que hemos obtenido la información necesaria para realizar esta funcionalidad en nuestro proyecto.
 
 ## Visión global del proceso de desarrollo
 Cuando se trabaja en equipo es importante seguir un proceso de desarrollo claro e idéntico para la realización de todos los cambios en el proyecto. Seguir cada miembro un proceso distinto, puede conseguir que el proyecto no finalice o que no se consiga con la calidad esperada. Para ello, en nuestro subsistema hemos realizado siempre una serie de pasos para conseguir disminuir lo máximo posible el número de conflictos cuando se realiza un nuevo cambio.
