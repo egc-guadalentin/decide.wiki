@@ -105,6 +105,8 @@ Finalmente y una vez modificados los ficheros de la carpeta docker de decide (do
 
 Pese a no ser necesarios, los contenedores propios del despliegue de docker generados, han sido commiteados mediante docker container commit a docker hub bajo el repositorio de [marjimhar/decide_guadalentin](https://hub.docker.com/r/marjimhar/decide_guadalentin). Aquí se pueden ver las diversas imágenes que pueden hacerse pull desde cualquier entorno con docker instalado.
 
+Una vez traída las imágenes, debería ser posible correrlas mediante docker run, aunque si se ha realizado el docker compose en local y los contenedores han seguidos almacenados en el entorno de desarrollo, se puede emplear docker start para volver a lanzarlos y seguir utilizándolos desplegados por docker.
+
 ### Despliegue en la nube
 Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devcenter.heroku.com/articles/heroku-cli#download-and-install), ya que es una plataforma como servicio (PaaS) que nos permite desplegar facilmente. La herramienta nos permite desplegar la aplicación desde cualquier rama de Git. En nuestro caso, se ha hecho un despliegue de la rama de votaciones para probar el funcionamiento antes de hacer el despliegue de la rama **votaciones-heroku**. Gracias a la integración con [GIT](https://devcenter.heroku.com/articles/git) es fácil desplegar los cambios realizados en decide.
 Las liberaciones que se envían a Heroku deben haber pasado todos los test de [Travis](https://docs.travis-ci.com/user/for-beginners)y Codacy.
