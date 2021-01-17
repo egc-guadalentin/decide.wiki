@@ -118,3 +118,44 @@ Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Win
 > Añadimos nuestro usuario al grupo docker
 
 `sudo usermod -aG docker $USER`
+
+### Despliegue en la nube
+Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devcenter.heroku.com/articles/heroku-cli#download-and-install), ya que es una plataforma como servicio (PaaS) que nos permite desplegar facilmente. La herramienta nos permite desplegar la aplicación desde cualquier rama de Git. En nuestro caso, se ha hecho un despliegue de la rama de visualización para probar el funcionamiento antes de hacer el despliegue de la rama `main`. Gracias a la integración con [GIT](https://devcenter.heroku.com/articles/git) es fácil desplegar los cambios realizados en decide.
+Las liberaciones que se envían a Heroku deben haber pasado todos los test de [Travis](https://docs.travis-ci.com/user/for-beginners)y Codacy.
+Al actualizar el `main `en nuestro repositorio, Travis empezará a analizar la liberación y si pasa todas las pruebas mandará a Heroku el despliegue de la aplicación.
+
+![Heroku](https://ibb.co/qNbmv4M)
+
+Se puede acceder a la aplicación desplegada desde el siguiente enlace: [https://guadalentin-visualizacion.herokuapp.com/](https://guadalentin-visualizacion.herokuapp.com/)
+
+El procedimiento para realizar el despliegue con Heroku puede encontrarse en la Wiki de EGC. Es necesario disponer de una cuenta gratuita de Heroku para desplegar la aplicación.
+
+Es importante crear un fichero para guardar los valores del settings para la integración continua con travis como se indica en el apartado [Para travis](https://1984.lsi.us.es/wiki-egc/index.php/Integraci%C3%B3n_Continua_y_Despliegue_Continuo) y preparar el fichero .travis.yml 
+Una vez cubiertos todos los requisitos de las guías, el despliegue se realiza desde Heroku CLI con el siguiente comando:
+
+`git push heroku master`
+
+El primer paso una vez se despliega la aplicación en Heroku es crear un super usuario con el que poder acceder a la consola de administración. Esto se consigue con el siguiente comando:
+
+`heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
+
+Tras esto, la aplicación está desplegada en la url que hemos creado para el proyecto en Heroku. El siguiente paso sería acceder a la URL y loguearse con el super usuario que acabamos de crear.
+
+## Proceso definido para las entregas
+Las entregas han sido establecidas por el profesorado del departamento de lenguajes y sistemas informáticos de la universidad de Sevilla, siendo las fechas y objetivos de las mismas los siguientes:
+
+* **M0**	Inscripción de los equipos	        _30 de Octubre_
+* **M1**	Sistema funcionando con incremento	_6 de Noviembre_
+* **M2**	Seguimiento	                        _7 de Enero_
+* **M3**	Entrega y defensa de proyectos	        _Semana del 18 de enero_
+* **M4**	Mejoras	                                _5 de  Febrero_
+
+Tanto para la entrega M3 y M4 se entrega una liberación funcional extraída del [repositorio](https://github.com/egc-guadalentin/decide)del proyecto egc-guadalentón-decide, junto con la documentación del proyecto y la aplicación decide desplegada tanto en local, en los portátiles de los integrantes, como en la nube, pudiendo acceder desde cualquier navegador.
+
+## Política de nombrado e identificación de los entregables
+La política de versionado seguirá la siguiente estructura:
+
+> X.Y
+
+Donde X representa el milestone en concreto e Y representa el año en el que se realiza el despliegue.
+
