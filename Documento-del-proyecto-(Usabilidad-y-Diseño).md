@@ -26,12 +26,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | XX  | YY  | 2  | 10  | **Editar css actual y css para daltónicos** según los estudios de accesibilidad e **Implementar** la traducción de la web al español |
-| [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | XX  | YY  | 6  | 7  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
-| [Marín Serrano, María](https://github.com/Seelenfur)  | 32  | XX  | YY  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
-| [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | XX  | YY  | ZZ  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
-| [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | XX  | YY  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
-| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | XX  | YY  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
+| [Díaz Fernández, Marta](https://github.com/mardiafer13)  | HH  | 32  | 917  | 2  | 10  | **Editar css actual y css para daltónicos** según los estudios de accesibilidad e **Implementar** la traducción de la web al español |
+| [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | 15  | 551  | 6  | 7  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
+| [Marín Serrano, María](https://github.com/Seelenfur)  | 32  | 71  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
+| [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | 28  | 739  | ZZ  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
+| [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | 20  | 1198  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
+| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | 52  | 1797  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
