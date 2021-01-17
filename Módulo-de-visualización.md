@@ -3,16 +3,16 @@
 * Grupo 2
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
-* Milestone: M3
+* Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
 
-* José Manuel Villegas García (coordinador)
-* Alberto Murillo Jaenes
-* Adrián Roldan Rojo
-* Carlos J. Vida Peso	
-* Diego Horrillo Durán	
-* María del Carmen Llano Carmona
+* Horrillo Durán, Diego 
+* Llano Carmona, María del Carmen
+* Murillo Jaenes, Alberto 
+* Roldan Rojo, Adrián 	
+* Vida Peso, Carlos J. 	
+* Villegas García, José Manuel (coordinador)
 
 ## Documentación
 
