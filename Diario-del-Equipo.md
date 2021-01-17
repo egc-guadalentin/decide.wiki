@@ -6,31 +6,31 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del grupo:
-* García de la Poza, Raúl
-* Fernández de la Rosa, José Ramón
-* Masa Calderón, Alfonso
-* Raposo Díaz, Jorge
-* Ruiz-Mateos Ruiz de Lacanal, José Manuel
-* Sánchez Baleyrón, Daniel
+* [García de la Poza, Raúl](https://github.com/raugarde)
+* [Fernández de la Rosa, José Ramón](https://github.com/josferde5) (Coordinador)
+* [Masa Calderón, Alfonso](https://github.com/Fonx95)
+* [Raposo Díaz, Jorge](https://github.com/jorrapdia)
+* [Ruiz-Mateos Ruiz de Lacanal, José Manuel](https://github.com/Pruizma)
+* [Sánchez Baleyrón, Daniel](https://github.com/danimilles)
 
 ## Resumen del total de reuniones empleadas en el equipo
--	Total de reuniones: TR
--	Total de reuniones presenciales: TRP
--	Total de reuniones virtuales: RTV
--	Total de tiempo empleado en reuniones presenciales: TTRP
--	Total de tiempo empleado en reuniones virtuales: TTRP
+-	Total de reuniones: 6
+-	Total de reuniones presenciales: 0
+-	Total de reuniones virtuales: 6
+-	Total de tiempo empleado en reuniones presenciales: 0
+-	Total de tiempo empleado en reuniones virtuales: 5 horas 5 minutos
 
-Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
-ACTA 2020-01
-•	Asistentes: José Ramón Fenández de la Rosa, Alfonso Masa Calderón, José Manuel Ruiz-Mateos Ruiz de Lacanal, Raúl García de la Poza, Jorge Raposo Díaz, Daniel Sánchez Baleyrón.
-•	Tiempo de reunión: 1 h y 30 min. (Online)
-•	Fecha: 04/11/2020
-•	Acuerdos tomados:
-o	Acuerdo 2020-01-01: redacción del acuerdo con respecto a la pérdida de interés de los miembros.
-o	Acuerdo 2020-01-02: redacción del acuerdo con respecto a tener diferentes puntos de vista sobre algún tema del trabajo.
-o	Acuerdo 2020-01-03: redacción del acuerdo con respecto a la existencia de distintos niveles de interés entre los integrantes del equipo.
-o	Acuerdo 2020-01-04: redacción del acuerdo con respecto a la existencia de distintos niveles de habilidad entre los integrantes del equipo.
+### ACTA 2020-01
+* Asistentes: José Ramón Fenández de la Rosa, Alfonso Masa Calderón, José Manuel Ruiz-Mateos Ruiz de Lacanal, Raúl García de la Poza, Jorge Raposo Díaz, Daniel Sánchez Baleyrón.
+* Tiempo de reunión: 1 h y 30 min. (Online)
+* Fecha: 04/11/2020
+* Acuerdos tomados:
+  * Acuerdo 2020-01-01: redacción del acuerdo con respecto a la pérdida de interés de los miembros.
+  * Acuerdo 2020-01-02: redacción del acuerdo con respecto a tener diferentes puntos de vista sobre algún tema del trabajo.
+  * Acuerdo 2020-01-03: redacción del acuerdo con respecto a la existencia de distintos niveles de interés entre los integrantes del equipo.
+  * Acuerdo 2020-01-04: redacción del acuerdo con respecto a la existencia de distintos niveles de habilidad entre los integrantes del equipo.
 
 ACTA 2020-02
 •	Asistentes: José Ramón Fenández de la Rosa, Alfonso Masa Calderón, José Manuel Ruiz-Mateos Ruiz de Lacanal, Raúl García de la Poza, Jorge Raposo Díaz, Daniel Sánchez Baleyrón.
