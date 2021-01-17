@@ -5,7 +5,7 @@
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
 
-## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+### Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
 
 * [Díaz Fernández, Marta](https://github.com/mardiafer13) 7
 * [Ferández González, Marco Antonio](https://github.com/marfergon23)
@@ -14,11 +14,15 @@
 * [Romero Romo, Moisés](https://github.com/moiromrom)
 * [Sánchez León, Sergio](https://github.com/sersanleo) 10
 
-## Enlaces de interés:
+### Documentación del proyecto
+* [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-proyecto-(Usabilidad-y-Dise%C3%B1o))
+* [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Equipo-(Dise%C3%B1o-y-Usabilidad))
 
+### Enlaces de interés:
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
-* Sistema desplegado
-* Cualquier otro enlace de interés
+* [Sistema desplegado](https://egc-guadalentin-usabilidad.herokuapp.com/)
+* [Estudio de accesibilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-accesibilidad-(Dise%C3%B1o-y-Usabilidad))
+* [Estudio de usabilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-usabilidad-(Dise%C3%B1o-y-Usabilidad))
 
 ## Resumen ejecutivo
 
@@ -29,7 +33,7 @@
 | [Díaz Fernández, Marta](https://github.com/mardiafer13)  | 24  | 32  | 917  | 2  | 10  | **Editar css actual y css para daltónicos** según los estudios de accesibilidad e **Implementar** la traducción de la web al español y pop up de administración |
 | [Fernández González, Marco Antonio](https://github.com/marfergon23)  | 28  | 15  | 551  | 6  | 7  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
 | [Marín Serrano, María](https://github.com/Seelenfur)  | 54  | 71  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
-| [Parras Moreno, Alberto](https://github.com/albparmor2)  | 40  | 28  | 739  | ZZ  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
+| [Parras Moreno, Alberto](https://github.com/albparmor2)  | 40  | 28  | 739  | 10  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
 | [Romero Romo, Moisés](https://github.com/moiromrom)  | 24  | 20  | 1198  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
 | [Sánchez León, Sergio](https://github.com/sersanleo)  | 45  | 52  | 1797  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
 
@@ -46,11 +50,11 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Evidencias del número de líneas de código y commits:
   [imagen]
 * Evidencias del número de tests:
-  * **Marta**: t
-  * **Marco**: t
-  * **María**: t
-  * **Alberto**: t
-  * **Moisés**: t
+  * **Marta**: test_popup_admin.py y test_translation.py del módulo authentication.
+  * **Marco**: TestUI04_popup_login.py, TestUI07_login_success.py, TestUI08_login_fail.py y TestUI09_login_logout del módulo decide; tests de carga: Login, Logout y HelpVoiceAssisstant.
+  * **María**: "TestUI01_main_logo_main.py", "TestUI02_main_cambio_idioma.py", "TestUI03_main_voice_main.py" del módulo decide, "test_changestyle_tritanopia" y "test_changestyle_night" de "test.py" del módulo authentication.
+  * **Alberto**: Módulo decide: TestUI05_sign_up_success.py y TestUI06_sign_up_fail.py. Módulo authentication: test_signin_username_required, test_signin_password_required, test_signin_sex_required, test_signin_style_required, test_signin_email_format_invalid, test_signin_password_format_invalid, test_signin_user_already_exist y test_signin_success.
+  * **Moisés**: "TestUI_10_modify_success.py" del módulo decide.
   * **Sergio**: tests de carga Register y ModifyUser; test "test_getuser" de voting; tests "test_changestyle", "test_changestyle_inexistent_style" y "test_changestyle_inexistent_token" de authentication.
 
 #### Herramientas usadas para medir los indicadores:
