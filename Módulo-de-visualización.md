@@ -11,3 +11,8 @@ Wiki del equipo de desarrollo del subsistema de visualización.
 ## Actas de reunión
 
 * [Acta 14/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-14-12-2020-Visualización)
+* [Acta 28/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-28-12)
+* [Acta 04/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-04-01)
+* [Acta 05/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-05-01)
+* [Acta 09/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-09-01-2020-Visualizaci%C3%B3n)
+* [Acta 13/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-13-01-Visualizaci%C3%B3n)
