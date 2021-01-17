@@ -6,6 +6,8 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 
 * [Resumen Ejecutivo](https://github.com/egc-guadalentin/decide/wiki/Resumen-Ejecutivo-Votaciones)
 
+* [Descripción del sistema](https://github.com/egc-guadalentin/decide/wiki/Descripci%C3%B3n-del-sistema---Votaciones)
+
 * [Visión global del proceso de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Visi%C3%B3n-global-del-proceso-de-desarrollo-m%C3%B3dulo-de-votaci%C3%B3n)
 
 * [Entono de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Entorno-de-desarrollo-Votaciones)
