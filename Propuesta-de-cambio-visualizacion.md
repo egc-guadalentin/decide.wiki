@@ -21,9 +21,10 @@ La persona asignada deberá crear una rama con el nombre estipulado en la docume
 
 ## Implementación del cambio
 Un vez preparado el entorno, se hará los cambios necesarios para la creación de un nuevo tipo de gráficas para el tipo borda:
+
 En views.py añadimos el siguiente método:
 
-`def statistics_borda(self, context, voting):
+```def statistics_borda(self, context, voting):
         labels = []
         postproc = []
         votes = []
@@ -42,8 +43,65 @@ En views.py añadimos el siguiente método:
         context['votes'] = votes
         context['name'] = name
         context['desc'] = desc
-        return context`
+        return context
+```
 
+En visualizer.html añadimos dentro del html:
+
+```<script>
+        var ctx = document.getElementById('borda_chart').getContext('2d');
+        var chart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: {{labels|safe}},
+                datasets: [
+                    {
+                        label: 'Postproduccion',
+                        backgroundColor: 'rgba(0, 143, 251, 0.85)',
+                        borderColor: 'rgba(0, 143, 251, 0.85)',
+                        borderWidth: 1,
+                        data: {{postpro|safe}}
+                    },
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                legend: {
+                    position: "left"
+                },
+                title: {
+                    display: true,
+                    fontSize: 30,
+                    padding: 30,
+                    text: "Number of votes according to gender and options",
+                    fontColor:  'rgb(38, 50, 56)'
+                },
+                scales: {
+                    yAxes: [{
+                        ticks: {
+                        beginAtZero: true,
+                        stepSize: 1
+                        }
+                    }]
+                },
+                layout: {
+                    padding: {
+                        left: 50,
+                        right: 0,
+                        top: 70,
+                        bottom: 70
+                    }
+                }
+            }
+        });
+</script>
+```
+```{% elif postproc_type == 'BORDA' %}
+                        <div style="width: 100%; margin: 0 auto; position: relative;">
+                            <canvas id="borda_chart"></canvas>
+                        </div>
+```
 
 ## Commit y push
 Una vez implementado se realizara un commit con el formato descrito en la documentación en este caso seria de la siguiente manera:
