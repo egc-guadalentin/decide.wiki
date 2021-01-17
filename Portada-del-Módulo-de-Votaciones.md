@@ -4,6 +4,13 @@
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
 
+## Miembros del equipo
+* Baños González,Alejandro 10
+* Fernández Rodriguez,Andrés 10
+* Guerrero Luna,Gonzalo 10
+* Jiménez Hartman,Mario David 10
+* Santana Cordero,Alejandro 10
+* Santos Tirado,Carlos 10
 ## Actas de reunión
 
 * [Acta 31/10/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-30-10-2020-Votaciones)
