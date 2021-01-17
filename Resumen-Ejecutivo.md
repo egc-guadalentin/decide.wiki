@@ -21,11 +21,11 @@ A esta tarea se ha dedicado José Manuel.
 
 | Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------------- | ----- | ------- | --- | ---- | ------ | ---------- |
-| Maria del Carmen (acabar)  | 61  | 7 |  590  |  6  |  7  |  Gráficas votación 'Equality'  |
+| Maria del Carmen   | 61  | 7 |  590  |  6  |  7  |  Gráficas votación 'Equality'  |
 | Alberto Murillo Jaenes  | 66  | 13  |  583  |  6  |  8  |  Estadísticas globales de las votaciones en decide |
-| Diego (acabar)  | 58  | 15  |  280  |  5  |  6  |  Graficas para votaciones tipo 'Identity'  |
+| Diego   | 58  | 15  |  280  |  5  |  6  |  Graficas para votaciones tipo 'Identity'  |
 | Carlos J. Vida Peso  | 70  | 16  |  501  |  9  |  8  |  Recogida y visualización de estadísticas especificas de cada votación  |
-| Adrián (acabar)  | 69  | 18  |  1288  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
+| Adrián Roldan Rojo  | 69  | 18  |  1288  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
 | José Manuel Villegas García  | 75  | 14  |  1100  |  6  |  8  |  Gráficas para las votaciones de tipo "Escaño" |
 
 ## Integración con otros equipos
