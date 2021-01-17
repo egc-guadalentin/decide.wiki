@@ -8,3 +8,4 @@ Wiki del equipo de desarrollo del subsistema de visualización.
 * [Gestion del codigo fuente](https://github.com/egc-guadalentin/decide/wiki/Gestion-del-codigo-fuente-Visualizacion)
 * [Resumen ejecutivo](https://github.com/egc-guadalentin/decide/wiki/Resumen-Ejecutivo)
 * [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-equipo.-Visualizaci%C3%B3n)
+* [Entorno de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Entorno-de-Desarrollo-Visualizaci%C3%B3n)
