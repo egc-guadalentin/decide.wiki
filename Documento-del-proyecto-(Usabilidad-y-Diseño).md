@@ -27,11 +27,11 @@
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Díaz Fernández, Marta](https://github.com/mardiafer13)  | 24  | 32  | 917  | 2  | 10  | **Editar css actual y css para daltónicos** según los estudios de accesibilidad e **Implementar** la traducción de la web al español y pop up de administración |
-| [Ferández González, Marco Antonio](https://github.com/marfergon23)  | HH  | 15  | 551  | 6  | 7  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
-| [Marín Serrano, María](https://github.com/Seelenfur)  | 32  | 71  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
-| [Parras Moreno, Alberto](https://github.com/albparmor2)  | HH  | 28  | 739  | ZZ  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
-| [Romero Romo, Moisés](https://github.com/moiromrom)  | HH  | 20  | 1198  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
-| [Sánchez León, Sergio](https://github.com/sersanleo)  | HH  | 52  | 1797  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
+| [Fernández González, Marco Antonio](https://github.com/marfergon23)  | 28  | 15  | 551  | 6  | 7  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
+| [Marín Serrano, María](https://github.com/Seelenfur)  | 54  | 71  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
+| [Parras Moreno, Alberto](https://github.com/albparmor2)  | 40  | 28  | 739  | ZZ  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
+| [Romero Romo, Moisés](https://github.com/moiromrom)  | 24  | 20  | 1198  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
+| [Sánchez León, Sergio](https://github.com/sersanleo)  | 45  | 52  | 1797  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -40,20 +40,32 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
+**Evidencias**
+* [Evidencias del conteo de horas](https://drive.google.com/file/d/1yR3gDBZ7W9papOoRp9Au1ChNVcWvSAD1/view?usp=sharing)
+* [Evidencias de las issues](https://github.com/egc-guadalentin/decide/projects/5)
+* Evidencias del número de líneas de código y commits:
+  [imagen]
+* Evidencias del número de tests:
+  * **Marta**: t
+  * **Marco**: t
+  * **María**: t
+  * **Alberto**: t
+  * **Moisés**: t
+  * **Sergio**: tests de carga Register y ModifyUser; test "test_getuser" de voting; tests "test_changestyle", "test_changestyle_inexistent_style" y "test_changestyle_inexistent_token" de authentication.
+
 #### Herramientas usadas para medir los indicadores:
-* **Github** para medir la cantidad de aportaciones al código y las tareas de cada miembro del equipo.
 * **Clockify** para medir el tiempo empleado en cada tarea y en total por cada miembro del equipo.
-* **Consola de comandos** para medit los commits hechos por cada miembro y las líneas de código añadidas y eliminadas por estos. (Comando usado: git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}')
+* **GitHub y consola de comandos** para controlar las tareas, medir los commits hechos por cada miembro y las líneas de código añadidas y eliminadas por estos. (Comando usado: git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}')
 
 ### Integración con otros equipos
 Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipos son los siguientes:
 
 * [Decide-Full-Guadalentin-Votacion](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones): implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones. Nos hemos integrado con ellos a través de incidencias. En concreto, nos pidieron:
-* Indicar las posibles opciones para rellenar el campo de "Sexo" y "Estilo" al crear un usuario.
+  * Indicar las posibles opciones para rellenar el campo de "Sexo" y "Estilo" al crear un usuario.
 * [Decide-Full-Guadalentin-Postprocesado](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado): se han encargado de añadir distintos tipos de recuentos de votos en el backend.
 * [Decide-Full-Guadalentin-Cabina](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n): crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la página principal "home" creada por nuestro equipo. Además, hemos incluido en las vistas de Cabina el logotipo de decide (creado por nosotros), el cual, al clicarlo, te redirige a nuestra página principal. También nos hemos integrado con este grupo mediante incidencias. Concretamente, nos pidieron:
-* Añadir el logotipo a sus vistas.
-* Arreglar algunas ventanas emergentes que no eran responsive.
+  * Añadir el logotipo a sus vistas.
+  * Arreglar algunas ventanas emergentes que no eran responsive.
 * [Decide-Full-Guadalentin-Visualizacion](): muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la página principal "home" creada por nuestro equipo. Además, hemos añadido a sus vistas el logotipo de decide, creado por nosotros, para acceder mediante él a la página principal y agilizar la navegación.
 
 En cuanto a la integración de los miembros del equipo, hemos estado todos en comunicación. Para hacer más ameno esta comunicación, cada equipo ha elegido a uno de ellos como coordinador, para reunirse con el resto de coordinadores de una a dos veces a la semana para facilitar la integración y estar todos al día del avance de cada equipo.
@@ -750,9 +762,6 @@ Por último queremos proponer una serie de mejoras para el sistema de Decide y l
 
 * Abordar al principio del curso con mayor detalle algunos conceptos sobre el código desarrollado en Decide. Con esto no nos referimos a comprender cómo se maneja el proyecto y las diferentes funcionalidades que tiene implementado (objetivo que se busca con el proyecto, saber evolucionar un código ya realizado), sino a conocer más a fondo algunas de las instrucciones más utilizadas y características dentro de Python y Django que se usen en el proyecto. Para este caso, sería recomendable hacer una pequeña guía para orientar a los alumnos, ya que algunos de los compañeros del equipo no habían visto a fondo el lenguaje de programación Python ni Django anteriormente en la carrera, lo cual nos ha dificultado empezar a trabajar al principio.
 
-* Configurar el proyecto desde el sistema operativo Windows. Tener que utilizar para el proyecto el sistema operativo Linux, hace que se vuelva más tedioso, ya que la mayoría de los compañeros del equipo tenemos Windows en nuestro ordenador. Por ello debemos hacer una partición del disco para instalar Linux o utilizar una máquina virtual para ello, lo cual ha provocado muchos errores posteriormente.
+*Configurar el proyecto desde el sistema operativo Windows. Tener que utilizar para el proyecto el sistema operativo Linux, hace que se vuelva más tedioso, ya que la mayoría de los compañeros del equipo tenemos Windows en nuestro ordenador. Por ello debemos hacer una partición del disco para instalar Linux o utilizar una máquina virtual para ello, lo cual ha provocado muchos errores posteriormente.
 
-* En cuanto al proyecto, el trabajar con varios equipos a la vez hace que se forme un equipo enorme. Lo cual produce que la comunicación sea muy difícil entre los miembros del equipo. Por ello, se deberían tratar más directrices de cómo llevar esto mejor para conseguir una mejor fluidez e integración entre los equipos.
-
-
-
+*En cuanto al proyecto, el trabajar con varios equipos a la vez hace que se forme un equipo enorme. Lo cual produce que la comunicación sea muy difícil entre los miembros del equipo. Por ello, se deberían tratar más directrices de cómo llevar esto mejor para conseguir una mejor fluidez e integración entre los equipos.
