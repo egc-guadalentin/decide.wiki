@@ -7,12 +7,4 @@ Wiki del equipo de desarrollo del subsistema de visualización.
 * [Gestion de incidencias](https://github.com/egc-guadalentin/decide/wiki/Gestion-de-incidencias)
 * [Gestion del codigo fuente](https://github.com/egc-guadalentin/decide/wiki/Gestion-del-codigo-fuente-Visualizacion)
 * [Resumen ejecutivo](https://github.com/egc-guadalentin/decide/wiki/Resumen-Ejecutivo)
-* Diario del equipo
-## Actas de reunión
-
-* [Acta 14/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-14-12-Visualizaci%C3%B3n)
-* [Acta 28/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-28-12-Visualizaci%C3%B3n)
-* [Acta 04/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-04-01-Visualizaci%C3%B3n)
-* [Acta 05/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-05-01-Visualizaci%C3%B3n)
-* [Acta 09/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-09-01-Visualizaci%C3%B3n)
-* [Acta 13/01/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-13-01-Visualizaci%C3%B3n)
+* [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-equipo.-Visualizaci%C3%B3n)
