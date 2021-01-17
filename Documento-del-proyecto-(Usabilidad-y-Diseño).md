@@ -633,6 +633,27 @@ Donde X representa el milestone en concreto e Y representa el año en el que se 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ## Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+En cuanto a las conclusiones de nuestro proyecto cabe destacar que hemos aprendido a trabajar con el framework de desarrollo web Django, con el que hemos adquirido un mayor conocimiento del lenguaje de programación Python aunque también hemos trabajado con otros lenguajes como JSON y JavaScript. 
+
+Hemos aprendido a realizar mejoras sobre un proyecto ya creado, del que a priori no teníamos conocimientos del mismo y hemos tenido la ayuda de la documentación de Django para avanzar.
+
+También hemos aprendido a integrarnos con un gran número de personas estableciendo políticas comunes para conseguir un mismo objetivo. Además hemos aprendido a gestionar el código y todas las aportaciones de cada miembro con el uso de la herramienta GitHub donde hemos seguido la estrategia GitFlow donde cada subsistema establecía su propia política de ramas.
+
+Además nos hemos familiarizado con herramientas como virtualBox, WSL, incluso algunos hemos aprendido a realizar particiones del sistema operativo de nuestros propios ordenadores. 
+
+Así mismo, hemos trabajado en el despliegue de la aplicación decide con heroku cuya empresa ofrece plataformas como servicios permitiéndonos despreocuparnos del mantenimiento de la infraestructura.
+
+Por otro lado, herramientas como Travis y Codacy nos han ayudado a comprobar el estado de nuestro proyecto y nos han ayudado a controlar la gestión del código.
+
+
+Por último queremos proponer una serie de mejoras para el sistema de Decide y la docencia del curso. Las mejoras propuestas son las siguientes:
+
+* Abordar al principio del curso con mayor detalle algunos conceptos sobre el código desarrollado en Decide. Con esto no nos referimos a comprender cómo se maneja el proyecto y las diferentes funcionalidades que tiene implementado (objetivo que se busca con el proyecto, saber evolucionar un código ya realizado), sino a conocer más a fondo algunas de las instrucciones más utilizadas y características dentro de Python y Django que se usen en el proyecto. Para este caso, sería recomendable hacer una pequeña guía para orientar a los alumnos, ya que algunos de los compañeros del equipo no habían visto a fondo el lenguaje de programación Python ni Django anteriormente en la carrera, lo cual nos ha dificultado empezar a trabajar al principio.
+
+*Configurar el proyecto desde el sistema operativo Windows. Tener que utilizar para el proyecto el sistema operativo Linux, hace que se vuelva más tedioso, ya que la mayoría de los compañeros del equipo tenemos Windows en nuestro ordenador. Por ello debemos hacer una partición del disco para instalar Linux o utilizar una máquina virtual para ello, lo cual ha provocado muchos errores posteriormente.
+
+*En cuanto al proyecto, el trabajar con varios equipos a la vez hace que se forme un equipo enorme. Lo cual produce que la comunicación sea muy difícil entre los miembros del equipo. Por ello, se deberían tratar más directrices de cómo llevar esto mejor para conseguir una mejor fluidez e integración entre los equipos.
+
 
 
