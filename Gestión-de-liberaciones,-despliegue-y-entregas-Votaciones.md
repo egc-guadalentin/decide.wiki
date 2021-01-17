@@ -59,9 +59,6 @@ Tras estos pasos podemos lanzar decide en local como cualquier aplicación de dj
 
 `python3 ./manage.py runserver`
 
-### Despliegue en máquinas virtuales.
-De forma análoga, es posible desplegar decide en una máquina virtual. Es importante abrir los puertos correspondientes en la máquina virtual para permitir el acceso a la aplicación.
-También es posible hacer uso de Vagrant y Ansible.
 ### Despliegue en contenedores
 Otra forma de desplegar decide es haciendo uso de contenedores. Es posible ejecutar decide con Docker o [Podman](https://podman.io/).
 De forma análoga al despliegue en local, se puede seguir el apartado “Ejecutar con docker” en el fichero [README.md](https://github.com/egc-guadalentin/decide/blob/master/requirements.txt)para hacer el despliegue mediante contenedores.
@@ -103,6 +100,10 @@ Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Win
 > Añadimos nuestro usuario al grupo docker
 
 `sudo usermod -aG docker $USER`
+
+Finalmente y una vez modificados los ficheros de la carpeta docker de decide (docker-compose.yml, docker-settings.py y por supuesto el Dockerfile), se procede a hacer un docker compose que permite crear unos contenedores para correr la aplicación. Posteriormente, se puede acceder perfectamente a la aplicación mediante localhost:8000 y estará completamente funcional desplegada por docker, consumiendo muchos menos recursos que mediante máquinas virtuales.
+
+Pese a no ser necesarios, los contenedores propios del despliegue de docker generados, han sido commiteados mediante docker container commit a docker hub bajo el repositorio de [marjimhar/decide_guadalentin](https://hub.docker.com/r/marjimhar/decide_guadalentin). Aquí se pueden ver las diversas imágenes que pueden hacerse pull desde cualquier entorno con docker instalado.
 
 ### Despliegue en la nube
 Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devcenter.heroku.com/articles/heroku-cli#download-and-install), ya que es una plataforma como servicio (PaaS) que nos permite desplegar facilmente. La herramienta nos permite desplegar la aplicación desde cualquier rama de Git. En nuestro caso, se ha hecho un despliegue de la rama de votaciones para probar el funcionamiento antes de hacer el despliegue de la rama **votaciones-heroku**. Gracias a la integración con [GIT](https://devcenter.heroku.com/articles/git) es fácil desplegar los cambios realizados en decide.
