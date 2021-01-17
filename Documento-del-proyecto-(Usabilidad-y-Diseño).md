@@ -5,7 +5,7 @@
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
 
-### Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+### Miembros del equipo:
 
 * [Díaz Fernández, Marta](https://github.com/mardiafer13) 7
 * [Ferández González, Marco Antonio](https://github.com/marfergon23) 8
@@ -328,7 +328,7 @@ Sea cual sea la instalación realizada, para trabajar con nuestro proyecto decid
 11. Crear un superuser con "./manage.py createsuperuser", rellenando los campos que nos pide.
 12. Ejecutar con "./manage.py runserver".
 
-## Gestión de incidencias (1.500 palabras aproximadamente)
+## Gestión de incidencias
 ### Herramientas para Gestionar las incidencias
 
 La gestión de incidencia se administra a través de tareas de [GitHub](https://github.com/). En concreto, en el apartado de [issues](https://github.com/egc-guadalentin/decide/issues) del repositorio [Decide Guadalentín](https://github.com/egc-guadalentin/decide) se podrán crear y visualizar las incidencias generadas por los diferentes subsistemas. Por otro lado, todos los problemas ocasionados por las incidencias se podrán comunicar a través del grupo de WhatsApp de los coordinadores o acordando una reunión en el canal de Decide Guadalentín.
