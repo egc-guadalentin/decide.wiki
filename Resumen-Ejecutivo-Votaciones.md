@@ -8,7 +8,7 @@
 | [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | 78 | [18](https://github.com/egc-guadalentin/decide/commits/develop?author=marjimhar1) | 1187| 15 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Amarjimhar1) | xx |
 | [Santana Cordero, Alejandro](https://github.com/alesancor) | 75 | [15](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalesancor) | 971 | 11 | [17](https://github.com/egc-guadalentin/decide/issues/assigned/alesancor) | xx |
 | [Santos Tirado, Carlos](https://github.com/carsantir) | 79 | [28](https://github.com/egc-guadalentin/decide/commits/develop?author=carsantir) | 1072 | 24 | [17](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Acarsantir) | xx |
-| **TOTAL** | xx | 109 | 6.145 | XX | 90 | |
+| **TOTAL** | 459 | 109 | 6.145 | 82 | 90 | |
 
 # Evidencias de las horas 
 ![image](https://user-images.githubusercontent.com/60976606/104857399-a955ed00-5918-11eb-814f-018a1ff45cca.png)
