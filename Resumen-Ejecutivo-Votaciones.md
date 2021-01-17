@@ -8,7 +8,7 @@
 | [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | xx | [18](https://github.com/egc-guadalentin/decide/commits/develop?author=marjimhar1) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Amarjimhar1) | xx |
 | [Santana Cordero, Alejandro](https://github.com/alesancor) | xx | [15](https://github.com/egc-guadalentin/decide/commits/develop?author=alesancor) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalesancor) | xx |
 | [Santos Tirado, Carlos](https://github.com/carsantir) | xx | [28](https://github.com/egc-guadalentin/decide/commits/develop?author=carsantir) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Acarsantir) | xx |
-| **TOTAL** | xx | xx | xx | xx | xx | |
+| **TOTAL** | xx | 109 | xx | xx | xx | |
 
 
 ### Integración con otros equipos
