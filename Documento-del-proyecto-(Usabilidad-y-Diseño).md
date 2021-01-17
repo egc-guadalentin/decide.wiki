@@ -592,7 +592,7 @@ En caso de que el problema provenga de Codacy, se deberá identificar el causant
 * **Issue**: Cambios como problemas, mejoras o fallos que se detectan al analizar el código y se deben solucionar. Codacy cuenta los issues añadidos a cada commit y los que ya existian y se han resuelto.
 
 
-## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+## Gestión de liberaciones, despliegue y entregas
 En este apartado se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto decide-full-guadalentín-visualización.
 Para la gestión de liberaciones, despliegue y entregas hemos decidido coordinarnos la organización Full-Guadalentín completa y realizar un único despliegue de la aplicación en producción. El despliegue del sistema se hará de forma automática cuando en la rama `Master` del repositorio se detecte algún cambio. Para ello, haremos uso de herramientas de automatización de builds como Travis.
 
