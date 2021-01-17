@@ -24,3 +24,5 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 * [Política de pruebas del proyecto](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-pruebas-de-votaciones)
 
 * [Plantilla para la Gestión de Incidencias Internas](https://github.com/egc-guadalentin/decide/wiki/Plantilla%20para%20la%20Gestión%20de%20Incidencias%20Internas)
+
+* [Plantilla para la Gestión de Incidencias Externas](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias-externas.)
