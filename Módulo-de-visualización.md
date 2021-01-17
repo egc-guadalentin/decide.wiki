@@ -9,3 +9,4 @@ Wiki del equipo de desarrollo del subsistema de visualización.
 * [Resumen ejecutivo](https://github.com/egc-guadalentin/decide/wiki/Resumen-Ejecutivo)
 * [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-equipo.-Visualizaci%C3%B3n)
 * [Entorno de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Entorno-de-Desarrollo-Visualizaci%C3%B3n)
+* [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Propuesta-de-cambio-visualizacion)
