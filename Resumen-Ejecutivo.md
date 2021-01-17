@@ -24,7 +24,7 @@ A esta tarea se ha dedicado José Manuel.
 | Maria del Carmen (acabar)  | 52  | 7 |  224  |  6  |  7  |  Gráficas votación 'Equality'  |
 | Alberto Murillo Jaenes  | 66  | 13  |  583  |  6  |  8  |  Estadísticas globales de las votaciones en decide |
 | Diego (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
-| Carlos (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
+| Carlos J. Vida Peso  | 70  | 16  |  ++501 --215  |  9  |  8  |  Recogida y visualización de estadísticas especificas de cada votación  |
 | Adrián (acabar)  | 69  | 18  |  ++3177 --1889  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
 | José Manuel Villegas García  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 
