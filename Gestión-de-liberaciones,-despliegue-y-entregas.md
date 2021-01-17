@@ -8,7 +8,7 @@ Para la gestión de liberaciones, despliegue y entregas hemos decidido coordinar
 Las liberaciones son iteraciones de software implementables que se empaquetan y distribuyen con el objetivo de que la utilicen otras personas. 
 Estas liberaciones se basan en los [tags](https://docs.github.com/en/github/administering-a-repository/viewing-your-repositorys-releases-and-tags) de Git, que señalan un punto específico en el historial del repositorio. A partir de un tag, se crea una nueva liberación.
 
-![GIT BRANCH](https://ibb.co/FV2FB9R)
+![GIT BRANCH](https://i.ibb.co/Hd6jr05/git-branch.jpg)
 
 Una liberación siempre vendrá de la rama `master `del proyecto. El desarrollo de cada modulo se da lugar en ramas diferentes, que se integran posteriormente para unificar todos los cambios, mejoras y solución de errores. Para que un cambio importante o solución de error que se realice en una rama externa llegue a la rama `master`, se tiene que realizar un mergeo de esa rama con master.
 
@@ -111,7 +111,7 @@ Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devce
 Las liberaciones que se envían a Heroku deben haber pasado todos los test de [Travis](https://docs.travis-ci.com/user/for-beginners)y Codacy.
 Al actualizar el `main `en nuestro repositorio, Travis empezará a analizar la liberación y si pasa todas las pruebas mandará a Heroku el despliegue de la aplicación.
 
-![Heroku](https://ibb.co/qNbmv4M)
+![Heroku](https://i.ibb.co/v32LSrx/heroku.jpg)
 
 Se puede acceder a la aplicación desplegada desde el siguiente enlace: [https://guadalentin-visualizacion.herokuapp.com/](https://guadalentin-visualizacion.herokuapp.com/)
 
