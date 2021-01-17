@@ -69,7 +69,7 @@ En cuanto a la integración de los miembros del equipo, hemos estado todos en co
 * Para que un trabajo de integración funcione, todos los miembros deben cooperar y estar de acuerdo. Es importante buscar el bien común para que el resultado final sea bueno.
 * Es muy importante tener claro qué va a hacer cada equipo desde el primer momento para que no se pisen las tareas.
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 En este apartado se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Decide-Full-Guadalentín-Usabilidad se trata de un proyecto que añade funcionalidad extra al proyecto ya existente en Django de Decide. La funcionalidad esencial de nuestro proyecto es hacer que la interfaz existente sea más accesible para los usuarios, en nuestro caso, nos hemos centrado en hacerla más accesible a usuarios con problemas de visión como el daltonismo o dificultad de visión en general.
 
 Este proyecto está formado mayoritariamente por código HTML, Bootstrap y archivos .css, haciendo uso también de Python para la comunicación con otros subsistemas o con la base de datos.
