@@ -4,7 +4,7 @@ A continuación se detallan las mejoras funcionales que se han añadido al proye
 * Se ha añadido la visualización de una lista en la que se muestren todas las votaciones en las cuales estás censado, pudiendo mostrarlas todas si eres el administrador del sistema. Estas se pueden filtrar por empezadas, sin empezar, finalizadas sin recuento y finalizadas con recuento.
 * Se ha añadido la visualización de estadísticas, el cual muestra con tablas unos datos u otros dependiendo del tipo de recuento del que se trate. Además, se muestran estadísticas como el censo o las fechas de la votación en el transcurso de esta, sin que haya finalizado aún.
 * Se ha añadido una visualización de estadísticas globales del sistema en forma de tabla, las cuales incluyen pero no se limita a: número total de votaciones, número total de votos, número total de personas censadas, el porcentaje de voto y de abstención, la media de votos y de censo, etc.
-* Se ha añadido una visualización en forma de gráficas para PATATA
+* Se ha añadido una visualización de gráficas para el tipo de votación EQUALITY, donde mostraremos los resultados de dicha votación, el número de hombres y mujeres que han votado según la opción y el porcentaje de hombres y mujeres censados.
 * Se ha añadido una visualización en forma de gráficas para PATATA
 * Se ha añadido una visualización en forma de gráficas para PATATA
 
