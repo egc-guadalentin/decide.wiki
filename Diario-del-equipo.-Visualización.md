@@ -9,9 +9,9 @@
 * Diego 
 
 ## Resumen del total de las reuniones del equipo
-* Total de reuniones: 7
+* Total de reuniones: 6
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales:7
+* Total de reuniones virtuales: 6
 * Total de tiempo empleado en reuniones presenciales: 0
 * Total de tiempo empleado en reuniones virtuales: 11h 30m
 
