@@ -25,3 +25,10 @@ A esta tarea se ha dedicado José Manuel.
 | Carlos (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Adrián (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | José Manuel Villegas García  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
+
+# Integración con otros equipos
+A continuación vamos a detallar los procesos en los que se ha realizado integración dentro del sistema Guadalentín
+
+- decide-full-guadalentin-postprocesado: Con el equipo de postprocesado hemos necesitado una comunicación contínua ya que, para visualización es el módulo más importante debido a que la mayoría de resultados que tomamos de las votaciones pertenecen a postprocesado. Además el grupo de postprocesado introdujo nuevos tipos de recuento de votaciones que nosotros decidimos poder visualizar, por lo tanto realizamos la integración para entender qué tipo de dato recibíamos. 
+
+- decide-full-guadalentín-usabilidad: con el equipo de usabilidad necesitamos entendernos para concluir los colores que la interfaz iba a tener, además de añadir el logotipo en el menú superior.
