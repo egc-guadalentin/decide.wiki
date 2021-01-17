@@ -11,6 +11,14 @@
 * Jiménez Hartman,Mario David 10
 * Santana Cordero,Alejandro 10
 * Santos Tirado,Carlos 10
+
+** Enlaces de interés
+* [Enlace al repositorio de código](https://github.com/egc-guadalentin/decide/tree/votaciones)
+* [Enlace al Tablero Kanban del equipo](https://github.com/egc-guadalentin/decide/projects/3)
+* [Despliegue del proyecto]
+* [Diario del equipo]
+* [Documento del proyecto]
+
 ## Actas de reunión
 
 * [Acta 31/10/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-30-10-2020-Votaciones)
