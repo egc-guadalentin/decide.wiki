@@ -1,7 +1,7 @@
 # Gestión de liberaciones, despliegue y entregas
 
 En este apartado se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto decide-full-guadalentin-votaciones.
-Pese a formar parte de la coordinación Full-Guadalentín se ha decidido que cada subsistema realice su propio despliegue para evitar complicaciones de cara a futuras defensas. El despliegue del sistema se hará en la rama **votaciones-heroku** del repositorio.
+Pese a formar parte de la coordinación Full-Guadalentín en un inicio se planteó el proceso de realizar una liberación funcional o despliegue de forma única y común para todos los equipos coordinados. Tras varias reuniones y preguntar aseveración a los tutores de la asignatura se ha decidido que cada subsistema realice su propio despliegue para evitar complicaciones de cara a futuras defensas. El despliegue del sistema se hará en la rama **votaciones-heroku** del repositorio, rama decidida por los miembros del equipo para evitar hacer commits innecesarios sobre la rama master. Pese a ello, dicha rama debe contener todos los cambios y las últimas novedades para que el despliegue esté lo más completo posible
 
 ## Proceso definido para las liberaciones 
 
@@ -28,10 +28,10 @@ Este tipo de licencia copyleft tiene, entre otras, las siguientes condiciones a 
 * Se permite la distribución y modificación del código bajo las mismas condiciones de licencia.
 
 ## Proceso definido para el despliegue
-Aunque decide se contiene en un entorno de integración continua, el despliegue la aplicación decide se puede realizar en varios entornos. 
+Aunque decide se contiene en un entorno de integración continua, el despliegue la aplicación decide se puede realizar en varios entornos. A continuación se va a detallar las distintas formas de desplegar la aplicación, ya sea en local, mediante contenedores como docker o en remoto empleando Heroku.
 
 ### Despliegue en local
-Para el despliegue en local se usarán equipos con sistema operativo Linux. También es posible ejecutarlo con [Windows Subsystem for Linux](https://es.wikipedia.org/wiki/Windows_Subsystem_for_Linux).  Es necesario seguir la siguiente [guía](https://docs.microsoft.com/es-es/windows/python/web-frameworks) para preparar el entorno WSL.
+Para el despliegue en local se usarán equipos con sistema operativo Linux. También es posible ejecutarlo con [Windows Subsystem for Linux](https://es.wikipedia.org/wiki/Windows_Subsystem_for_Linux).  Es necesario seguir la siguiente [guía](https://docs.microsoft.com/es-es/windows/python/web-frameworks) para preparar el entorno WSL. Además dicha virtualización también fue realizada sobre un entorno de desarrollo sobre MacOS, aunque el proceso seguido para alcanzar los resultados fue bastante similar al de Windows.
 
 Para ejecutar decide, se debe cumplir una serie de requisitos recogidos en el fichero [requirements.txt](https://github.com/egc-guadalentin/decide/blob/master/requirements.txt). Los requisitos principales son contar con Python 3 y Django. Es preferible trabajar con entornos virtuales de Python ya que eso ayuda al desarrollo a la hora de pasar a diferentes ramas, ya que algunas ramas pueden tener requisitos de paquetes diferentes al `main `en algunos momentos del desarrollo.
 
