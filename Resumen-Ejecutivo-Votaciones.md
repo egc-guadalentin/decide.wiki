@@ -6,7 +6,7 @@
 | [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | xx | [17](https://github.com/egc-guadalentin/decide/commits/develop?author=andferrod3) | 538 | xx | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aandferrod3) | xx |
 | [Guerrero Luna, Gonzalo](https://github.com/gonguelun) | xx | [16](https://github.com/egc-guadalentin/decide/commits/develop?author=gonguelun) | 1346 | xx | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Agonguelun) | xx |
 | [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | 78 | [18](https://github.com/egc-guadalentin/decide/commits/develop?author=marjimhar1) | 1187| 15 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Amarjimhar1) | xx |
-| [Santana Cordero, Alejandro](https://github.com/alesancor) | 75 | [15](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalesancor) | 971 | 11 | [17](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalesancor) | xx |
+| [Santana Cordero, Alejandro](https://github.com/alesancor) | 75 | [15](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalesancor) | 971 | 11 | [17](https://github.com/egc-guadalentin/decide/issues/assigned/alesancor) | xx |
 | [Santos Tirado, Carlos](https://github.com/carsantir) | XX | [28](https://github.com/egc-guadalentin/decide/commits/develop?author=carsantir) | 1072 | 24 | [17](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Acarsantir) | xx |
 | **TOTAL** | xx | 109 | xx | xx | xx | |
 
