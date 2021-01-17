@@ -6,7 +6,6 @@
 
 * José Ramón Fenández de la Rosa (Coordinador)
 * Raúl García de la Poza
-* Alfonso Masa Calderón
 * Jorge Raposo Díaz
 * José Manuel Ruiz-Mateos Ruiz de Lacanal
 * Daniel Sánchez Baleyrón
