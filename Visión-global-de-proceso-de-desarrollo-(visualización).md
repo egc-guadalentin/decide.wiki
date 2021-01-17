@@ -9,8 +9,6 @@ Durante el proceso de desarrollo nos encontraremos distintas fases, desde las pr
 6. Se realiza un 'pull request' a la rama de desarrollo 'visualización'.
 7. Una vez que los cambios esten ya probado en la rama de desarrollo, se mergean con la rama 'visualizacion-deployment'. Esta rama será usada para desplegar el sistema en producción.
 
-***
-
 A continuación se propone un ejemplo para afianzar la explicación de las distintas fases:
 
 ### Funcionalidad: Añadir la visualización de los resultados de las votaciones de tipo 'EQUALITY'
@@ -126,5 +124,15 @@ El siguiente script contiene todas las opciones para crear la gráfica de los re
 **7. Una vez que los cambios esten ya probado en la rama de desarrollo, se mergean con la rama 'visualizacion-deployment'. Esta rama será usada para desplegar el sistema en producción:**
 
 ![Deploy](https://i.ibb.co/PQNynFv/Deploy.png)
+
+***
+
+### Implementación
+Para implementar nuevos cambios, el equipo decide-full-guadalentin-visualizacion usarán distintos IDEs, como por ejemplo PyCharm o Visual Studio Code, ambos incluyen Git, que será usado para la gestión de ramas y código, siempre respetando los criterios grupales de equipo.
+
+### Despliegue
+Para probar los nuevos cambios se usarán distintas maquinas, dependiendo de cada miembro del grupo. En concreto son: VirtualBox con Ubuntu  20.04, y afitrión, Kali Linux 20.04 y Ubuntu 20.04. 
+Para el despliegue en producción se usará como proveedor Heroku.
+
 
 
