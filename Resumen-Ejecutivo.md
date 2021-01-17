@@ -14,7 +14,7 @@ María del Carmen se encargó de la resolución de este incremento.
 En las vistas de tipo identidad decidimos mostrar solamente un tipo de gráfico que permitiera ver la resolución de la votación ya que para este tipo de votaciones no hay que aplicar ninguna fórmula extra para realizar el procesado de votos, es decir todos los votos cuentan lo mismo en el post-procesado. 
 Así, Diego se encargó de esta tarea. 
 
-Para la visualización de los gráficos de tipo Escaño mostramos dos gráficas diferentes, permitiendo por una parte la visualización de el número de votos, es decir los resultados que se obtendrían si la votacion fuera de tipo Identidad, y por otro lado la gráfica que permite ver los resultados tras el recuento. Permitiendo así ver por una parte el número de votos que cada opción ha recibido y por otra parte cómo estos resultados han impactado sobre los resultados. 
+Para la visualización de los gráficos de tipo Escaño mostramos dos gráficas diferentes, permitiendo por una parte la visualización de el número de votos, es decir los resultados que se obtendrían si la votación fuera de tipo Identidad, y por otro lado la gráfica que permite ver los resultados tras el recuento. Permitiendo así ver por una parte el número de votos que cada opción ha recibido y por otra parte cómo estos resultados han impactado sobre los resultados. 
 A esta tarea se ha dedicado José Manuel. 
 
 ## Indicadores del proyecto
@@ -22,10 +22,10 @@ A esta tarea se ha dedicado José Manuel.
 | Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------------- | ----- | ------- | --- | ---- | ------ | ---------- |
 | Maria del Carmen (acabar)  | 52  | 7 |  224  |  6  |  7  |  Gráficas votación 'Equality'  |
-| Alberto (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
+| Alberto Murillo Jaenes  | 66  | 13  |  583  |  6  |  8  |  Estadísticas globales de las votaciones en decide |
 | Diego (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Carlos (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
-| Adrián (acabar)  | 69  | 18  |  ++3177 --1889  |  6  |  11  |  Listado de votaciones con filtrado y busqueda  |
+| Adrián (acabar)  | 69  | 18  |  ++3177 --1889  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
 | José Manuel Villegas García  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 
 ## Integración con otros equipos
