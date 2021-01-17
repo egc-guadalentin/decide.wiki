@@ -11,7 +11,7 @@
 | **TOTAL** | xx | 109 | 6.145 | XX | 90 | |
 
 # Evidencias de las horas 
-![evidencias de las horas dedicadas al proyecto](https://drive.google.com/file/d/1LlX-GulWizDctrGGmjIsZLCbykEgl6Qh/view?usp=sharing)
+![image](https://user-images.githubusercontent.com/60976606/104857399-a955ed00-5918-11eb-814f-018a1ff45cca.png)
 ### Integración con otros equipos
 Nos hemos integrado de una manera u otra con todos los subsistemas del proyecto, ya que todos, o bien nos han abierto issues, o bien les hemos abierto issues a ellos. Además de los subsistemas con los que estamos directamente relacionados como son cabina o postprocesado. A continuación se explican concretamente los casos en los que nos hemos tenido que integrar y de qué manera lo hemos hecho.
 * decide-full-guadalentin-visualizacion: Hemos tenido que integrarnos con visualización ya que, por un fallo en el modelo de votings, al crear una votación sin importar el tipo e iniciarla, al acceder al visualizador con el Id que corresponde, les daba un error _'AttributeError: 'ManeRelatedManager' object has no attribute 'desc''_ al intentar acceder a los detalles de una votación. Nos abrieron una [issue](https://github.com/egc-guadalentin/decide/issues/147) con una propuesta de mejora y procedimos a solucionar el problema.
