@@ -1,4 +1,18 @@
-Wiki del equipo de desarrollo del subsistema de visualización.
+Decide-Full-Guadalentín-Visualización
+
+* Grupo 2
+* Curso escolar: 2020/2021
+* Asignatura: Evolución y gestión de la configuración
+* Milestone: M3
+
+## Miembros del equipo
+
+* José Manuel Villegas García (coordinador)
+* Alberto Murillo Jaenes
+* Adrián Roldan Rojo
+* Carlos J. Vida Peso	
+* Diego Horrillo Durán	
+* María del Carmen Llano Carmona
 
 ## Documentación
 
