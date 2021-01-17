@@ -23,26 +23,26 @@ La persona asignada deberá crear una rama con el nombre estipulado en la docume
 Un vez preparado el entorno, se hará los cambios necesarios para la creación de un nuevo tipo de gráficas para el tipo borda:
 En views.py añadimos el siguiente método:
 
-`def statistics_borda(self, context, voting):`
-        `labels = []`
-        `postproc = []`
-        `votes = []`
-        `points = voting['postproc'][0]['options'][0]['points']`
-        `question = voting['postproc'][0]['options'][0]['question']`
-        `type = voting['postproc'][0]["type"]`
-        `name = voting["name"]`
-        `desc = voting["desc"]`
-        `for option in voting['postproc'][0]['options']:`
-            `labels.append(option['option'])`
-            `postproc.append((option['postproc']))`
-            `votes.append(option['votes'])`
+`def statistics_borda(self, context, voting):
+        labels = []
+        postproc = []
+        votes = []
+        points = voting['postproc'][0]['options'][0]['points']
+        question = voting['postproc'][0]['options'][0]['question']
+        type = voting['postproc'][0]["type"]
+        name = voting["name"]
+        desc = voting["desc"]
+        for option in voting['postproc'][0]['options']:
+            labels.append(option['option'])
+            postproc.append((option['postproc']))
+            votes.append(option['votes'])
 
-        `context['labels'] = labels`
-        `context['postpro'] = postproc`
-        `context['votes'] = votes`
-        `context['name'] = name`
-        `context['desc'] = desc`
-        `return context`
+        context['labels'] = labels
+        context['postpro'] = postproc
+        context['votes'] = votes
+        context['name'] = name
+        context['desc'] = desc
+        return context`
 
 
 ## Commit y push
