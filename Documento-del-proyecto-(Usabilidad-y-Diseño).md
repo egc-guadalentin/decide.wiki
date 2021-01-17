@@ -183,7 +183,7 @@ Ambos botones tienen como clase “translate” y en el script JavaScript podemo
 
 
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 Cuando se trabaja en equipo es importante seguir un proceso de desarrollo claro e idéntico para la realización de todos los cambios en el proyecto. Seguir cada miembro un proceso distinto, puede conseguir que el proyecto no finalice o que no se consiga con la calidad esperada. Para ello, en nuestro subsistema hemos realizado siempre una serie de pasos para conseguir disminuir lo máximo posible el número de conflictos cuando se realiza un nuevo cambio.
 
 En este punto trataremos todo el proceso de desarrollo con detalle, explicando todos los pasos realizados desde que se plantea un cambio hasta que se pone realmente en producción. Esta política ha sido seguida en todo momento por el equipo, para mejorar la comunicación de este, promoviendo que los cambios que se vayan a realizar sean aprobados por todos los miembros del equipo. De esta forma, si algún miembro del equipo no considera uno de los cambios planteados viable para el proyecto puede dar su opinión y su pensamiento sobre modificaciones para este cambio.
