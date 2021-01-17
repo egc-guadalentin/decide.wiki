@@ -49,7 +49,7 @@ Una vez clonada la rama en el ordenador donde se encuentra el entorno de desarro
   ```
   <button class="translate" id="fr">Français</button>
   ```
-  ![](https://i.postimg.cc/HJN0cs0C/FOTO3.jpg)
+  ![](https://i.postimg.cc/tTqBcsY7/FOTO3.jpg)
 
 #### Para la tarea de diseño (footers y botón):
 * giergeoirgjeorg
