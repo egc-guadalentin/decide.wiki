@@ -173,6 +173,8 @@ Hemos creado dos funciones, una con la que mostrar el contenido, es decir la ven
 Con document.getElementById() recogemos una referencia a ese elemento por su id. Si existe el elemento cuyo id es btn-abrir-popup, y por tanto es distinto a null significa que se ha pulsado el botón de la ventana emergente. Con la etiqueta HTML <div class=”overlay”> pretendemos mostrar un fondo con el que provocar una sensación óptica donde el único elemento que debe destacar es el pop up en el centro de la vista por ello oscurecemos dicho overlay con css. 
 Cuando se produce el evento de pulsa el botón automáticamente se añade el atributo active en las etiquetas HTML que se corresponden con overlay y popup haciendo así que se visualice tanto el fondo de la vista como la ventana emergente en sí. Cuando se le da al boton de elliminar que tiene un simbolo de una x, se hace el mismo proceso pero inversamente, eliminando de la clase “activate” para que desaparezca de la vista inicial.
 
+En este [enlace](https://github.com/falconmasters/codigo-base-tutorial-popup-animado) podrá ver el repositorio del que hemos obtenido la información necesaria para adaptarlo a nuestro proyecto.
+
 Por otro lado, no solo hemos pensado en aquellas personas que tienen dificultades visuales, modificando los colores de la web, sino que también hemos contemplado la idea de implementar traducciones en el proyecto. Para ello hemos utilizado JSON, JavaScript y hemos importado los recursos necesarios de jQuery. 
 
 ![](https://i.postimg.cc/nrTrgxJ8/imagen15.png)
