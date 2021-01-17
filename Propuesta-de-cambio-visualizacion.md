@@ -8,11 +8,11 @@ Esta issue sera asignada a una persona encargada de esa parte del proyecto, en e
 
 ## Preparación de la rama y el entorno
 La persona asignada deberá crear una rama con el nombre estipulado en la documentación, en nuestro caso seria **visualizacion-nombredelapersona**. En el caso de que la rama este creada este se traerá todos los cambios que haya en la rama **develop** de nuestro modulo, en este caso se tendría que traer los cambios de la rama **Visualizacion**, una vez creada la rama la persona implicada se la traerá a su entorno de desarrollo local. En el caso que lo requiera deberá realizar la creacion de la base de datos y la migración de los datos con los siguientes comandos:
-**sudo su - postgres**
-**psql**
-**create database decide owner decide;**
-**./manage.py makemigrations**
-**./manage.py migrate**
+`**sudo su - postgres**`
+`**psql**`
+`**create database decide owner decide;**`
+`**./manage.py makemigrations**`
+`**./manage.py migrate**`
 
 ## Implementación del cambio
 Un vez preparado el entorno, se hará los cambios necesarios para la creación de un nuevo tipo de gráficas para el tipo borda
