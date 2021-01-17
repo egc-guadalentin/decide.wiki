@@ -28,7 +28,7 @@ Una vez clonada la rama en el ordenador donde se encuentra el entorno de desarro
       }
   });
   ```
-  ![](https://postimg.cc/SXR7xzMr)
+![](https://postimg.cc/SXR7xzMr)
 * En el archivo **decide/base/static/js/lang.json** se deberá añadir las traducciones correspondientes al nuevo idioma a agregar (francés):
   ```
   "fr":{
