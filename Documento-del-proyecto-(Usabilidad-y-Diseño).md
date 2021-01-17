@@ -48,10 +48,13 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Integración con otros equipos
 Nos hemos integrado con otros cuatro equipos, pues hemos optado por intentar sacar la mayor nota y ponernos a prueba a nosotros mismos. Estos cuatro equipos son los siguientes:
 
-* [Decide-Full-Guadalentin-Votacion](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones): implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones.
+* [Decide-Full-Guadalentin-Votacion](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones): implementan nuevos tipos de votaciones para el sistema Decide, como votaciones de múltiples respuestas y votaciones en las que enumerar la preferencia de las opciones. Nos hemos integrado con ellos a través de incidencias. En concreto, nos pidieron:
+* Indicar las posibles opciones para rellenar el campo de "Sexo" y "Estilo" al crear un usuario.
 * [Decide-Full-Guadalentin-Postprocesado](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-de-Postprocesado): se han encargado de añadir distintos tipos de recuentos de votos en el backend.
-* [Decide-Full-Guadalentin-Cabina](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n): crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la vista "home" creada por nuestro equipo.
-* [Decide-Full-Guadalentin-Visualizacion](): muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la vista "home" creada por nuestro equipo.
+* [Decide-Full-Guadalentin-Cabina](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n): crean unas vistas donde los usuarios acceden para ver las votaciones y participar en ellas. Se accede a la cabina de votación desde la página principal "home" creada por nuestro equipo. Además, hemos incluido en las vistas de Cabina el logotipo de decide (creado por nosotros), el cual, al clicarlo, te redirige a nuestra página principal. También nos hemos integrado con este grupo mediante incidencias. Concretamente, nos pidieron:
+* Añadir el logotipo a sus vistas.
+* Arreglar algunas ventanas emergentes que no eran responsive.
+* [Decide-Full-Guadalentin-Visualizacion](): muestran los resultados de las votaciones realizadas. Se accede a la visualización de resultados desde la página principal "home" creada por nuestro equipo. Además, hemos añadido a sus vistas el logotipo de decide, creado por nosotros, para acceder mediante él a la página principal y agilizar la navegación.
 
 En cuanto a la integración de los miembros del equipo, hemos estado todos en comunicación. Para hacer más ameno esta comunicación, cada equipo ha elegido a uno de ellos como coordinador, para reunirse con el resto de coordinadores de una a dos veces a la semana para facilitar la integración y estar todos al día del avance de cada equipo.
 
