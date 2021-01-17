@@ -2,12 +2,12 @@
 ### Indicadores de Proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
-| [Baños González, Alejandro](https://github.com/alebangon) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=alebangon) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalebangon) | xx |
-| [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=andferrod3) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aandferrod3) | xx |
-| [Guerrero Luna, Gonzalo](https://github.com/gonguelun) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=gonguelun) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Agonguelun) | xx |
-| [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=marjimhar1) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Amarjimhar1) | xx |
-| [Santana Cordero, Alejandro](https://github.com/alesancor) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=alesancor) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalesancor) | xx |
-| [Santos Tirado, Carlos](https://github.com/carsantir) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=carsantir) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Acarsantir) | xx |
+| [Baños González, Alejandro](https://github.com/alebangon) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=alebangon) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalebangon) | xx |
+| [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=andferrod3) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aandferrod3) | xx |
+| [Guerrero Luna, Gonzalo](https://github.com/gonguelun) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=gonguelun) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Agonguelun) | xx |
+| [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=marjimhar1) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Amarjimhar1) | xx |
+| [Santana Cordero, Alejandro](https://github.com/alesancor) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=alesancor) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalesancor) | xx |
+| [Santos Tirado, Carlos](https://github.com/carsantir) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=carsantir) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Acarsantir) | xx |
 | **TOTAL** | xx | xx | xx | xx | xx | |
 
 
