@@ -2,15 +2,16 @@
 ### Indicadores de Proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
-| [Baños González, Alejandro](https://github.com/alebangon) | xx | [15](https://github.com/egc-guadalentin/decide/commits/develop?author=alebangon) | 1031 | xx | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalebangon) | xx |
-| [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | xx | [17](https://github.com/egc-guadalentin/decide/commits/develop?author=andferrod3) | 538 | 78 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aandferrod3) | xx |
+| [Baños González, Alejandro](https://github.com/alebangon) | 75 | [15](https://github.com/egc-guadalentin/decide/commits/develop?author=alebangon) | 1031 | 7 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalebangon) | xx |
+| [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | 74 | [17](https://github.com/egc-guadalentin/decide/commits/develop?author=andferrod3) | 538 | 14 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aandferrod3) | xx |
 | [Guerrero Luna, Gonzalo](https://github.com/gonguelun) | 78 | [16](https://github.com/egc-guadalentin/decide/commits/develop?author=gonguelun) | 1346 | 11 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Agonguelun) | xx |
 | [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | 78 | [18](https://github.com/egc-guadalentin/decide/commits/develop?author=marjimhar1) | 1187| 15 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Amarjimhar1) | xx |
 | [Santana Cordero, Alejandro](https://github.com/alesancor) | 75 | [15](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalesancor) | 971 | 11 | [17](https://github.com/egc-guadalentin/decide/issues/assigned/alesancor) | xx |
 | [Santos Tirado, Carlos](https://github.com/carsantir) | XX | [28](https://github.com/egc-guadalentin/decide/commits/develop?author=carsantir) | 1072 | 24 | [17](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Acarsantir) | xx |
 | **TOTAL** | xx | 109 | 6.145 | XX | 90 | |
 
-
+# Evidencias de las horas 
+![evidencias de las horas dedicadas al proyecto](drive.google.com/uc?export=view&id=1LlX-GulWizDctrGGmjIsZLCbykEgl6Qh)
 ### Integración con otros equipos
 Nos hemos integrado de una manera u otra con todos los subsistemas del proyecto, ya que todos, o bien nos han abierto issues, o bien les hemos abierto issues a ellos. Además de los subsistemas con los que estamos directamente relacionados como son cabina o postprocesado. A continuación se explican concretamente los casos en los que nos hemos tenido que integrar y de qué manera lo hemos hecho.
 * decide-full-guadalentin-visualizacion: Hemos tenido que integrarnos con visualización ya que, por un fallo en el modelo de votings, al crear una votación sin importar el tipo e iniciarla, al acceder al visualizador con el Id que corresponde, les daba un error _'AttributeError: 'ManeRelatedManager' object has no attribute 'desc''_ al intentar acceder a los detalles de una votación. Nos abrieron una [issue](https://github.com/egc-guadalentin/decide/issues/147) con una propuesta de mejora y procedimos a solucionar el problema.
