@@ -2,7 +2,7 @@
 
 - Pagina principal del **módulo cabina de votación**: [booth](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-cabina-de-votaci%C3%B3n)
 
-- Pagina principal del **módulo de votaciones**: [votings](https://github.com/egc-guadalentin/decide/wiki/M%C3%B3dulo-votaciones)
+- Pagina principal del **módulo de votaciones**: [votings](https://github.com/egc-guadalentin/decide/wiki/Portada-del-M%C3%B3dulo-de-Votaciones)
 
 - Pagina principal del **módulo de diseño y usabilidad**: [design](https://github.com/egc-guadalentin/decide/wiki/Portada-(Dise%C3%B1o-y-Usabilidad))
 
