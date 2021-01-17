@@ -5,8 +5,8 @@ A continuación se detallan las mejoras funcionales que se han añadido al proye
 * Se ha añadido la visualización de estadísticas, el cual muestra con tablas unos datos u otros dependiendo del tipo de recuento del que se trate. Además, se muestran estadísticas como el censo o las fechas de la votación en el transcurso de esta, sin que haya finalizado aún.
 * Se ha añadido una visualización de estadísticas globales del sistema en forma de tabla, las cuales incluyen pero no se limita a: número total de votaciones, número total de votos, número total de personas censadas, el porcentaje de voto y de abstención, la media de votos y de censo, etc.
 * Se ha añadido una visualización de gráficas para el tipo de votación EQUALITY, donde mostraremos los resultados de dicha votación, el número de hombres y mujeres que han votado según la opción y el porcentaje de hombres y mujeres censados.
-* Se ha añadido una visualización en forma de gráficas para PATATA
-* Se ha añadido una visualización en forma de gráficas para PATATA
+* Se ha añadido una visualización de gráficas para el tipo de votación IDENTITY, mostrando únicamente los resultados de este tipo de votación, y el resto de recuentos que tienen el mismo tipo de datos que esta.
+* Se ha añadido una visualización de gráficas para el tipo de votación HONDT, donde se muestran los resultados y el atributo point, que es un atributo especifico que se obtiene en este tipo de recuento.
 
 Desde el punto de vista arquitectónico, el módulo de visualización recibe los datos de postprocesado en forma de un JSON junto con el campo de postproc, en el cual se indica el número de votos o escaños correspondientes a cada opción tras el postprocesado. En visualización cogemos todos estos datos y les damos forma, mostrándolos mediante gráficas o tablas, para que puedan verse los resultados de una forma clara y limpia. Estos datos finalmente se muestran al usuario. 
 
@@ -29,7 +29,7 @@ La estructura del mismo es muy simple, en primer lugar, todas las vistas están 
 
 * `/visualizer/templates/visualizer/globalVisualizer.html`: Esta vista se sitúa en la url `/visualizer/global` y muestra las estadísticas globales del sistema, como se comentó anteriormente, dando una visión global de todas las votaciones que se han ido realizando mediante decide. En esta vista solo se tienen en cuenta las votaciones finalizadas.
 
-* `/visualizer/templates/visualizer/visualizer.html`: Esta vista se sitúa en la url `/visualizer/<int:voting_id>/` y muestra mediante graficas los datos de la votación. Esta grafica cambia dependiendo del tipo de votación, siendo `equality`, `identity` o `borda`.
+* `/visualizer/templates/visualizer/visualizer.html`: Esta vista se sitúa en la url `/visualizer/<int:voting_id>/` y muestra mediante graficas los datos de la votación. Esta grafica cambia dependiendo del tipo de votación, siendo `equality`, `identity` o `hondt`.
 
 En resumen, la estructura finalmente seria:
 
@@ -72,7 +72,7 @@ Además de la cabecera de decide, la cual se ha dejado estática gracias a esta 
 ```
 La mayoría de la funcionalidad que tienen estas vistas esta implementado en `views.py` del módulo de visualización. Todas siguen un esquema similar, por lo que se va a enseñar la estructura del pintado de graficas al considerarla de mayor complejidad.
 
-Para el pintado de graficas se ha rediseñado el método `get_context_data`. En este, ahora se hace una comprobación entre 3 tipos de recuentos, `identity`, `equality` y `borda`, y dependiendo del tipo de recuento, redirecciona a un método concreto para ese tipo de recuento. Estos son `statistics_identity`, `statistics_equality` y `statistics_points`. Además, se comprueba que efectivamente puedes acceder a la visualización de esa gráfica comprobando que estas en el censo o eres un administrador, y teniendo en cuenta que esa gráfica este finalizada y se haya realizado ya el recuento.
+Para el pintado de graficas se ha rediseñado el método `get_context_data`. En este, ahora se hace una comprobación entre 3 tipos de recuentos, `identity`, `equality` y `hondt`, y dependiendo del tipo de recuento, redirecciona a un método concreto para ese tipo de recuento. Estos son `statistics_identity`, `statistics_equality` y `statistics_points`. Además, se comprueba que efectivamente puedes acceder a la visualización de esa gráfica comprobando que estas en el censo o eres un administrador, y teniendo en cuenta que esa gráfica este finalizada y se haya realizado ya el recuento.
 
 ```python
     def get_context_data(self, **kwargs):  
