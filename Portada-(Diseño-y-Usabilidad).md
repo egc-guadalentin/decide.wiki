@@ -8,7 +8,7 @@
 * [Díaz Fernández, Marta](https://github.com/mardiafer13) 7
 * [Fernández González, Marco Antonio](https://github.com/marfergon23) 8
 * [Marín Serrano, María](https://github.com/Seelenfur) 9
-* [Parras Moreno, Alberto](https://github.com/albparmor2) 10
+* [Parras Moreno, Alberto](https://github.com/albparmor2) 8
 * [Romero Romo, Moisés](https://github.com/moiromrom) 7
 * [Sánchez León, Sergio](https://github.com/sersanleo) 10
 
