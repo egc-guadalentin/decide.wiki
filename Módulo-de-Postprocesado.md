@@ -1,3 +1,26 @@
+#Decide-Full-Guadalentín-Postprocesado
+
+* Grupo 2
+* Curso escolar: 2020/21
+* Asignatura: Evolución y Gestión de la Configuración
+* Milestone en el que se entrega la documentación: M3
+
+## Miembros del equipo
+
+* García de la Poza, Raúl - 10
+* Fernández de la Rosa, José Ramón - 10
+* Masa Calderón, Alfonso - 1
+* Raposo Díaz, Jorge - 10
+* Ruiz-Mateos Ruiz de Lacanal, José Manuel - 10
+* Sánchez Baleyrón, Daniel - 10
+
+## Enlaces de interés
+
+* Documento del proyecto
+* Repositorio de código
+* Sistema desplegado
+* Diario del equipo
+
 Wiki del equipo de desarrollo del subsistema de postprocesado.
 
 ## Documentación
