@@ -13,7 +13,7 @@
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 7
-* Total de tiempo empleado en reuniones: 7:15
+* Total de tiempo empleado en reuniones: 11:55
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
@@ -121,7 +121,7 @@
   > * ¿Accesibilidad en cabina?
   * Acuerdo 2021-01-02: María será la encargada de enseñar el proyecto Decide.
 
-## ACTA 2021-01
+## ACTA 2021-02
 **Fecha: 12/01/2021 (17:00 - 17:50)**
 * Asistentes:
   * Marta Díaz Fernández
@@ -136,4 +136,18 @@
     * Visión global del proceso de desarrollo (1500 palabras) - ALBERTO Y MARCO
     * Entorno de desarrollo (extender un poco más) - MARÍA
     * Explicación de cómo se ha integrado y usamos Codacy (600 palabras) - SERGIO
-  * Acuerdo 2021-02-02: los apartados "Ejercicio de propuesta de cambio" y "Conclusiones y trabajo futuro" se realizarán de manera conjunta en reunión el viernes 15 de enero. María nos ha comentado que otro grupo tendrá tutoría con el profesor para preguntarle dudas que nosotros también tenemos, por lo que nos dirá las conclusiones una vez sea llevada a cabo.
+  * Acuerdo 2021-02-02: los apartados "Ejercicio de propuesta de cambio" y "Conclusiones y trabajo futuro" se realizarán de manera conjunta en reunión el domingo 17 de enero. María nos ha comentado que otro grupo tendrá tutoría con el profesor para preguntarle dudas que nosotros también tenemos, por lo que nos dirá las conclusiones una vez sea llevada a cabo.
+
+## ACTA 2021-03
+**Fecha: 17/01/2021 (16:00 - 20:40)**
+* Asistentes:
+  * Marta Díaz Fernández
+  * Marco Antonio Fernández González
+  * María Marín Serrano
+  * Alberto Parras Moreno
+  * Moisés Romero Romo
+  * Sergio Sánchez León
+* Acuerdos tomados:
+  * Acuerdo 2021-03-01: se ha decidido realizar como propuesta de mejora la adición de un nuevo idioma de traducción, añadir una cookie para guardar dicha elección, añadir a la barra de navegación un enlace al visualizador, e incluir el footer en los módulos de cabina y visualización.
+  * Acuerdo 2021-03-02: se ha desarrollado el apartado "Conclusiones y trabajo futuro".
+  * Acuerdo 2021-03-03: se ha elaborado un guión y posteriormente se ha realizado la grabación del video introductorio.
