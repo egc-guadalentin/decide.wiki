@@ -97,12 +97,12 @@ Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Win
 
 > Instalamos docker-compose
 
-**sudo apt-get install docker-compose**
+`sudo apt-get install docker-compose`
 
 
 > Añadimos nuestro usuario al grupo docker
 
-**sudo usermod -aG docker $USER**
+`sudo usermod -aG docker $USER`
 
 ### Despliegue en la nube
 Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devcenter.heroku.com/articles/heroku-cli#download-and-install), ya que es una plataforma como servicio (PaaS) que nos permite desplegar facilmente. La herramienta nos permite desplegar la aplicación desde cualquier rama de Git. En nuestro caso, se ha hecho un despliegue de la rama de votaciones para probar el funcionamiento antes de hacer el despliegue de la rama **votaciones-heroku**. Gracias a la integración con [GIT](https://devcenter.heroku.com/articles/git) es fácil desplegar los cambios realizados en decide.
@@ -116,11 +116,11 @@ El procedimiento para realizar el despliegue con Heroku puede encontrarse en la 
 
 Una vez cubiertos todos los requisitos de las guías, el despliegue se realiza desde Heroku CLI con el siguiente comando:
 
-**git push heroku votaciones-heroku:master**
+`git push heroku votaciones-heroku:master`
 
 El primer paso una vez se despliega la aplicación en Heroku es crear un super usuario con el que poder acceder a la consola de administración. Esto se consigue con el siguiente comando:
 
-**heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"**
+`heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
 
 Tras esto, la aplicación está desplegada en la url que hemos creado para el proyecto en Heroku. El siguiente paso sería acceder a la URL y loguearse con el super usuario que acabamos de crear.
 
@@ -134,11 +134,4 @@ Las entregas han sido establecidas por el profesorado del departamento de lengua
 * **M4**	Mejoras	                                _5 de  Febrero_
 
 Tanto para la entrega M3 y M4 se entrega una liberación funcional extraída del [repositorio](https://github.com/egc-guadalentin/decide) del proyecto egc-guadalentón-decide, junto con la documentación del proyecto y la aplicación decide desplegada tanto en local, en los portátiles de los integrantes, como en la nube, pudiendo acceder desde cualquier navegador.
-
-## Política de nombrado e identificación de los entregables
-La política de versionado seguirá la siguiente estructura:
-
-> X.Y
-
-Donde X representa el milestone en concreto e Y representa el año en el que se realiza el despliegue.
 
