@@ -20,30 +20,3 @@
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
 * [Sistema desplegado](https://egc-guadalentin-postprocesado.herokuapp.com)
 * [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Equipo-(Postprocesado))
-
-***
-
-Wiki del equipo de desarrollo del subsistema de postprocesado.
-
-## Documentación
-
-* [Algoritmos de recuento de votos](Algoritmos-de-recuento-de-votos-postprocesado)
-* [Soporte a distintos tipos de votación](Soporte-a-distintos-tipos-de-votación-postprocesado)
-* [Paridad](Paridad-postprocesado)
-* [Gestión de Incidencias](Gestión-de-incidencias-%5BMódulo-Postprocesado%5D)
-* [Descripción del sistema](Descripción-del-sistema)
-* Ejercicio de propuesta de cambio módulo postprocesado [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio)
-* [Conclusiones y trabajo futuro](Conclusiones-y-trabajo-futuro)
-* [Entorno de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Entorno-de-Desarrollo)
-
-## Actas de reunión
-
-* [Acta 04/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-04-11-2020-Postprocesado)
-* [Acta 23/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-23-11-2020-Postprocesado)
-* [Acta 18/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-18-12-2020-Postprocesado)
-* [Acta 24/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-24-12-2020-Postprocesado)
-* [Acta 28/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-28-12-2020-Postprocesado)
-* [Acta 15/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-la-reuni%C3%B3n-del-15-01-2021-Postprocesado)
-
-## Gestión de la configuración del repositorio
-
