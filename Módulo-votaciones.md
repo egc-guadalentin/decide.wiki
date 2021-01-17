@@ -23,6 +23,8 @@ Wiki del equipo de desarrollo del subsistema de votaciones.
 * [Política de pruebas del proyecto](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-pruebas-de-votaciones)
 
 ## Documento del Proyecto
+* [Resumen Ejecutivo](https://github.com/egc-guadalentin/decide/wiki/Resumen-Ejecutivo-Votaciones)
+
 * [Visión global del proceso de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Visi%C3%B3n-global-del-proceso-de-desarrollo-m%C3%B3dulo-de-votaci%C3%B3n)
 
 * [Conclusiones y trabajo futuro en el módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-en-el-m%C3%B3dulo-votaciones)
