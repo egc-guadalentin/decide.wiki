@@ -13,22 +13,22 @@ Durante el proceso de desarrollo nos encontraremos distintas fases, desde las pr
 
 A continuación se propone un ejemplo para afianzar la explicación de las distintas fases:
 
-**Funcionalidad: Añadir la visualización de los resultados de las votaciones de tipo 'EQUALITY'**
+### Funcionalidad: Añadir la visualización de los resultados de las votaciones de tipo 'EQUALITY'
 
-1. Creación y asignación de la tarea en el proyecto del submodulo visualización:
+**1. Creación y asignación de la tarea en el proyecto del submodulo visualización:**
 
 ![Nueva tarea](https://i.ibb.co/7SF84kB/Tarea.png)
 
-2. Se crea una nueva rama proveniente de la rama 'visualización' con el formato: visualización-[nombre-del-miembro]. Si esta rama ha sido creada anteriormente, se puede saltar el paso 2.
+**2. Se crea una nueva rama proveniente de la rama 'visualización' con el formato: visualización-[nombre-del-miembro]. Si esta rama ha sido creada anteriormente, se puede saltar el paso 2.**
 
 ![Nueva tarea](https://i.ibb.co/j6nKyQc/Ramas.png)
 
 
-3. Actualizar la nueva rama. Si esta rama acaba de ser creada, se puede saltar el paso 3.
+**3. Actualizar la nueva rama. Si esta rama acaba de ser creada, se puede saltar el paso 3.**
 
 ![Nueva tarea](https://i.ibb.co/DCwtyZd/Terminal.png)
 
-4. Se realizan los cambios o se subsana la incidencia propuesta:
+**4. Se realizan los cambios o se subsana la incidencia propuesta:**
 El siguiente script contiene todas las opciones para crear la gráfica de los resultados.
 
 ````
@@ -115,15 +115,15 @@ El siguiente script contiene todas las opciones para crear la gráfica de los re
 </script>
 ````
 
-5. Se prueban los nuevos cambios en local:
+**5. Se prueban los nuevos cambios en local:**
 
 ![Cambios local](https://i.ibb.co/k4r8yhL/Local.png)
 
-6. Se realiza un 'pull request' a la rama de desarrollo 'visualización'.
+**6. Se realiza un 'pull request' a la rama de desarrollo 'visualización':**
 
 ![Pull request](https://i.ibb.co/tmsYpNq/Pull.png)
 
-7. Una vez que los cambios esten ya probado en la rama de desarrollo, se mergean con la rama 'visualizacion-deployment'. Esta rama será usada para desplegar el sistema en producción.
+**7. Una vez que los cambios esten ya probado en la rama de desarrollo, se mergean con la rama 'visualizacion-deployment'. Esta rama será usada para desplegar el sistema en producción:**
 
 ![Deploy](https://i.ibb.co/PQNynFv/Deploy.png)
 
