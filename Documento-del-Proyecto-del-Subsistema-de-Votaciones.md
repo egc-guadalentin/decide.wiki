@@ -12,6 +12,8 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 
 * [Gestión de incidencias](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-Incidencias-del-m%C3%B3dulo-de-votaciones)
 
+* [Gestión de la construcción e integración continua]
+
 * [Ejercicio de propuesta de cambio del módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio-del-m%C3%B3dulo-votaciones)
 
 * [Conclusiones y trabajo futuro en el módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-en-el-m%C3%B3dulo-votaciones)
