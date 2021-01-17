@@ -16,18 +16,7 @@
 * [Enlace al repositorio de código](https://github.com/egc-guadalentin/decide/tree/votaciones)
 * [Enlace al Tablero Kanban del equipo](https://github.com/egc-guadalentin/decide/projects/3)
 * [Despliegue del proyecto en Heroku]
-* [Diario del equipo]
+* [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Subsistema-de-votaciones)
 * [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-Proyecto-del-Subsistema-de-Votaciones)
 
-## Actas de reunión
-
-* [Acta 31/10/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-30-10-2020-Votaciones)
-* [Acta 04/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-04-11-2020-Votaciones)
-* [Acta 28/11/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-28-11-2020-Votaciones)
-* [Acta 12/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-12-12-2020-Votaciones)
-* [Acta 18/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-18-12-2020-Votaciones)
-* [Acta 28/12/2020](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-28-12-2020-Votaciones)
-* [Acta 02/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-02-01-2021-Votaciones)
-* [Acta 06/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-06-01-2021-Votaciones)
-* [Acta 11/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-11-01-2021-Votaciones)
 
