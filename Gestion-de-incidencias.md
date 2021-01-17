@@ -7,17 +7,22 @@ Las incidencias externas son aquellas en las cuales se necesita contactar con un
 Soporte a [nombre de funcionalidad] (subsistema origen -> subsistema destino)
 ### Cuerpo:
 Descripción del problema
+
 Ejemplo: Al implementar la funcionalidad [nombre de la funcionalidad], nos hemos dado cuenta de la necesidad de x cosas de este subsistema. Ejemplo: Al solicitar la visualización de los resultados de una votación de orden de preferencia, los resultados obtenidos no son los esperados debido a y cosas.
 Especificación del problema (opcional, siempre que se pueda visualizar un error)
+
 Ejemplo: Enumeración de los pasos a seguir para comprender el problema propuesto.
 Creas una votación de múltiple opción.
 Realizas varios votos.
 Ejecutas el recuento de la votación.
 Visualizas los resultados y todos son cero.
 Necesidades del subsistema
+
 Ejemplo: Se espera recibir una fecha de fin de la votación, para realizar un filtrado por ese atributo y mostrar a los usuarios las votaciones dentro de un rango.
 Propuestas de mejora
+
 Ejemplo: Tras analizar las alternativas, creemos que es necesario añadir un atributo de fecha de fin de la votación y que sea obligatorio al crearla.
+
 ### Asignado a:
 Todas las incidencias se le asignarán al coordinador del subsistema destino.
 ### Etiquetas:
@@ -30,6 +35,7 @@ Mediante esta plantilla un equipo crea una incidencia dentro del repositorio del
 Algunos ejemplos de incidencia creadas a lo largo del desarrollo son las siguientes:
 Del subsistema visualización al subsistema votaciones: [https://github.com/egc-guadalentin/decide/issues/147](https://github.com/egc-guadalentin/decide/issues/147)
 ![Visualizacion a votaciones](https://lh6.googleusercontent.com/kqz99l0xGYwCyxg-MBSHXyR2SrQTEHndw5fJL_cb23GmJOW6HmpVZofCl42zIi69OUZGbqghyYCZBTa25JCSCUcVsIp8tov_g3gGFOdwhfaQMXxW7spS4nYcvkWSL2R6ivgRUnPS)
+
 Del subsistema votaciones al subsistema cabina: [https://github.com/egc-guadalentin/decide/issues/87](https://github.com/egc-guadalentin/decide/issues/87)
  
 Si tras recibir una incidencia un equipo no tuviese claro el soporte que debe ofrecer, los subsistemas se pondrían en contacto mediante una llamada en el canal de Discord de Decide Guadalentín. En esta llamada ambos equipos concretarán los detalles de la incidencia y se pondrían de acuerdo en como se requiere que se resuelva. Luego de que una incidencia haya sido resuelta el equipo que creó esa incidencia pasará a comprobar los cambios y aprobara la resolución de la incidencia.
@@ -45,5 +51,6 @@ Una vez finalizado el cambio la persona que creó dicha issue validará los mism
 Si se cumple con la petición la persona que creó la issue la cerrará, dando por finalizado el proceso de gestión de incidencia.
 Un ejemplo de incidencia interna puede ser el siguiente:
 ![Ejemplo de incidencia interna](https://lh3.googleusercontent.com/ua-0-gVwezAu2pqpkGT4CS7iDM99RtwcUNCqOjwSBOMeOI3gj1VyN6Q1XO2PnyF6WDfnP9WisI4sOO-pG7fDhhHxE93GFDFPGmYiEZzNBYLqOupzr4kRggziCETD4h6dAIUcatJo)
+
 En este caso el que crea la issue es el mismo asignado a ella, esto se puede dar, ya que hay que tener un registro de todos los cambios y modificaciones del proyecto y si una persona encuentra dentro de su misma tarea algún cambio que vea necesario para el proyecto deberá crear una incidencia para si mismo.
 
