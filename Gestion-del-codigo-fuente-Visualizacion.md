@@ -1,5 +1,5 @@
 # Gestión del código fuente
-Este apartado de gestión del código fuente es común para todos los subgrupos de decide-guadalentin por lo que se repetirá para todos los subgrupos, excepto por la gestión de ramas internas del grupo que puede ser distinto.
+Este apartado de gestión del código fuente es común para todos los modulos de decide-guadalentin por lo que se repetirá para todos los subgrupos, excepto por la gestión de ramas internas del grupo y commits que puede ser distinto.
 
 ## Herramienta de gestión de repositorio
 La tecnología de gestión de repositorios que se usará para el seguimiento y control del código será **[Git](https://git-scm.com/)**, y el repositorio se alojará en **[GitHub](https://github.com/)** **([Decide Guadalentin](https://github.com/egc-guadalentin/decide))**. Este repositorio contendrá el proyecto sobre el que trabajaremos todos los grupos. <br>
