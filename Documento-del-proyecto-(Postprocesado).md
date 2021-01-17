@@ -18,13 +18,40 @@ Son algoritmos de recuento que asignan escaños a las opciones en base a los vot
 | [García de la Poza, Raúl](https://github.com/raugarde) | 40 | [5](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=raugarde) | 136 | 5 | [3](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Araugarde) | Este miembro del equipo ha incluido el recuento de Hondt al módulo de postprocesado |
 | [Fernández de la Rosa, José Ramón](https://github.com/josferde5) | 85 | [65](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=josferde5) | 1107 | 9 | [11](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Ajosferde5) | Este miembro del equipo ha incluido el recuento Imperiali al módulo de postprocesado, ha dado soporte a recuento de votaciones con múltiples preguntas y ha incluido el atributo ``sexo`` en los usuarios |
 | [Masa Calderón, Alfonso]() | 0 | 0 | 0 | 0 | 0 | No aplica |
-| [Raposo Díaz, Jorge](https://github.com/jorrapdia) | 71 | 15 | 689 | 10 | [8](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Ajorrapdia) | Este miembro del equipo ha incluido el recuento de igualdad y el recuento Droop al módulo de postprocesado, y ha realizado refactorización de código |
+| [Raposo Díaz, Jorge](https://github.com/jorrapdia) | 71 | 15 | 569 | 10 | [8](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Ajorrapdia) | Este miembro del equipo ha incluido el recuento de igualdad y el recuento Droop al módulo de postprocesado, y ha realizado refactorización de código |
 | [Ruiz-Mateos Ruiz de Lacanal, José Manuel](https://github.com/Pruizma) | 48 | [9](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=pruizma) | 156 | 5 | [4](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Apruizma) | Este miembro del equipo ha incluido el recuento de Hare al módulo de postprocesado |
 | [Sánchez Baleyrón, Daniel](https://github.com/danimilles) | 73 | [40](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=danimilles) | 611 | 9 | [10](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Adanimilles) | Este miembro del equipo ha incluido el recuento Borda y el recuento Sainte-Laguë al módulo de postprocesado  |
 | **TOTAL** | 290* | 134 | 2699 | 38 | 36 | |
 
 #### Evidencias de las métricas
+##### Evidencias de commits
+No se pueden obtener a partir de GitHub los commits que ha realizado Jorge Raposo, ya que no los ha firmado con su usuario de GitHub. Ejecutando el comando indicado en las [herramientas usadas para la medición de métricas](Herramientas-usadas-para-la-medicion-de-las-metricas), introduciendo como autor ``Jorge <Raposo>``, se obtienen sus commits y líneas de código:
+
+![Evidencia Jorge](https://imgur.com/S47eAL0.png)
+
+Al número de commits le sumamos el [commit que sí ha firmado con su usuario](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=jorrapdia).
+
 ##### Evidencias de líneas de código
+Esta es la evidencia de las líneas de cógido realizadas por Raúl García de la Poza:
+
+![Evidencia Raul](https://imgur.com/Sb3oEKE.png)
+
+Esta es la evidencia de las líneas de cógido realizadas por José Ramón Fernández de la Rosa:
+
+![Evidencia Ramon](https://imgur.com/MkyPfts.png)
+
+Esta es la evidencia de las líneas de cógido realizadas por Jorge Raposo Díaz:
+
+![Evidencia Jorge](https://imgur.com/S47eAL0.png)
+
+Esta es la evidencia de las líneas de cógido realizadas por José Manuel Ruiz-Mateos Ruiz de Lacanal:
+
+![Evidencia Pepe](https://imgur.com/UnUQzEH.png)
+
+Esta es la evidencia de las líneas de cógido realizadas por Daniel Sánchez Baleyrón:
+
+![Evidencia Dani](https://imgur.com/eDqR4VS.png)
+
 #### Herramientas usadas para la medición de las métricas
 * **GitHub.** Se ha usado para obtener los commits y las incidencias de los miembros del equipo
 * **Git.** Se ha empleado para obtener las líneas de código de cada uno de los miembros del equipo, usando el siguiente comando:
