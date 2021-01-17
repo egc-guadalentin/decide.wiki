@@ -750,9 +750,9 @@ Por último queremos proponer una serie de mejoras para el sistema de Decide y l
 
 * Abordar al principio del curso con mayor detalle algunos conceptos sobre el código desarrollado en Decide. Con esto no nos referimos a comprender cómo se maneja el proyecto y las diferentes funcionalidades que tiene implementado (objetivo que se busca con el proyecto, saber evolucionar un código ya realizado), sino a conocer más a fondo algunas de las instrucciones más utilizadas y características dentro de Python y Django que se usen en el proyecto. Para este caso, sería recomendable hacer una pequeña guía para orientar a los alumnos, ya que algunos de los compañeros del equipo no habían visto a fondo el lenguaje de programación Python ni Django anteriormente en la carrera, lo cual nos ha dificultado empezar a trabajar al principio.
 
-*Configurar el proyecto desde el sistema operativo Windows. Tener que utilizar para el proyecto el sistema operativo Linux, hace que se vuelva más tedioso, ya que la mayoría de los compañeros del equipo tenemos Windows en nuestro ordenador. Por ello debemos hacer una partición del disco para instalar Linux o utilizar una máquina virtual para ello, lo cual ha provocado muchos errores posteriormente.
+* Configurar el proyecto desde el sistema operativo Windows. Tener que utilizar para el proyecto el sistema operativo Linux, hace que se vuelva más tedioso, ya que la mayoría de los compañeros del equipo tenemos Windows en nuestro ordenador. Por ello debemos hacer una partición del disco para instalar Linux o utilizar una máquina virtual para ello, lo cual ha provocado muchos errores posteriormente.
 
-*En cuanto al proyecto, el trabajar con varios equipos a la vez hace que se forme un equipo enorme. Lo cual produce que la comunicación sea muy difícil entre los miembros del equipo. Por ello, se deberían tratar más directrices de cómo llevar esto mejor para conseguir una mejor fluidez e integración entre los equipos.
+* En cuanto al proyecto, el trabajar con varios equipos a la vez hace que se forme un equipo enorme. Lo cual produce que la comunicación sea muy difícil entre los miembros del equipo. Por ello, se deberían tratar más directrices de cómo llevar esto mejor para conseguir una mejor fluidez e integración entre los equipos.
 
 
 
