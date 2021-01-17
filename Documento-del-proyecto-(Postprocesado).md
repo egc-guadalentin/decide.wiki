@@ -448,3 +448,196 @@ Por último, se realiza una _pull request_ desde la rama de release a ``develop`
 El despliegue se realiza a través de la herramienta de integración continua [Travis CI](). Nuestro módulo usa la rama ``postprocesado`` para realizar su despliegue, modificando ligeramente el archivo travis.yml, como puede observarse en la gestión del despliegue. Básicamente, todo commit realizado a la rama de ``postprocesado`` se despliega en el servicio [Heroku]() si el servicio de integración continua ejecuta satisfactoriamente todas las pruebas.
 ### ¿Y si se descubre que la implementación falla una vez está en producción?
 Una vez se publica una nueva versión en producción, puede ocurrir que alguna de las funcionalidades implementadas no funcione correctamente. Esto puede ser debido a que las pruebas realizadas no comprueben la casuística concreta del fallo. Cuando esto ocurre, el módulo cuya funcionalidad falle en producción deberá realizar una rama de _hotfix_ para solucionarlo. La rama se crea desde ``master``. Una vez arreglado el fallo, se realiza el mismo proceso descrito en la publicación de una nueva versión.
+
+## Entorno de Desarrollo
+El entorno de desarrollo utilizado para el progreso exitoso del proceso software puede variar según la opción que haya utilizado cada miembro del grupo. Principalmente se recomienda el uso de Linux como sistema operativo debido a que tiene soporte de docker, pero teniendo en cuenta que la mayoría del equipo no dispone del sistema operativo se abren dos opciones igual de válidas, por una parte la instalación de una máquina virtual desplegada en **VirtualBox** y la otra, **Windows Subsystem for Linux** (WSL), es una capa de compatibilidad desarrollada por Microsoft para correr ejecutables de **Linux**.
+A continuación, se expondrán los pasos para la correcta instalación, teniendo en cuenta los subsistemas necesarios para tener el entorno de desarrollo totalmente operativo.
+
+### VirtualBox
+Para empezar expondremos un manual de configuración del entorno en virtualBox con el objetivo de tener una máquina virtual de **Ubuntu 20.4 Server** desplegada. También expondremos la instalación del subsistema de **PuTTY** en el sistema anfitrión para interactuar con la máquina virtual de manera más ágil.
+
+Los prerrequisitos para poder empezar son:
+* Tener **[VirtualBox](https://www.virtualbox.org/wiki/Downloads)** instalado en el equipo. Se precisa la versión 6.0 o superior.
+* Tener una imagen del sistema operativo **[Ubuntu 20.04 Server](https://ubuntu.com/download/server)**. Se requiere un archivo .iso que está disponible en la tercera opción del link.
+* Instalar **[PuTTY 0.74](https://www.putty.org/)**.
+
+Tras la correcta instalación de VirtualBox procederemos a la creación de la máquina virtual. El nombre  es trivial, se aconseja añadir la palabra “Ubuntu” para que el tipo y versión se rellenen automaticamente. Si no se rellena solo, recordar que el tipo debe de ser “Linux” y automáticamente la versión será “Ubuntu (64-bits)”.
+
+Con poner una configuración de 1 GB de RAM y 35 GB de disco será más que suficiente para soportar el proceso software sin que haya problemas de espacio.
+
+Antes de iniciar la máquina, se requiere ajustar la configuración. Añadiremos una unidad óptica cuyo contenido será el archivo .iso que se descargó en los prerrequisitos. Configuración > Almacenamiento, aparecerá el “Controlador:IDE” con una unidad vacía, si la seleccionamos se nos desplegará a la izquierda de la interfaz los atributos e información. En unidad óptica aparece el símbolo de un cd-rom con una flecha apuntando hacia abajo en la esquina inferior derecha del dibujo. Selecciónelo y elija el archivo de la imagen de ubuntu.
+
+Una vez seleccionado, active la opción de “CD/DVD vivo” y acepte los cambios hechos.
+
+Ya está listo para arrancar la máquina virtual, empezará un proceso de instalación donde lo único que debe cambiar es la asignación de idioma del teclado e interfaz e introducir un nombre y usuario.
+
+Si quiere proceder a la instalación de un cliente SSH (PuTTY) descrita antes, al final de la instalación debe marcar la opción “instalar el servicio openSSH”.
+
+**IMPORTANTE:** Una vez finalizada la instalación, antes de arrancar la máquina nuevamente, recuerde que debe eliminar la unidad óptica.
+
+La máquina virtual está instalada y lista para arrancar, solo deberá introducir el usuario y la contraseña que puso en la instalación y ya podrá empezar a utilizarla.
+
+Se fijará en que la máquina no tiene interfaz, eso es debido a que la versión de Ubuntu carece de ella, lo cual no es necesario y ahorra un gran consumo de recursos. Aun así, más adelante se explicará el proceso para instalar una interfaz gráfica.
+
+#### PuTTY y conectarse a la máquina virtual.
+Antes de poder arrancar PuTTY deberá modificar unos parámetros de la máquina virtual debido a que el servidor SSH se despliega por defecto en el puerto SSH de su máquina virtual. Para ello: Configuración > Red > Reenvío de Puertos. Una vez hecho esto se abrirá una pestaña donde tendremos que ingresar dos puertos:
+
+| Nombre | Protocolo | IP Anfitrión | Puerto Anfitrión | IP Invitado | Puerto Invitado |
+| :---         | :---           | :---          | :---          | :---          | :---          |
+| SSH   | TCP     |     | 2223 | | 22 |
+| DECIDE     | TCP |      | 8000 | | 8000 |
+
+##### Tabla de las reglas de puertos de una máquina virtual
+
+Una vez aplicado los cambios es momento de iniciar PuTTY, en la interfaz deberemos modificar el “Host Name” por “localhost”, el “Port” por “2223” y, por último, antes de abrir la conexión en “Saved” Sessions” introducir “UbuntuLocal”.
+
+Una vez hecha todas estos cambios y teniendo el tipo de conexión en SSH, es hora de iniciar PuTTY. Debes tener en cuenta que tienes que tener iniciada la máquina virtual para poder establecer la conexión.
+
+Una vez conectado, se nos pedirá usuario y contraseña que son los mismos que se indicaron en la instalación. Y con esto ya estaría todo operativo.
+
+### WSL
+Hay que nombrar que dos miembros de nuestro grupo tiene la version WSL 2.0, por ello vamos a explicar como instalarlo.
+
+Antes de instalar Linux en Windows, tendremos que habilitar la característica “Subsistema de Windows para Linux”, donde tendremos que abrir PowerShell con permisos elevados y ejecutar el siguiente código:
+
+```  dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart ``` 
+
+Para instalar y actualizar a WSL 2, esperamos a reiniciar, y tendremos que proceder a la comprobación de los requisitos, donde tendremos que verificar la versión, pulsando la tecla del logotipo de Windows + R, escribimos winver y aceptamos.
+
+Ahora tendremos que habilitar la característica "Plataforma de máquina virtual", para ello tendremos que abrir de nuevo PowerShell con permisos elevados y ejecutamos el siguiente código:
+
+``` dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart ```
+
+Acto seguido, reiniciamos para completar la instalación de WSL. Ahora descargamos el paquete del kernel de **[Linux](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**. Ejecutamos el paquete especificado. Una vez completada la instalación, abrimos de nuevo el PowerShell y ejecutamos este comando para establecer WSL 2 como versión predeterminada:
+
+``` wsl --set-default-version 2 ```
+
+Ahora tendremos que abrir Microsoft Store y seleccionar la distribución de Linux que queramos, para ello en nuestro caso seleccionamos Ubuntu en la sección de dicha distribución de Linux y lo obtenemos.
+
+Llegados a este punto, tendremos que crear una cuenta de usuario principal con su respectiva contraseña, y ya habremos instalado y configurado correctamente una distribución de Linux integrada con Windows.
+
+### Ubuntu
+Para la instalación de Ubuntu, lo primero que debemos hacer es descargar la imagen del Sistema Operativo, para eso lo recomendable es entrar en **[Canonical](https://canonical.com/)**, y desde allí dentro de "Products" descargar la ultima versión de **[Ubuntu](https://ubuntu.com/#download)** disponible. 
+
+Una vez descargado, tendremos la posibilidad de grabar la ISO en una memoria USB, para este proceso tendremos que utilizar un programa externo, como por ejemplo **[Rufus](https://rufus.ie/)**, donde nos permitirá crear una memoria USB de arranque.
+
+Después de tener preparada la imagen, apagremos el ordenador y configuraremos la BIOS para que el ordenador arranque a partir de esa memoria USB, reiniciamos y comenzará el proceso de instalación de Ubuntu.
+
+Continuamos, y en el siguiente paso el ayudante nos dejará configurar el idioma y repartición del teclado
+
+Seguimos con la instalación, donde en el siguiente punto nos dejará escoger el tipo de instalación que deseamos hacer, como opción recomendada la instalación normal, donde podremos elegir si queremos bajar actualizaciones a la vez que instalamos el sistema operativo.
+
+El asistente de instalación nos permite elegir una serie de opciones, donde podremos utilizar todo el disco duro o abrir el gestor de particiones de Ubuntu , donde lo aconsejable es ponerlo en modo automático, y crear al menos las particiones:
+
+``` /home - aquí guardaremos todos nuestros propios datos particulares. ```
+
+``` /boot - aquí tendremos el gestor de arranque. ```
+
+Mientras se copian los datos y se aplican las configuraciones seleccionadas, tendremos que concluir varias configuraciones, como elegir nuestra región, y la de crear una cuenta de usuario principal con su respectiva contraseña. Después de todo lo llevado a cabo habremos configurado Ubuntu.
+
+Una vez finalizada la instalación deberíamos comprobar si tenemos la ultima versión, podemos hacerlo fácilmente abriendo la terminal y ejecutando el siguiente comando: 
+
+``` sudo apt update && sudo apt upgrade ```
+
+## Herramientas para Gestionar las incidencias
+
+La gestión de incidencia se administra a través de tareas de [GitHub](https://github.com/). En concreto, en el apartado de [issues](https://github.com/egc-guadalentin/decide/issues) del repositorio [Decide Guadalentín](https://github.com/egc-guadalentin/decide) se podrán crear y visualizar las incidencias generadas por los diferentes subsistemas. Por otro lado, todos los problemas ocasionados por las incidencias se podrán comunicar a través del grupo de WhatsApp de los coordinadores o acordando una reunión en el canal de Decide Guadalentín.
+
+### Gestión de incidencias externas
+
+Las incidencias externas se generan cuando un equipo encuentra un error en el código, un problema dentro de la documentación o necesita soporte de otro subsistema. Las tareas, serán generadas por el coordinador del equipo, para ello, se hará uso del apartado de [issues](https://github.com/egc-guadalentin/decide/issues) del repositorio siguiendo las indicaciones propuestas en [plantilla de incidencias](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.).
+
+La plantilla define la estructura de incidencia concreta para el grupo Decide Guadalentín, que consiste en la descripción del problema, la explicación de cómo replicar el problema, las necesidades del subsistema que generó la incidencia y su consecuente propuesta de mejora. De esta forma, el subsistema que recibe la incidencia será sabedor de que se le está solicitando y podrá replicar los pasos que producen el error, lo cual, facilitará su resolución.
+
+Por otro lado, las incidencias deben ser asignadas al coordinador del subsistema destinatario, que la gestionará internamente como una tarea más. A partir de este momento, será el equipo destinatario el responsable de modificar los elementos de estado de la tarea y de asignársela a la persona encargada de resolverla.
+
+Por último, todos los elementos (prioridad, estado y tipo) de las incidencias se deberán definir a través de las etiquetas generadas en el proyecto, tal y como se indica en la plantilla.
+
+La prioridad define la importancia de la incidencia, es decir, cuán de necesario es que se resuelva. Esta, puede tomar los valores alta, media y baja. El estado de la incidencia indica en qué fase se encuentra la incidencia, que puede ser abierta o cerrada. Por último, el tipo determina a qué parte del proyecto se refiere la incidencia, documentación o código; incremento funcional, resolución de un error, informativa o test.
+
+Una vez cerrada la incidencia, el equipo destinatario deberá comunicar al equipo remitente que se ha completado la tarea, para que pueda verificar que devuelve o cumple con lo solicitado. Para ello, se hará uso de las reuniones semanales de los coordinadores o del grupo de comunicación de los coordinadores.
+
+En el caso de que algún equipo tenga alguna duda con respecto a cómo solucionar una incidencia o, en su defecto, sobre la resolución que se le ha dado a la incidencia, se deberá concertar una reunión de los subsistemas afectados y acordar cómo solucionarlo. Debe quedar registrado en la documentación de cada equipo la solución realizada.
+
+A continuación, se detallan algunas tareas que han sido creadas siguiendo la estructura antes mencionada:
+
+* El subsistema de votaciones solicita a la cabina implementar votaciones con múltiples preguntas para que pueda realizarse el flujo correspondiente ([Issue 87](https://github.com/egc-guadalentin/decide/issues/87)).
+
+* El subsistema visualización solicita modificar el serializador al subsistema votaciones ([Issue 147](https://github.com/egc-guadalentin/decide/issues/147)).
+
+* El subsistema postprocesado solicita al subsistema votaciones modificar la forma en la que se ha implementado el tipo de recuento, es decir, que en vez de estar asociado a una votación, que esté asociado a una pregunta ([Issue 120](https://github.com/egc-guadalentin/decide/issues/120)).
+
+#### Ejecución del proceso definido para incidencias externas
+
+En este apartado se va a mostrar cómo se ha ejecutado el proceso de gestión de incidencias definido anteriormente en una incidencia gestionada por el grupo Decide Guadalentín.  Para este ejemplo hemos seleccionado la incidencia relacionada con el guardado de un voto, en la cual, participan los subsistemas cabina de votación y votaciones.
+
+Una tarea del equipo de cabina era soportar preguntas de múltiple opción y de orden de preferencia. Al añadir los diferentes tipos de preguntas, fue necesario modificar [el encriptado y guardado de votos](https://github.com/egc-guadalentin/decide/commit/8e6a4392efb1f616862ed0b65d40bc2cf4c77534). Hasta el momento, solo se recibía un par de valores, alpha y una beta, correspondiente a la encriptación de una opción seleccionada, pero tras la modificación, podían enviarse tantas alphas y betas como opciones fueran seleccionadas. Esto, dio lugar a que el recuento de los votos (tally) diera un error al ejecutarse, pues no soportaba más de una opción encriptada.
+
+Una vez detectado el problema, el equipo de la cabina se lo comunicó al subsistema de votaciones a través de una incidencia ([Issue 145](https://github.com/egc-guadalentin/decide/issues/145)) que cumple con la plantilla anteriormente definida.
+
+Puesto que estaba siendo compleja la resolución de la incidencia, el coordinador de votaciones se puso en contacto con la coordinadora de cabina de votación para concertar una reunión a través de una videollamada. Todo ello, con el fin de detectar cuál era el problema y darle una posible solución.
+
+Tras un largo rato de debate, sacamos en claro que era necesario que el voto almacenara una cadena de texto formada por las alphas separadas por comas, una cadena de texto formada por las betas separadas por comas y la primary key de la pregunta, para que al implementar las votaciones con múltiples preguntas, el [recuento](https://github.com/egc-guadalentin/decide/commit/1e5ea9828a0b3b0861c2a29e23e8e547face41df) no se tuviera que modificar de nuevo.
+
+Finalmente, gracias al proceso de gestión de incidencias y a la integración continua entre los equipos, al unir las implementaciones de los distintos subsistemas el flujo referido a las votaciones funcionaba correctamente.
+
+### Gestión de incidencias internas
+
+Las incidencias internas serán la respuesta a las tareas de implementación de funcionalidades, subsanación de errores o cualquier otra acción que implique el desempeñar un trabajo sobre el subsistema. Este es un aspecto clave de las incidencias internas, pues a diferencia de las incidencias externas, **sólo se podrán crear incidencias internas para aquellas tareas que no incumban en ningún aspecto a personas o código de otro subsistema distinto al de Postprocesado**.
+
+Estas incidencias internas deberán ser creadas a partir de la misma [plantilla](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.) en la que se basan las incidencias externas, aunque con un detalle, y es que en el título no habrá que indicar un *subsistema origen* ni un *subsistema destino*. Todos los demás aspectos de la plantilla se mantienen de la misma manera en la que se ha definido en la creación de las incidencias externas, tales como la información que debe contener para facilitar a la persona asignada la resolución de la tarea, la especificación de elementos de prioridad, estado y tipo mediante etiquetas, etc.
+
+Una vez que se identifica una tarea que ha de desempeñar algún miembro del equipo, ya sea tras una reunión o por circunstancias que así lo requieran, el coordinador del subsistema Postprocesado será el encargado de poner en marcha el proceso de creación y asignación de la incidencia asociada a dicha tarea. En primer lugar, será él el que recopilará la información necesaria para cumplimentar la plantilla de la incidencia. En ella, deberá establecer un título, explicar la descripción del problema, especificar del problema (si es necesario), enumerar las necesidades del subsistema (en este caso, siempre será Postprocesado) y por último aportar las propuestas de mejora referentes a esa tarea. Finalmente, asignará la incidencia a aquel miembro o a aquellos miembros del equipo de Postprocesado que deba o deban ejecutarla y añadirá las correspondientes etiquetas para que de un vistazo se pueda comprender el tema de la incidencia.
+
+Una vez que la incidencia está perfectamente cumplimentada y lista para ser atendida, la responsabilidad de mantenerla actualizada y cerrarla en el momento que se haya dado respuesta a la tarea pasa a ser de la o las personas asignadas. Esto quiere decir que esta/s persona/s deberá/n actualizar el estado en el que se encuentra la incidencia (Por Hacer, En Progreso, Para Revisar o Terminada) con el fin de que el tablero de incidencias refleje el estado actual del proyecto. Asimismo, será sumamente importante que la o las persona/s que tengan asignada una incidencia ya finalizada la cierren. La única responsabilidad que sigue teniendo el coordinador del equipo sobre las incidencias ya asignadas es la de actualizar la etiqueta referente al estado una vez cerrada, aunque en casos excepcionales podrán ser los asignados los que lo hagan.
+
+En el caso de que el/los asignado/s a una incidencia requieran de más información sobre como realizar la tarea correspondiente o se encuentre/n con algún problema que no se pueda resolver de manera aislada, deberá/n ponerse en contacto con el coordinador del equipo para concertar una reunión privada (en el caso de que no sea necesaria la asistencia del resto del equipo) o grupal en la que exponer los problemas encontrados para así poder darles solución.
+
+A continuación, se detallan algunas incidencias que han sido creadas siguiendo las directrices antes mencionadas:
+
+* Se requiere implementar tests negativos del recuento Sainte-Laguë ([Issue 284](https://github.com/egc-guadalentin/decide/issues/284)).
+
+* Se solicita la realización de la documentación que recoja la descripción del sistema ([Issue 261](https://github.com/egc-guadalentin/decide/issues/261)).
+
+* Es de gran prioridad subsanar los errores de la herramienta de integración continua Travis ([Issue 350](https://github.com/egc-guadalentin/decide/issues/350)).
+
+#### Ejecución del proceso definido para incidencias internas
+
+En este apartado se va a mostrar cómo se ha ejecutado el proceso de gestión de incidencias definido anteriormente para las incidencias internas. Para este ejemplo se ha seleccionado la [Incidencia 287](https://github.com/egc-guadalentin/decide/issues/287), relacionada con la realización de test's negativos relativos al algoritmo de recuento Droop y asignada al miembro de Postprocesado Jorge Raposo Díaz. A continuación, se incluye una captura de las actualizaciones que ha ido sufriendo la incidencia para un visionado más cómodo del ejemplo.
+
+![Incidencia 287](https://i.ibb.co/CPnXdRy/evidencia-issue.png)
+
+Como se puede observar en la imagen, el 9 de enero (6 días antes de la toma de la captura) el coordinador de Postprocesado José Ramón Fernández de la Rosa creó la incidencia siguiendo la plantilla establecida, la añadió a la columna *To Do*, se la asignó a la persona encargada de completar la tarea y por último añadió las etiquetas correspondientes.
+
+Una vez que el miembro asignado comienza el desarrollo de la tarea un día después, movió la incidencia de la columna *To Do* a la columna *In Progress*, para indicar que esa incidencia estaba siendo atendida. Dos horas después, siguiendo las directrices del proyecto en cuanto a la gestión de la configuración, el miembro asignado realizó un *commit* dando solución a la incidencia y referenciándola en su título.
+
+En ese momento, la incidencia se coloca en la columna *To Review*, puesto que ha sido finalizada con éxito y ha de ser revisada antes de ser incluida a la rama ```postprocesado-dev```. Una vez realizadas las revisiones y comprobaciones correspondientes, el miembro ejecutó el *merge* de su rama de trabajo con la rama de desarrollo del subsistema Postprocesado, dando así por finalizada la incidencia al moverla ya por última vez a la columna *Done* y dándola por cerrada. Por último, el coordinador actualizó la etiqueta de estado de la incidencia, tal y como está establecido.
+
+## Gestión del código fuente
+### Herramienta de gestión de repositorio
+La tecnología de gestión de repositorios que se usará para el seguimiento y control del código será **[Git](https://git-scm.com/)**, y el repositorio se alojará en **[GitHub](https://github.com/)** **([Decide Guadalentin](https://github.com/egc-guadalentin/decide))**. Este repositorio contendrá el proyecto sobre el que trabajaremos todos los grupos. <br>
+### Usage Model: Gestión de ramas, guía para hacer commit y restricciones
+El proceso que seguiremos para la gestión de las ramas será **[GitFlow](https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow)** adaptado a las particularidades del proyecto. Contaremos con cinco tipos de ramas, la rama **master**, la rama **develop**, las ramas de funcionalidad (**feature**), las ramas de parches (**hotfix**) y las ramas de versionado (**release**). A nivel de proyecto se comparte la gestión de las ramas **master** y **develop**, mientras que la gestión del resto de ramas será específica de nuestro módulo (**postprocesado**):
+* La rama **[master](https://github.com/egc-guadalentin/decide/tree/master)** contendrá las versiones estables del proyecto. Todo commit que hagamos a esta rama debe ser estable y estar listo para su despliegue y puesta en producción. Únicamente se subirán cambios a esta rama en los dos siguientes casos: En el lanzamiento de una nueva versión, en cuyo caso el commit realizado será resultado de la incorporación a **master** de la correspondiente rama **release**, o en caso de aplicar un parche que solucione una incidencia de producción, donde el commit resultará de la incorporación de una rama **hotfix**. Los commits a master solo los podrán hacer los coordinadores de los grupos, y tendrán que ser revisados por el resto de coordinadores para conseguir una aprobación unánime. De master se sacarán la rama **develop** común, y cuando se del caso, las **hotfix**.
+* En cuanto a la rama **[develop](https://github.com/egc-guadalentin/decide/tree/develop)**, habrá una común a todo el proyecto, y una para cada uno de los módulos, que se nombrarán como **[nombredelmódulo-dev](https://github.com/egc-guadalentin/decide/tree/postprocesado-dev)** y se crearán a parir de la **develop** común. En esta rama estará el código en desarrollo de la siguiente versión del proyecto. En ellas se incluirán cada una de las nuevas características que se vayan desarrollando para la siguiente versión del proyecto. 
+Cada grupo subirá sus funcionalidades acabadas a la rama **develop** de su grupo y posteriormente se incorporará el código a la **develop** común a todo el proyecto. **Quedará terminantemente prohibido subir a develop funcionalidades que no estén completamente terminadas, es decir, que se haya terminado todo lo especificado en la tarea, que se haya probado, que cuente con los respectivos test unitarios y que haya sido revisada por el coordinador.** A la **develop** de cada grupo se subirán cambios cuando una funcionalidad esté completamente terminada y con test unitarios que prueben su funcionamiento. Cada coordinador se encargará de gestionar la rama **develop** de su grupo, y se deberá supervisar los commits que se realicen a la misma. Preferiblemente será él mismo el que incorpore las ramas de funcionalidad de los desarrolladores de su grupo a su rama **develop** pero esta tarea podrá ser realizada por otro miembro del grupo siempre que el coordinador dé el visto bueno y se encargue posteriormente de revisar el trabajo realizado.
+<br><p align="center">![Pull request a develop](https://i.imgur.com/VOjhReU.jpg)</p>
+A la rama **develop** común solo harán commits los coordinadores, y será para incorporar los cambios desde la rama **develop** de su grupo, para aplicar un parche (**hotfix**) o para incorporar los cambios de una rama de lanzamiento (**release**). Los cambios subidos a esta **develop** tendrán que ser revisados por al menos otro coordinador a parte del que suba el cambio.
+* Las ramas **feature** se crearán a partir de las ramas **develop** de cada grupo y se nombrarán como **[nombredelmodulo-#issueasociada](https://github.com/egc-guadalentin/decide/tree/postprocesado-%2342)**, cuando sea para una funcionalidad nueva cuyo desarrollo haya sido planificado por el módulo sobre el que se va a desarrollar, o como **[nombredelmodulo-moduloquesolicitaelcambio-#issueasociada](https://github.com/egc-guadalentin/decide/tree/postprocesado-visualizacion-%23146)**, cuando es para una tarea que resulta de una solicitud de cambio realizada por otro módulo. Estas ramas serán usadas por los desarrolladores para subir el código en progreso de su funcionalidad. En ellas podrán hacer commit cualquiera de los integrantes del equipo. Se debe hacer commit del progreso de la funcionalidad con la mayor frecuencia posible para evitar posibles pérdidas y asegurar que cualquier integrante del equipo tenga accesible la versión más actualizada del código de los compañeros en caso de necesitarlo. Todos los commits que se realicen a las ramas **feature** seguirán el siguiente **[formato](https://github.com/egc-guadalentin/decide/tree/postprocesado-visualizacion-%23146)**: **nombredelmodulo - #issueasociada - Descripción del commit**. <br> <p align="center">![Commit](https://i.imgur.com/QlOn5CB.jpg)</p>
+* Las ramas **hotfix** se crearán a partir de **master** y se nombrarán como **nombredelmodulo-hotfix-#issueasociada-identificadordeversion**. Estas ramas se crean cuando se necesita corregir un error urgentemente en una versión de producción. Una vez arreglado el error, se incorporan los cambios en las ramas **master** y **develop** tanto común como particular. Además, habrá que aumentar el número de la versión de **master**. Los commits hechos a estas ramas seguirán el siguiente formato: **postprocesado - hotfix #issueasociada - Descripción del parche**. Se permitirá subir cambios a estas ramas a los desarrolladores que pertenezcan al módulo donde se ha producido el error a corregir. Estos parches tendrán que ser revisados por el coordinador del grupo, y posteriormente, por el resto de coordinadores, para asegurar que el error ha sido corregido y probado antes de incorporarlo a producción.
+* Las ramas de **release** se crearán partir de la rama **develop** común y se nombrarán como **release-identificadordeversion**. Estas ramas llevan el código de la versión que se va a liberar próximamente, sobre ellas se preparará todo el código y se terminarán de pulir los errores y funcionalidades de cara a la puesta en producción. Cualquier desarrollador puede añadir cambios a estas ramas, pero estos cambios tendrán que ser supervisados el coordinador de su respectivo módulo el cual se responsabilizará de que el cambio esté probado y sea funcional y estable. Los commits a estas ramas seguirán el siguiente formato para el caso de nuestro grupo: **nombredelmodulo - release #issueasociada - Descripción del commit**. Una vez finalizada la rama, esta se debe incluir tanto en la rama **develop** tanto común como particular del módulo y en la rama **master**. La incorporación de esta rama sobre las anteriormente mencionadas tendrá que estar supervisada por los coordinadores de todos los grupos.
+
+### Solicitud de merge y resolución de conflictos
+El procedimiento que se seguirá para cuando se pretenda hacer una incorporación de una rama a otra de las que necesitan la confirmación de los coordinadores de los módulos (**master** o **develop**) será el siguiente:
+* Para el caso en el que es un desarrollador el que quiere incorporar su rama a una rama supervisada, primero deberá hacer el commit y subir todos los cambios a su rama cumpliendo con los requisitos y formatos anteriormente definidos. Posteriormente, deberá realizar una pull request para la incorporación de estos cambios a la rama supervisada. Finalmente, el coordinador revisará los cambios, dará el visto bueno y realizará la incorporación a la rama. La resolución de los conflictos que puedan darse durante el merge la realizarán en conjunto el coordinador y el desarrollador encargado del cambio, ya que el coordinador podría no conocer a fondo la nueva funcionalidad y cometer algún error durante la incorporación por falta de información.
+<br><p align="center">![Pull request](https://i.imgur.com/iqpTY9x.jpg)</p>
+* Para el caso en el que un coordinador quiera subir las funcionalidades de su grupo a la rama **develop** común, deberá preparar todos los cambios en la rama **develop** de su módulo y asegurarse de que no hay errores, luego tendrá que solicitar una pull request a la rama **develop** común, y por último, otro coordinador revisará los cambios y dará el visto bueno para que, posteriormente, el que ha solicitado la incorporación o él mismo incorporen los cambios. La resolución de conflictos la realizará el coordinador que ha solicitado el cambio y tendrá que ser revisada por otro coordinador, o, en el caso de que sea el coordinador que revisó el cambio el que vaya a realizar el merge, la resolución la hará él mismo junto al que solicitó la incorporación.
+<br><p align="center">![Pull request a develop](https://i.imgur.com/Swl9ueA.jpg)</p>
+* Para el caso en el que se quiera realizar un lanzamiento en **master**, todos los coordinadores deben revisar los cambios que han hecho en su módulo en la rama **develop** y asegurarse de que todo está en orden. Una vez hecho esto, uno de los coordinadores realizará una pull request, y todos ellos tendrán que revisar los cambios del resto de módulos y comprobar su correcto funcionamiento. Cuando todos los coordinadores estén de acuerdo, se pasará a incorporar todos los cambios en la rama **master**. En caso de que la incorporación venga de una rama **hotfix** el encargado de hacer la pull request será el coordinador del módulo sobre el cual se aplica el parche. La resolución de los conflictos deberá realizarse en conjunto con todos los coordinadores.
+
+### Cliente de Git
+Por último, se ha establecido como recomendación, aunque no como obligación el uso de **[GitKraken](https://www.gitkraken.com/)** como cliente para Git. Aunque, como se ha comentado, no es obligatorio, se intentará que la mayor parte de los desarrolladores lo usen, ya que brinda una gran accesibilidad de cara al uso de Git, la gestión de ramas y la resolución de conflictos, lo que facilita el seguimiento de los procesos de gestión de código definidos a personas que no están familiarizadas con esta herramienta de gestión de repositorios o con el uso de procesos como GitFlow, aparte de hacer más fácil el prestar soporte entre los miembros del grupo al trabajar todos con el mismo cliente y tener, por tanto, que lidiar con los mismos posibles problemas.
+<br><p align="center">![GitKraken](https://i.imgur.com/CMl7yB1.jpg)</p>
+
+Si no se desea hacer uso de ningún cliente también puede usarse la **[consola](https://codigofacilito.com/articulos/commits-administrar-tu-repositorio)** de Git.
+
