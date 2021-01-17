@@ -48,7 +48,7 @@ Cada tarea se debe comenzar a desarrollar en una rama llamada "**usabilidad-###*
 Y los siguientes para la tarea ###############:
 * giergeoirgjeorg
 
-Una vez realizados todos los cambios, se deberá realizar un commit. Es recomendable hacerlo desde la línea de comandos con ```git commit```. La descripción serán las siguientes (donde *usabilidad-###* sería el nombre de la rama):
+Una vez realizados todos los cambios, se deberá de desplegar la aplicación y comprobar que todo funciona como se esperaba. Luego, se realiza un commit. Es recomendable hacerlo desde la línea de comandos con ```git commit```. La descripción serán las siguientes (donde *usabilidad-###* sería el nombre de la rama):
 ```
 usabilidad-###
 
@@ -60,4 +60,10 @@ usabilidad-###
 PONER AKI EL OTRO CAMBIO
 ```
 
-falta hablar sobre la revision, el release y el despliegue
+Y se sube a la rama correspondiente del repositorio (```git push```). Se deberá de comprobar que los tests pasan satisfactoriamente las pruebas automatizadas de Travis, aunque en el caso de nuestro proyecto el tiempo de ejecución es muy elevado y a veces fallan por exceder el tiempo límite. Por último, se realiza merge a la rama "usabilidad-dev", donde se deberá de volver a esperar a ver el resultado de Travis. En el caso de que hayan conflictos cuya resolución sea manual, también se deberá de descargar dicha rama para ver que se han resuelto de manera satisfactoria.
+
+Hay veces que puede requerirse la revisión de la tarea por parte de otro componente del equipo. En dicho caso, la tarea será movida a la columna de "Review", y se notificará mediante mensajería instantánea a la persona que se necesita su revisión. Si la tarea ya se ha realizado, será movida a la columna "Done".
+
+Una vez se acaban las tareas y Travis no falla, se realiza merge de la rama "usabilidad-dev" a la rama "usabilidad", donde se encontrará la última versión estable del proyecto. Dicha rama será mergeada a la rama "develop" del proyecto, la cual es la rama de unión de los cambios de todos los subsistemas. Si Travis corre las pruebas correctamente, esta rama podrá llevarse a la rama master y AQUI PONER COSAS DE LA RELEASE Y DEMAS
+
+Para el despliegue, se hará merge de la rama de la release a la rama "usabilidad-heroku", la cual se autodespliega cada vez que sufre modificaciones una vez que pasa las comprobaciones de Travis.
