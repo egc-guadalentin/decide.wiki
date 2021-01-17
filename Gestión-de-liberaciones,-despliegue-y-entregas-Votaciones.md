@@ -108,7 +108,6 @@ Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Win
 Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devcenter.heroku.com/articles/heroku-cli#download-and-install), ya que es una plataforma como servicio (PaaS) que nos permite desplegar facilmente. La herramienta nos permite desplegar la aplicación desde cualquier rama de Git. En nuestro caso, se ha hecho un despliegue de la rama de votaciones para probar el funcionamiento antes de hacer el despliegue de la rama **votaciones-heroku**. Gracias a la integración con [GIT](https://devcenter.heroku.com/articles/git) es fácil desplegar los cambios realizados en decide.
 Las liberaciones que se envían a Heroku deben haber pasado todos los test de [Travis](https://docs.travis-ci.com/user/for-beginners)y Codacy.
 
-![Heroku](https://i.ibb.co/v32LSrx/heroku.jpg)
 
 Se puede acceder a la aplicación desplegada desde el siguiente enlace: [http://decide-guadalentin-votaciones.herokuapp.com/](http://decide-guadalentin-votaciones.herokuapp.com/)
 
