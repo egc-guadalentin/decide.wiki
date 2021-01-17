@@ -18,7 +18,7 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 
 * [Gestión de la construcción e integración continua](https://github.com/egc-guadalentin/decide/wiki/Documentaci%C3%B3n-para-la-Integraci%C3%B3n-Continua-Votaciones)
 
-* [Gestión de liberaciones, despliegue y entregas]()
+* [Gestión de liberaciones, despliegue y entregas](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas-Votaciones)
 
 * [Ejercicio de propuesta de cambio del módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Ejercicio-de-propuesta-de-cambio-del-m%C3%B3dulo-votaciones)
 
