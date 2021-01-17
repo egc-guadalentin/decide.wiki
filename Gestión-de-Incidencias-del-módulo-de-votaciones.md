@@ -53,13 +53,14 @@ El desarrollador asignado como responsable de la incidencia pasará a mantener a
 En caso de surgir algún problema el miembro del equipo puede comunicar con el resto del equipo de desarrollo incluido el coordinador para solventarlo. Los métodos para contactar serían los usualmente empleados, haciendo uso de videollamadas y mensajerías.
 
 Un ejemplo de incidencia creada se detalla en la siguiente imagen, se puede observar como el título sigue la nomenclatura de la plantilla (la t antes del identificador significa que es una prueba), la descripción según lo establecido en la wiki, las etiquetas que corresponden a dicha incidencia y la persona asignada para implementar la incidencia.
- 
+
+![Ejemplo descripción de incidencia](https://ibb.co/G9GWMWd) 
 
 ### Ejecución del proceso definido para incidencias internas
 
 A continuación, en este apartado, se va a detallar mediante un ejemplo real el proceso completo de gestión de incidencias internas. En concreto la incidencia descrita en la imagen anterior, por la que atravesaremos todos los pasos hasta su completa finalización.
 
- 
+![Ejemplo proceso de incidencia](https://ibb.co/d7SL7B2) 
 
 El primer paso para la creación de la incidencia fue la asignación de forma interna, al miembro del equipo Gonzalo Guerrero, la realización de las pruebas de vistas para la creación de votaciones y su filtrado. Una vez fuese nombrado encargado y responsable de realizar la tarea la incidencia comenzó a ser detallada. 
 
