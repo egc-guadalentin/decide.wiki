@@ -25,7 +25,7 @@ A esta tarea se ha dedicado José Manuel.
 | Alberto Murillo Jaenes  | 66  | 13  |  583  |  6  |  8  |  Estadísticas globales de las votaciones en decide |
 | Diego (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Carlos (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
-| Adrián (acabar)  | 69  | 18  |  ++3177 --1889  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
+| Adrián (acabar)  | 69  | 18  |  1288  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
 | José Manuel Villegas García  | 75  | 14  |  1100  |  6  |  8  |  Gráficas para las votaciones de tipo "Escaño" |
 
 ## Integración con otros equipos
