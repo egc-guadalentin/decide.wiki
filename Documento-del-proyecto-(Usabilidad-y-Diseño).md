@@ -233,7 +233,7 @@ Comprobamos que todo funciona bien, por lo que el cambio estaría listo y ya pue
 * **GitHub:** Esta herramienta nos proporciona la posibilidad de tener un repositorio de código en la web. De esta forma, todos los miembros del equipo pueden crear “ramas” a partir de este código para trabajar cada uno en local en una tarea diferente, aumentando así la productividad y disminuyendo el tiempo de realización del proyecto. Además a través de esta plataforma podemos crear tableros, donde se especifican cada una de las tareas realizadas para cada cambio durante el proyecto.
 * **Visual Studio Code:** Es un entorno de desarrollo muy cómodo ya que tienes diversas formas de configurarlo a tu gusto y es muy versátil y útil. Lo utilizamos para realizar todas las tareas que se han identificado en el tablero de GitHub. Así que, para cada cambio se identifican una serie de tareas, para la cual se crean una serie de rama y estas se tratan con este entorno de desarrollo.
 
-## Entorno de desarrollo (800 palabras aproximadamente) - 711 palabras actuales
+## Entorno de desarrollo
 
 Podemos distinguir entre dos tipos de entornos de desarrollo usados por los miembros del equipo. Algunos miembros han optado por una instalación de Ubuntu directamente en el disco duro, mientras otros miembros han usado Ubuntu desde una máquina virtual. En este último caso, la mayoria de los miembros del equipo han trabajado solamente desde la máquina virtual. Sin embargo, otros miembros han conectado el Ubunto de la máquina virtual con el sistema operativo original de su ordenador (Windows) para poder editar los archivos desde Windows y desplegar también ahí la plataforma.
 A continuación se detallan ambos entornos de desarrollo:
