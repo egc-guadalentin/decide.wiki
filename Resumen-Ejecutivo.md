@@ -17,6 +17,8 @@ Así, Diego se encargó de esta tarea.
 Para la visualización de los gráficos de tipo Escaño mostramos dos gráficas diferentes, permitiendo por una parte la visualización de el número de votos, es decir los resultados que se obtendrían si la votacion fuera de tipo Identidad, y por otro lado la gráfica que permite ver los resultados tras el recuento. Permitiendo así ver por una parte el número de votos que cada opción ha recibido y por otra parte cómo estos resultados han impactado sobre los resultados. 
 A esta tarea se ha dedicado José Manuel. 
 
+## Indicadores del proyecto
+
 | Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------------- | ----- | ------- | --- | ---- | ------ | ---------- |
 | Maria del Carmen (acabar)  | 52  | 6 |  ++567 --337  |  4  |  7  |  Gráficas votación 'Equality'  |
@@ -26,7 +28,7 @@ A esta tarea se ha dedicado José Manuel.
 | Adrián (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | José Manuel Villegas García  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 
-# Integración con otros equipos
+## Integración con otros equipos
 A continuación vamos a detallar los procesos en los que se ha realizado integración dentro del sistema Guadalentín
 
 - decide-full-guadalentin-postprocesado: Con el equipo de postprocesado hemos necesitado una comunicación contínua ya que, para visualización es el módulo más importante debido a que la mayoría de resultados que tomamos de las votaciones pertenecen a postprocesado. Además el grupo de postprocesado introdujo nuevos tipos de recuento de votaciones que nosotros decidimos poder visualizar, por lo tanto realizamos la integración para entender qué tipo de dato recibíamos. 
