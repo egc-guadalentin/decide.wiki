@@ -52,7 +52,29 @@ Una vez clonada la rama en el ordenador donde se encuentra el entorno de desarro
   ![](https://i.postimg.cc/tTqBcsY7/FOTO3.jpg)
 
 #### Para la tarea de diseño (footers y botón):
-* giergeoirgjeorg
+* En el archivo **decide/decide/templates/decide/base.html** se debe añadir el código de un botón nuevo con texto "Visualizer" y el enlace hacia la vista de visualizer, dentro del menú de navegación
+  ```
+  <b-nav-item href=¨/visualizer¨ v-if=¨user != null¨>Visualizer</b-nav-item>
+  ```
+![](https://i.postimg.cc/tJ2dVk5z/Mio1.png)
+* En el archivo **decide/visualizer/templates/visualizer/listVisualizer.html** se añade el footer en la parte de abajo de la página, usando la misma imágen que en el resto de footers
+  ```
+  <center>
+  <footer>
+    <img center src=¨{% static 'img/footer.png' %}¨><img>
+  </footer>
+  </center>
+  ```
+![](https://i.postimg.cc/RFvnQfqp/Mio2.png)
+* En el archivo **decide/booth/templates/booth/base.html** repetimos el paso anterior
+  ```
+  <center>
+  <footer>
+    <img center src=¨{% static 'img/footer.png' %}¨><img>
+  </footer>
+  </center>
+  ```
+![](https://i.postimg.cc/MKnfDzKw/Mio3.png)
 
 Una vez realizados todos los cambios, se deberá de desplegar la aplicación localmente y comprobar que todo funciona como se esperaba. Luego, se realiza un commit. Es recomendable hacerlo desde la línea de comandos con ```git commit```. La descripción serán las siguientes (donde *usabilidad-###* sería el nombre de la rama):
 ```
