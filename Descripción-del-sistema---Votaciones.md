@@ -13,6 +13,7 @@ El funcionamiento de este subsistema se corresponde de la siguiente forma: el us
 
 Antes de comenzar con la explicación del desarrollo por parte del subsistema de Votaciones, vamos a introducir los cambios que se han realizado en la aplicación como modificación del proyecto base de Decide.
 * Cambios realizados en el proyecto
+
 Los cambios realizados en el proyecto son los siguientes:
 1. Impedir creación de dos votaciones con el mismo nombre
 1. Implementar múltiples tipos de votación
@@ -108,7 +109,7 @@ Para el modelo `QuestionOption`, indicar que en el controlador `admin.py` se inc
 
 Una vez completado el proceso de creación de la votación, la iniciamos y se indicará la fecha exacta en la que se ha iniciado la votación. Con esto, y sabiendo que el usuario que va a votar está incluido en el censo, ya podemos pasar al módulo de Cabina para poder realizar la votación.
 
-Cuando el usuario ha entrado en la cabina para realizar sus votos a las respectivas preguntas incluidas en la votación, estos votos pasan por el módulo Mixnet, y mediante la encriptación de ElGamal, ciframos los votos y lo envíamos al módulo de Store, donde vamos a mostrar la creación del modelo Voto.
+Cuando el usuario ha entrado en la cabina para realizar sus votos a las respectivas preguntas incluidas en la votación, estos votos pasan por el módulo Mixnet, y mediante la encriptación de ElGamal, ciframos los votos y lo envíamos al módulo de Store, donde vamos a mostrar la creación del modelo `Vote`.
 ```python
 class Vote(models.Model):
     voting_id = models.PositiveIntegerField()
@@ -123,7 +124,7 @@ class Vote(models.Model):
 ```
 Para el voto necesitamos saber los identificadores del votante, de la votación y de la pregunta, además del sexo del votante, pero lo importante son los atributos `a` y `b`, que son las opciones de la pregunta que el votante ha escogido en la votación cifradas.
 
-Desde el módulo Store se envía el voto encriptado al subsistema Voting y se procede a parar la votación y comenzar el recuento de votos, con el siguiente método:
+Desde el módulo Store se envía el voto encriptado al subsistema de Votaciones y se procede a parar la votación y comenzar el recuento de votos, con el siguiente método:
 ```python
     def tally_votes(self, token=''):
         '''
@@ -300,7 +301,6 @@ def votes_info_votos(self,tally):
 En este método se obtienen todas las opciones de las preguntas de la votación, y se obtiene un mensaje donde se indica la opción escogida, su identificador, el número de votos realizados a esa opción y el identificador de la pregunta que contiene a la opción.
 
 Una vez hecho el recuento, se realiza el último método por parte del subsistema de Votaciones, el `do_postproc`:
-(código de do_postproc en voting/models.py)
 ```python
 def do_postproc(self):
         tally = self.tally
