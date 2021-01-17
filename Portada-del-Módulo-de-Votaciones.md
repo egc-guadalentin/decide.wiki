@@ -12,7 +12,7 @@
 * Santana Cordero,Alejandro 10
 * Santos Tirado,Carlos 10
 
-** Enlaces de interés
+## Enlaces de interés
 * [Enlace al repositorio de código](https://github.com/egc-guadalentin/decide/tree/votaciones)
 * [Enlace al Tablero Kanban del equipo](https://github.com/egc-guadalentin/decide/projects/3)
 * [Despliegue del proyecto]
