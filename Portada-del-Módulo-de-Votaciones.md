@@ -15,7 +15,7 @@
 ## Enlaces de interés
 * [Enlace al repositorio de código](https://github.com/egc-guadalentin/decide/tree/votaciones)
 * [Enlace al Tablero Kanban del equipo](https://github.com/egc-guadalentin/decide/projects/3)
-* [Despliegue del proyecto en Heroku]
+* [Despliegue del proyecto en Heroku](http://decide-guadalentin-votaciones.herokuapp.com/)
 * [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Subsistema-de-votaciones)
 * [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-Proyecto-del-Subsistema-de-Votaciones)
 
