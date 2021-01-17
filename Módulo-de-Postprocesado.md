@@ -19,7 +19,9 @@
 * [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-proyecto-(Postprocesado))
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
 * [Sistema desplegado]()
-* [Diario del equipo]()
+* [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Equipo-(Postprocesado))
+
+***
 
 Wiki del equipo de desarrollo del subsistema de postprocesado.
 
@@ -45,4 +47,3 @@ Wiki del equipo de desarrollo del subsistema de postprocesado.
 
 ## Gestión de la configuración del repositorio
 
-* [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-postprocesado)
