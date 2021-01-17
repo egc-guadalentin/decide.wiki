@@ -11,6 +11,7 @@ Wiki del equipo de desarrollo del subsistema de visualización.
 * [Gestión de liberaciones, despliegue y entregas ](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas) común para todos los módulos
 * [Entorno de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Entorno-de-Desarrollo-Visualizaci%C3%B3n)
 * [Propuesta de cambio](https://github.com/egc-guadalentin/decide/wiki/Propuesta-de-cambio-visualizacion)
+* [Conclusiones y propuestas de trabajo](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-Visualizaci%C3%B3n)
 
 ## Diario del equipo
 
