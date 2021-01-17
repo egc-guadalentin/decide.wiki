@@ -1,5 +1,5 @@
 
-### Indicadores de Proyecto
+## Indicadores de Proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
 | [Baños González, Alejandro](https://github.com/alebangon) | 75 | [15](https://github.com/egc-guadalentin/decide/commits/develop?author=alebangon) | 1031 | 7 | [14](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Aalebangon) | xx |
@@ -10,9 +10,9 @@
 | [Santos Tirado, Carlos](https://github.com/carsantir) | 79 | [28](https://github.com/egc-guadalentin/decide/commits/develop?author=carsantir) | 1072 | 24 | [17](https://github.com/egc-guadalentin/decide/issues?q=is%3Aissue+assignee%3Acarsantir) | xx |
 | **TOTAL** | 459 | 109 | 6.145 | 82 | 90 | |
 
-# Evidencias de las horas 
+## Evidencias de las horas 
 ![image](https://user-images.githubusercontent.com/60976606/104857399-a955ed00-5918-11eb-814f-018a1ff45cca.png)
-### Integración con otros equipos
+## Integración con otros equipos
 Nos hemos integrado de una manera u otra con todos los subsistemas del proyecto, ya que todos, o bien nos han abierto issues, o bien les hemos abierto issues a ellos. Además de los subsistemas con los que estamos directamente relacionados como son cabina o postprocesado. A continuación se explican concretamente los casos en los que nos hemos tenido que integrar y de qué manera lo hemos hecho.
 * decide-full-guadalentin-visualizacion: Hemos tenido que integrarnos con visualización ya que, por un fallo en el modelo de votings, al crear una votación sin importar el tipo e iniciarla, al acceder al visualizador con el Id que corresponde, les daba un error _'AttributeError: 'ManeRelatedManager' object has no attribute 'desc''_ al intentar acceder a los detalles de una votación. Nos abrieron una [issue](https://github.com/egc-guadalentin/decide/issues/147) con una propuesta de mejora y procedimos a solucionar el problema.
 * decide-full-guadalentin-cabina: Con el módulo de cabina la integración se realizó en dos issues, una que abrimos nosotros ([link](https://github.com/egc-guadalentin/decide/issues/87)) que fue necesaria por las peticiones de postprocesado de que las votaciones tuvieran más de una pregunta asociada, ya que el objeto voting que se le mandaba a cabina cambió y no estaba contemplado en la cabina, por lo que no permitía acceder a las votaciones aunque fueran de una sola pregunta. Lo que pedíamos era que se pudiera votar desde la misma cabina todas las preguntas de cada votación. En la otra [issue](https://github.com/egc-guadalentin/decide/issues/145), nos pedían cambiar los métodos usados para el recuento para las votaciones de pregunta múltiple, ya que necesitaban mandar más de un voto y no estaba contemplado en nuestro módulo. En los nuevos objetos votos se mandaban todas las 'a' de cada voto separadas por comas y todas las 'b' aparte también separadas por comas, mientras que antes cada 'a' y 'b' era un solo Integer. Ambas issues fueron resueltas e implementadas con bastante presteza y no fue necesaria ninguna issue más ya que quedó claro qué era lo que necesitábamos y lo implementamos sin problema aún sin tener el código del otro subsistema.
