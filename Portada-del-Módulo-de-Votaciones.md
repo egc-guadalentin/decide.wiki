@@ -15,7 +15,7 @@
 ## Enlaces de interés
 * [Enlace al repositorio de código](https://github.com/egc-guadalentin/decide/tree/votaciones)
 * [Enlace al Tablero Kanban del equipo](https://github.com/egc-guadalentin/decide/projects/3)
-* [Despliegue del proyecto]
+* [Despliegue del proyecto en Heroku]
 * [Diario del equipo]
 * [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-Proyecto-del-Subsistema-de-Votaciones)
 
@@ -31,12 +31,3 @@
 * [Acta 06/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-06-01-2021-Votaciones)
 * [Acta 11/01/2021](https://github.com/egc-guadalentin/decide/wiki/Acta-de-reunión-del-11-01-2021-Votaciones)
 
-## Gestión de la configuración del repositorio
-
-* [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-votaciones)
-* [Plantilla para la Gestión de Incidencias Internas](https://github.com/egc-guadalentin/decide/wiki/Plantilla%20para%20la%20Gestión%20de%20Incidencias%20Internas)
-
-
-## Gestión de pruebas del proyecto
-
-* [Política de pruebas del proyecto](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-pruebas-de-votaciones)
