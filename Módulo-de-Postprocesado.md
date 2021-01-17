@@ -18,7 +18,7 @@
 
 * [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-proyecto-(Postprocesado))
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
-* [Sistema desplegado]()
+* [Sistema desplegado](https://egc-guadalentin-postprocesado.herokuapp.com)
 * [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Equipo-(Postprocesado))
 
 ***
