@@ -18,7 +18,7 @@ A continuación se propone un ejemplo para afianzar la explicación de las disti
 
 1. Creación de la tarea en el proyecto del submodulo visualización:
 
-![Nueva tarea](https://mari-carmen-llan.imgbb.com/
+![Nueva tarea](https://i.ibb.co/7SF84kB/Tarea.png)
 
 
 
