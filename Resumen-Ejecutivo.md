@@ -5,6 +5,7 @@ En primera instancia, vimos que faltaba una interfaz en la que el usuario pudies
 
 Después, nos dimos cuenta de que faltaba información general sobre todas las votaciones. Mostrando así datos como el porcentaje de absentismo de todas las votaciones, porcentaje de voto femenino y masculino, número de votaciones en el sistema, etc. Para este incremento contamos con Alberto.
 También decidimos añadirle algún tipo de visualización a las votaciones que aún no habían terminado ya que se podían visualizar datos como el porcentaje del censo que había votado en tiempo real y algunos datos más sobre la votación en sí como la fecha de inicio o fecha de fin. Esta funcionalidad funcionaría tanto con las votaciones ya terminadas como con las votaciones por acabar. Para este incremento contamos con el trabajo de Carlos. 
+
 Por último, como ya hemos explicado en el primer párrafo, el core de nuestro trabajo descansa sobre la posibilidad de ver los resultados de las votaciones gráficamente, en otras palabras, con funciones o Charts. Para ello dividimos los tipos de votaciones en tres visualizaciones distintas: las vistas de Igualdad, Identidad, y las de tipo Escaño. 
 
 Para las vistas de igualdad decidimos añadir diferentes funciones que dejasen ver las diferencias de los votos masculinos y los votos femeninos, pudiendo verlo gráficamente para facilitar su comprensión. Sin olvidarnos por supuesto de mostrar los resultados después del recuento para aclarar cual será la opción ganadora. 
