@@ -64,6 +64,6 @@ Y se sube a la rama correspondiente del repositorio (```git push```). Se deberá
 
 Hay veces que puede requerirse la revisión de la tarea por parte de otro componente del equipo. En dicho caso, la tarea será movida a la columna de "Review", y se notificará mediante mensajería instantánea a la persona que se necesita su revisión. Si la tarea ya se ha realizado, será movida a la columna "Done".
 
-Una vez se acaban las tareas y Travis no falla, se realiza merge de la rama "usabilidad-dev" a la rama "usabilidad", donde se encontrará la última versión estable del proyecto. Dicha rama será mergeada a la rama "develop" del proyecto, la cual es la rama de unión de los cambios de todos los subsistemas. Si Travis corre las pruebas correctamente, esta rama podrá llevarse a la rama master y AQUI PONER COSAS DE LA RELEASE Y DEMAS
+Una vez se acaban las tareas y Travis no falla, se realiza merge de la rama "usabilidad-dev" a la rama "usabilidad", donde se encontrará la última versión estable del proyecto. Dicha rama será mergeada a la rama "develop" del proyecto, la cual es la rama de unión de los cambios de todos los subsistemas. Si Travis corre las pruebas correctamente, esta rama podrá llevarse a la rama master y AQUI PONER COSAS DE LA RELEASE Y DEMAS (O QUITARLO Y DEJARLO ASI)
 
-Para el despliegue, se hará merge de la rama de la release a la rama "usabilidad-heroku", la cual se autodespliega cada vez que sufre modificaciones una vez que pasa las comprobaciones de Travis.
+Para el despliegue, se hará merge de la rama master a la rama "usabilidad-heroku", la cual se autodespliega cada vez que sufre modificaciones una vez que pasa las comprobaciones de Travis.
