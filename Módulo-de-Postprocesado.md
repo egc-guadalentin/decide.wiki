@@ -16,10 +16,10 @@
 
 ## Enlaces de interés
 
-* Documento del proyecto
-* Repositorio de código
-* Sistema desplegado
-* Diario del equipo
+* [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-proyecto-(Postprocesado))
+* [Repositorio de código]()
+* [Sistema desplegado]()
+* [Diario del equipo]()
 
 Wiki del equipo de desarrollo del subsistema de postprocesado.
 
