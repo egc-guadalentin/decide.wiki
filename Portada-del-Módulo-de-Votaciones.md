@@ -40,13 +40,3 @@
 ## Gestión de pruebas del proyecto
 
 * [Política de pruebas del proyecto](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-pruebas-de-votaciones)
-
-## Documento del Proyecto
-* [Resumen Ejecutivo](https://github.com/egc-guadalentin/decide/wiki/Resumen-Ejecutivo-Votaciones)
-
-* [Visión global del proceso de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Visi%C3%B3n-global-del-proceso-de-desarrollo-m%C3%B3dulo-de-votaci%C3%B3n)
-
-* [Gestión de incidencias](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-Incidencias-del-m%C3%B3dulo-de-votaciones)
-
-* [Conclusiones y trabajo futuro en el módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-en-el-m%C3%B3dulo-votaciones)
-* [Entono de desarrollo](https://github.com/egc-guadalentin/decide/wiki/Entorno-de-desarrollo-Votaciones)
