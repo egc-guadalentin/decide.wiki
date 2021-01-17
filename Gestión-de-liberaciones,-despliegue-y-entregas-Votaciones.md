@@ -135,3 +135,6 @@ Las entregas han sido establecidas por el profesorado del departamento de lengua
 
 Tanto para la entrega M3 y M4 se entrega una liberación funcional extraída del [repositorio](https://github.com/egc-guadalentin/decide) del proyecto egc-guadalentón-decide, junto con la documentación del proyecto y la aplicación decide desplegada tanto en local, en los portátiles de los integrantes, como en la nube, pudiendo acceder desde cualquier navegador.
 
+
+### Política de nombrado e identificación de los entregables
+En caso de hacer una entrega distinta al M3, porque el equipo decida presentarse a la misma, la liberación funcional deberá ser nombrada con el nombre del entregable concreto al que se presenta, en concreto M4.
