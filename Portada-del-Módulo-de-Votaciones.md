@@ -1,11 +1,8 @@
-Wiki del equipo de desarrollo del subsistema de votaciones.
-
-# Portada
-grupo X (1 o 2 según sea mañana o tarde)
-ID de opera: el número asignado al proyecto (el de la URL)
-Curso escolar: 2020/2021
-Asignatura: Evolución y gestión de la configuración
-Milestone en el que se entrega la documentación: M3/M4
+# Decide Full Guadalentin Votaciones
+* Grupo 1
+* Curso escolar: 2020/2021
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3
 
 ## Actas de reunión
 
