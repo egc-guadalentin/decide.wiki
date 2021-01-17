@@ -18,5 +18,5 @@
 * [Despliegue del proyecto en Heroku](http://decide-guadalentin-votaciones.herokuapp.com/)
 * [Diario del equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-del-Subsistema-de-votaciones)
 * [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-Proyecto-del-Subsistema-de-Votaciones)
-
+* [Propuestas de mejora](https://github.com/egc-guadalentin/decide/wiki/Propuestas-de-mejora-Votaciones)
 
