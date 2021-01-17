@@ -32,7 +32,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Díaz Fernández, Marta](https://github.com/mardiafer13)  | 24  | 32  | 917  | 2  | 10  | **Editar css actual y css para daltónicos** según los estudios de accesibilidad e **Implementar** la traducción de la web al español y pop up de administración |
 | [Fernández González, Marco Antonio](https://github.com/marfergon23)  | 28  | 15  | 551  | 6  | 7  | **Implementar ventanas emergentes** de alertas y confirmaciones para incrementar la usabilidad  |
-| [Marín Serrano, María](https://github.com/Seelenfur)  | 54  | 75  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
+| [Marín Serrano, María](https://github.com/Seelenfur)  | 58  | 75  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
 | [Parras Moreno, Alberto](https://github.com/albparmor2)  | 40  | 28  | 739  | 10  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
 | [Romero Romo, Moisés](https://github.com/moiromrom)  | 24  | 20  | 1198  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
 | [Sánchez León, Sergio](https://github.com/sersanleo)  | 45  | 55  | 1865  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
@@ -45,7 +45,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 **Evidencias**
-* [Evidencias del conteo de horas](https://drive.google.com/file/d/1yR3gDBZ7W9papOoRp9Au1ChNVcWvSAD1/view?usp=sharing)
+* [Evidencias del conteo de horas](https://drive.google.com/file/d/1tX6E0YNmQZWIs3RtXpkJsu7eTm0plXYd/view?usp=sharing)
 * [Evidencias de las issues](https://github.com/egc-guadalentin/decide/projects/5)
 * Evidencias del número de líneas de código y commits:
   [imagen]
