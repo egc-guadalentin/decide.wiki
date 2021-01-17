@@ -28,7 +28,7 @@ Una vez clonada la rama en el ordenador donde se encuentra el entorno de desarro
       }
   });
   ```
-  # FOTO1
+  ![](https://imgur.com/yazoxpn)
 * En el archivo **decide/base/static/js/lang.json** se deberá añadir las traducciones correspondientes al nuevo idioma a agregar (francés):
   ```
   "fr":{
@@ -44,12 +44,12 @@ Una vez clonada la rama en el ordenador donde se encuentra el entorno de desarro
     "welcomeID":"Bienvenue"
   }
   ``` 
-  # FOTO2
+  ![](https://imgur.com/0HSuj78)
 * En el archivo **decide/decide/templates/decide/base.html** se añadirá el botón que realiza el cambio de idioma con id "fr":
   ```
   <button class="translate" id="fr">Français</button>
   ```
-  # FOTO3
+  ![](https://imgur.com/GWyxlzG)
 
 #### Para la tarea de diseño (footers y botón):
 * giergeoirgjeorg
