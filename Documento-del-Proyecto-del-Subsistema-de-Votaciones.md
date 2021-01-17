@@ -15,3 +15,10 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 * [Conclusiones y trabajo futuro en el módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-en-el-m%C3%B3dulo-votaciones)
 
 ## Enlaces de interés de la documentación
+
+
+* [Política de ramas del repositorio](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-ramas-del-repositorio-de-votaciones)
+
+* [Política de pruebas del proyecto](https://github.com/egc-guadalentin/decide/wiki/Pol%C3%ADtica-de-pruebas-de-votaciones)
+
+* [Plantilla para la Gestión de Incidencias Internas](https://github.com/egc-guadalentin/decide/wiki/Plantilla%20para%20la%20Gestión%20de%20Incidencias%20Internas)
