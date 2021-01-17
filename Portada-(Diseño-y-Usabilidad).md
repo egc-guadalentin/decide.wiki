@@ -9,7 +9,7 @@
 * [Fernández González, Marco Antonio](https://github.com/marfergon23) 8
 * [Marín Serrano, María](https://github.com/Seelenfur) 9
 * [Parras Moreno, Alberto](https://github.com/albparmor2) 8
-* [Romero Romo, Moisés](https://github.com/moiromrom) 7
+* [Romero Romo, Moisés](https://github.com/moiromrom) 8
 * [Sánchez León, Sergio](https://github.com/sersanleo) 10
 
 ## Documentación del proyecto
