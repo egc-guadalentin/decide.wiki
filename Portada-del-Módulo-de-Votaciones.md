@@ -17,7 +17,7 @@
 * [Enlace al Tablero Kanban del equipo](https://github.com/egc-guadalentin/decide/projects/3)
 * [Despliegue del proyecto]
 * [Diario del equipo]
-* [Documento del proyecto]
+* [Documento del proyecto](https://github.com/egc-guadalentin/decide/wiki/Documento-del-Proyecto-del-Subsistema-de-Votaciones)
 
 ## Actas de reunión
 
