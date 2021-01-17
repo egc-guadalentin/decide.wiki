@@ -6,7 +6,7 @@
 * Carlos Jesús Vida Peso
 * Maria del Carmen Llano Carmona
 * José Manuel Villegas García 
-* Diego 
+* Diego Horrillo Durán
 
 ## Resumen del total de las reuniones del equipo
 * Total de reuniones: 6
