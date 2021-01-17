@@ -2,7 +2,7 @@
 ### Indicadores de Proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
-| [Baños González, Alejandro](https://github.com/alebangon) | xx | [15](https://github.com/egc-guadalentin/decide/commits/develop?author=alebangon) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalebangon) | 1031 |
+| [Baños González, Alejandro](https://github.com/alebangon) | xx | [15](https://github.com/egc-guadalentin/decide/commits/develop?author=alebangon) | 1031 | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalebangon) | xx |
 | [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | 538 | [17](https://github.com/egc-guadalentin/decide/commits/develop?author=andferrod3) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aandferrod3) | xx |
 | [Guerrero Luna, Gonzalo](https://github.com/gonguelun) | 1346 | [16](https://github.com/egc-guadalentin/decide/commits/develop?author=gonguelun) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Agonguelun) | xx |
 | [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | xx | [18](https://github.com/egc-guadalentin/decide/commits/develop?author=marjimhar1) | xx | xx | [xx](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Amarjimhar1) | xx |
