@@ -30,11 +30,86 @@ install:
 
 En siguiente lugar, se ha configurado para que antes de ejecutar los diferentes scripts que suponen el conjunto de instrucciones que debe seguir, cree un usuario y una base de datos únicamente para la ejecución de la build que se esté lanzando y copie el archivo creado denominado ‘local_settings.travis.py’ y le cambie el nombre a ‘local_settings.py’, para que este haga la función de ajuste local de la aplicación, conteniendo los módulos que usa la aplicación, la url de cada API, que será la de localhost, y los datos de la base de datos de la aplicación.
 
-En el último paso, el script está configurado para que tras la instalación previa necesaria, entre en la carpeta ‘decide’ y ejecute un comando denominado ‘coverage run –branch –source=. ./manage.py test –keepdb –with-xunit’, que se encarga de lanzar todos los tests de la aplicación, realizando un análisis de la cobertura que tienen sobre el código fuente (coverage) e indicando que mantenga la base de datos después de terminar una prueba, con lo que la siguiente prueba no tendría que volver a crearla.
+```
+before_script:
+  - psql -U postgres -c "create user decide password 'decide'"
+  - psql -U postgres -c "create database test_decide owner decide"
+  - psql -U postgres -c "ALTER USER decide CREATEDB"
+  - cp decide/local_settings.travis.py decide/local_settings.py
+  - "export DISPLAY=:99.0"
+  - sleep 3
+```
+
+En el último paso, el script está configurado para que tras la instalación previa necesaria, entre en la carpeta ‘decide’ y ejecute un comando denominado ‘coverage run –branch –source=. ./manage.py test voting/ –keepdb –with-xunit’, que se encarga de lanzar todos los tests de la aplicación en el módulo de votaciones, para agilizar el proceso de pruebas, y teniendo en la rama develop configurado Travis-CI para que lance estas pruebas junto a las del resto de módulos, realizando un análisis de la cobertura que tienen sobre el código fuente (coverage) e indicando que mantenga la base de datos después de terminar una prueba, con lo que la siguiente prueba no tendría que volver a crearla.
 
 Tras esto, se ejecuta el comando ‘coverage xml’, para generar un informe acerca de la cobertura previamente analizada y, por último, se ejecuta la instrucción ‘python-codacy-coverage –r coverage.xml’, para que la cobertura previamente realizada actualice la que se ha realizado en la herramienta Codacy, actualizando sus datos.
 
+Este script se ha configurado para que se ejecute 9 veces, una por cada módulo que contiene algún tipo de prueba, para así lanzar simultáneamente 9 jobs dentro de la build y que no se ejecute en un único job, ya que este se ejecutaría más lento y tardaría más de 50 minutos, siendo este el límite de Travis-CI para un job.
+
+```
+jobs:
+  include:
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test authentication/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test base/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test booth/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test census/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test mixnet/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test postproc/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test store/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test visualizer/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+    - script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test voting/ --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
+```
+
 Para finalizar, se ha configurado para que al ejecutar un build cuyo resultado sea fallido envíe una notificación por correo electrónico a los coordinadores de los diferentes grupos, para informar a estos que la ejecución de las pruebas ha fallado, pero que no envíe un correo si se ha realizado correctamente, para evitar que la herramienta produzca demasiado spam.
+
+```
+notifications:
+  email:
+    recipients:
+      - carsantir@alum.us.es
+      - marmarser5@alum.us.es
+      - marmolpen3@alum.us.es
+      - josvilgar1@alum.us.es
+      - ramonfernandez1999@gmail.com
+    on_success: never 
+    on_failure: always
+```
 
 Una vez se haya ejecutado el script, en el log del build realizado se mostrarán los resultados de la ejecución, realizando las instalaciones previas y mostrando el resultado de cada instrucción definida en el script, teniendo un valor de 0 si se ha ejecutado correctamente o un valor 1 si por el contrario ha fallado.
 
