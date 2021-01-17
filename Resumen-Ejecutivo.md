@@ -26,7 +26,7 @@ A esta tarea se ha dedicado José Manuel.
 | Diego (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Carlos (acabar)  | Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |  Content Cell  |
 | Adrián (acabar)  | 69  | 18  |  ++3177 --1889  |  6  |  11  |  Listado de votaciones con filtrado y búsqueda  |
-| José Manuel Villegas García  | 75  | 14  |  1100  |  6  |  8  |  Gráficas para las votaciones de tipo "Escaño"  |
+| José Manuel Villegas García  | 75  | 14  |  1100  |  6  |  8  |  Gráficas para las votaciones de tipo "Escaño" |
 
 ## Integración con otros equipos
 A continuación vamos a detallar los procesos en los que se ha realizado integración dentro del sistema Guadalentín
