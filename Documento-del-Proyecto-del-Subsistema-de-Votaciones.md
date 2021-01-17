@@ -14,7 +14,7 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 
 * [Gestión de incidencias](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-de-Incidencias-del-m%C3%B3dulo-de-votaciones)
 
-* [Gestión del código fuente]()
+* [Gestión del código fuente](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente-Votaciones)
 
 * [Gestión de la construcción e integración continua](https://github.com/egc-guadalentin/decide/wiki/Documentaci%C3%B3n-para-la-Integraci%C3%B3n-Continua-Votaciones)
 
