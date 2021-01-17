@@ -1,6 +1,14 @@
 
 ### Indicadores de Proyecto
-
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
+| -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
+| [Baños González, Alejandro](https://github.com/alebangon) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=alebangon) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalebangon) | xx |
+| [Fernández Rodríguez, Andrés](https://github.com/andferrod3) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=andferrod3) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aandferrod3) | xx |
+| [Guerrero Luna, Gonzalo](https://github.com/gonguelun) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=gonguelun) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Agonguelun) | xx |
+| [Jiménez Hartman, Mario David](https://github.com/marjimhar1) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=marjimhar1) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Amarjimhar1) | xx |
+| [Santana Cordero, Alejandro](https://github.com/alesancor) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=alesancor) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Aalesancor) | xx |
+| [Santos Tirado, Carlos](https://github.com/carsantir) | xx | [xx](https://github.com/egc-guadalentin/decide/commits/votaciones-dev?author=carsantir) | xx | xx | [3](https://github.com/egc-guadalentin/decide/projects/3?card_filter_query=assignee%3Acarsantir) | xx |
+| **TOTAL** | xx | xx | xx | xx | xx | |
 
 
 ### Integración con otros equipos
@@ -9,3 +17,4 @@ Nos hemos integrado de una manera u otra con todos los subsistemas del proyecto,
 * decide-full-guadalentin-cabina: Con el módulo de cabina la integración se realizó en dos issues, una que abrimos nosotros ([link](https://github.com/egc-guadalentin/decide/issues/87)) que fue necesaria por las peticiones de postprocesado de que las votaciones tuvieran más de una pregunta asociada y lo que pedíamos era que se pudiera votar desde la misma cabina todas las preguntas de cada votación. En la otra [issue](https://github.com/egc-guadalentin/decide/issues/145), nos pedían cambiar los métodos usados para el recuento para las votaciones de pregunta múltiple, ya que necesitaban mandar más de un voto y no estaba contemplado en nuestro módulo. Ambas issues fueron resueltas e implementadas con bastante presteza y no fue necesaria ninguna issue más ya que quedó claro qué era lo que necesitábamos y lo implementamos sin problema aún sin tener el código del otro subsistema.
 * decide-full-guadalentin-diseño: Entre el módulo de diseño y el nuestro solo hemos tenido la necesidad de una [issue](https://github.com/egc-guadalentin/decide/issues/462), abierta por nosotros, en la que pedimos que a la hora de crear un superusuario, se especifique en la terminal los valores posibles para los campos sexo('M' o 'F') y style('N','C','T' u 'O')
 * decide-full-guadalentin-postprocesado: Este es el subsistema con el que hemos tenido más issues ya que cabina necesitaba un incremento mínimo por nuestra parte para poder trabajar y con postprocesado hemos empezado antes con la integración y ha habido más problemas tanto por falta de costumbre para coordinarnos con las issues, como por falta de conocimiento sobre todas las funcionalidades y el código del proyecto al principio, además del hecho de que hemos añadido muchas funcionalidades en el proyecto en distintos incrementos y necesitábamos que el otro módulo cambiara algo casi por cada funcionalidad que los involucrara(preguntas múltiples, recuentos masculino y femenino, etc...). Las issues serían las siguientes: la [issue1](https://github.com/egc-guadalentin/decide/issues/70) nos la abrió postprocesado pidiendo que implementaramos el recuento por paridad. Para ello necesitabamos
+
