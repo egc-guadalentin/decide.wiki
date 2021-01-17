@@ -13,7 +13,7 @@ Desde el punto de vista arquitectónico, el módulo de visualización recibe los
 Para la visualización de gráficas, se ha usado Chart.js y ApexCharts.js, las cuales son unas bibliotecas JavaScript gratuitas de código abierto para la visualización de datos. Estas nos permiten generar gráficas de forma fácil y mostrar los datos de una forma mucho más clara y visual que solo con tablas.
 Hemos hecho uso de un populate para poder tener datos mientras el resto de módulos realizaban sus modificaciones y algunas funciones básicas de decide aún no estaban disponibles. Este populate se encuentra en `/visualizer/migrations/populate.json`
 
-La estructura del mismo es muy simple, en primer lugar, todas las vistas están situadas en `/visualizer/templates/visualizer/`. Ahora se pasara a detallar el contenido de cada una de las vistas que están dentro y su funcionalidad.
+La estructura del proyecto es muy simple, en primer lugar, todas las vistas están situadas en `/visualizer/templates/visualizer/`. Ahora se pasara a detallar el contenido de cada una de las vistas que están dentro y su funcionalidad.
 
 * `/visualizer/templates/visualizer/visualizerBase.html`: Esta plantilla es la que hace de "plantilla base" desde la que extienden las demás. Sirve para aplicar el mismo estilo a todas las vistas.
 
