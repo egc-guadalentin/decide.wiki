@@ -18,6 +18,6 @@
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/egc-guadalentin/decide)
-* Sistema desplegado
+* [Sistema desplegado](https://egc-guadalentin-usabilidad.herokuapp.com/)
 * [Estudio de accesibilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-accesibilidad-(Dise%C3%B1o-y-Usabilidad))
 * [Estudio de usabilidad](https://github.com/egc-guadalentin/decide/wiki/Estudio-usabilidad-(Dise%C3%B1o-y-Usabilidad))
