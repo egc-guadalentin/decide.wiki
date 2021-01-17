@@ -14,5 +14,9 @@ Se desea implementar una nueva funcionalidad para el proyecto Decide. Dicho incr
 	- “Task t003: Pruebas de modelo para la implementación de votaciones con descripción única” y su rama votaciones-t003.
 	- “Task t004: Pruebas de API para la implementación de votaciones con descripción única” y su rama votaciones-t004.
 	- “Task t005: Pruebas de vista para la implementación de votaciones con descripción única” y su rama votaciones-t005.
-El procedimiento de implementación de las pruebas es idéntico al explicado para la implementación de la funcionalidad, clonando el repositorio con la rama en la que se va a trabajar, realizando los incrementos y commits que se crean necesarios, subiendo los cambios al repositorio remoto y realizando el merge entre cada rama y votaciones-dev.
+- El procedimiento de implementación de las pruebas es idéntico al explicado para la implementación de la funcionalidad, clonando el repositorio con la rama en la que se va a trabajar, realizando los incrementos y commits que se crean necesarios, subiendo los cambios al repositorio remoto y realizando el merge entre cada rama y votaciones-dev. Una vez realizado esto, se procede a realizar un merge de las ramas votaciones-develop y votaciones.
+- Para comprobar la integración continua se creará una rama hotfix a partir de votaciones para modificar el archivo .travis.yml para que ejecute solo los tests del módulo de votaciones, ya que ejecutar las pruebas de los otros módulos llevaría mucho tiempo. Una vez modificado, se realizará un merge entre votaciones y la rama hotfix creada, y se procederá a la ejecución del build de Travis-CI.
+- Por último, se procede a realizar el despliegue del proyecto. Se mergean los cambios sobre la rama votaciones-heroku, se hace login a Heroku, donde se llama al repositorio Heroku dentro de la carpeta decide, y se hace push a Heroku.
+- Con esto se da por concluida la propuesta de cambio.
+
 
