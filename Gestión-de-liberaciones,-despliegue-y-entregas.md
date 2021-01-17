@@ -78,14 +78,7 @@ Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Win
 
 `sudo apt-get update`
 
-
-`sudo apt-get install \`
-    `apt-transport-https \`
-    `ca-certificates \`
-    `curl \`
-    `gnupg-agent \`
-    `software-properties-common`
-
+`sudo apt-get install \apt-transport-https \ca-certificates \curl \gnupg-agent \software-properties-common`
 
 > Instalamos llave de cifrado
 
@@ -94,13 +87,7 @@ Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Win
 
 > Añadimos el repositorio
 
-`sudo add-apt-repository \`
-
-   `"deb [arch=amd64] https://download.docker.com/linux/ubuntu \`
-
-   `$(lsb_release -cs) \`
-
-   `stable"`
+`sudo add-apt-repository \"deb [arch=amd64] https://download.docker.com/linux/ubuntu \$(lsb_release -cs) \stable"`
 
 
 > Instalamos docker
@@ -150,7 +137,7 @@ Las entregas han sido establecidas por el profesorado del departamento de lengua
 * **M3**	Entrega y defensa de proyectos	        _Semana del 18 de enero_
 * **M4**	Mejoras	                                _5 de  Febrero_
 
-Tanto para la entrega M3 y M4 se entrega una liberación funcional extraída del [repositorio](https://github.com/egc-guadalentin/decide)del proyecto egc-guadalentón-decide, junto con la documentación del proyecto y la aplicación decide desplegada tanto en local, en los portátiles de los integrantes, como en la nube, pudiendo acceder desde cualquier navegador.
+Tanto para la entrega M3 y M4 se entrega una liberación funcional extraída del [repositorio](https://github.com/egc-guadalentin/decide) del proyecto egc-guadalentón-decide, junto con la documentación del proyecto y la aplicación decide desplegada tanto en local, en los portátiles de los integrantes, como en la nube, pudiendo acceder desde cualquier navegador.
 
 ## Política de nombrado e identificación de los entregables
 La política de versionado seguirá la siguiente estructura:
