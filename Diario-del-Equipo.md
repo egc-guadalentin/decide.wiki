@@ -50,7 +50,7 @@
   * Acuerdo 2020-03-03: establecidas normas para la realización del trabajo en coordinación con los otros grupos de trabajo y para la gestión de la configuración.
 
 ### ACTA 2020-04
-* Asistentes: José Ramón Fenández de la Rosa, Alfonso Masa Calderón, José Manuel Ruiz-Mateos Ruiz de Lacanal, Raúl García de la Poza, Jorge Raposo Díaz, Daniel Sánchez Baleyrón.
+* Asistentes: José Ramón Fenández de la Rosa, José Manuel Ruiz-Mateos Ruiz de Lacanal, Raúl García de la Poza, Jorge Raposo Díaz, Daniel Sánchez Baleyrón.
 * Tiempo de reunión: 25 min. (Online)
 * Fecha: 24/12/2020
 * Acuerdos tomados:
@@ -65,3 +65,12 @@
   * Acuerdo 2020-04-01: realizado seguimiento de las tareas.
   * Acuerdo 2020-04-02: resueltas dudas y conflictos sobre la implementación.
   * Acuerdo 2020-05-03: se da por finalizada la etapa de implementación de funcionalidades para pasar a la dinámica de realizar los ajustes y correcciones que sean necesarios para la integración con el resto de subsistemas.
+
+### ACTA 2020-06
+* Tiempo de reunión: 55 min. (Online)
+* Fecha: 15/01/2021
+* Asistentes: José Ramón Fenández de la Rosa, Alfonso Masa Calderón, José Manuel Ruiz-Mateos Ruiz de Lacanal, Raúl García de la Poza, Jorge Raposo Díaz, Daniel Sánchez Baleyrón.
+* Acuerdos tomados:
+  * Acuerdo 2020-06-01: realizado seguimiento de las tareas.
+  * Acuerdo 2020-06-02: establecidas nuevas tareas para finalizar la documentación y realizar el vídeo resumen del proyecto.
+  * Acuerdo 2020-06-03: repartidas las tareas nuevas entre los integrantes del grupo.
