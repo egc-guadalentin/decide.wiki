@@ -20,7 +20,7 @@
 * Sistema desplegado
 * Cualquier otro enlace de interés
 
-## Resumen ejecutivo (800 palabras aproximadamente) - 723 palabras actuales
+## Resumen ejecutivo
 
 ### Indicadores del proyecto
 
