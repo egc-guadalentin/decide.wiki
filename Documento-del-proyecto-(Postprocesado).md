@@ -641,3 +641,193 @@ Por último, se ha establecido como recomendación, aunque no como obligación e
 
 Si no se desea hacer uso de ningún cliente también puede usarse la **[consola](https://codigofacilito.com/articulos/commits-administrar-tu-repositorio)** de Git.
 
+
+
+
+QUEDA SECCIÓN INTEGRACIÓN CONTINUA
+
+
+
+## Gestión de liberaciones, despliegue y entregas
+
+En este apartado se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto decide-full-guadalentín-postprocesado.
+Para la gestión de liberaciones, despliegue y entregas hemos decidido coordinarnos la organización Full-Guadalentín completa y realizar un único despliegue de la aplicación en producción. El despliegue del sistema se hará de forma automática cuando en la rama `Master` del repositorio se detecte algún cambio. Para ello, haremos uso de herramientas de automatización de builds como Travis.
+
+### Proceso definido para las liberaciones 
+
+Las liberaciones son iteraciones de software implementables que se empaquetan y distribuyen con el objetivo de que la utilicen otras personas. 
+Estas liberaciones se basan en los [tags](https://docs.github.com/en/github/administering-a-repository/viewing-your-repositorys-releases-and-tags) de Git, que señalan un punto específico en el historial del repositorio. A partir de un tag, se crea una nueva liberación.
+
+![GIT BRANCH](https://i.ibb.co/Hd6jr05/git-branch.jpg)
+
+Una liberación siempre vendrá de la rama `master `del proyecto. El desarrollo de cada modulo se da lugar en ramas diferentes, que se integran posteriormente para unificar todos los cambios, mejoras y solución de errores. Para que un cambio importante o solución de error que se realice en una rama externa llegue a la rama `master`, se tiene que realizar un mergeo de esa rama con master.
+
+Se puede acceder al histórico de tags y liberaciones de nuestro repositorio a través del siguiente [enlace](https://github.com/egc-guadalentin/decide/releases).
+
+Estas liberaciones se contienen en un entorno integración continúa. Con herramientas como [Travis CI](https://travis-ci.org/) se detectarán cambios en la rama `master `y desplegará el sistema en Heroku el cual se encargará de mantener el proyecto disponible para todo el mundo.
+
+### Licencia de software
+
+El proyecto decide-full-guadalentín-postprocesado hereda su licencia del proyecto [EGCETSII/decide](https://github.com/EGCETSII/decide), ya que es un fork del mismo. Este protecto usa la licencia [AGPL-3.0 License](https://github.com/EGCETSII/decide/blob/master/LICENSE). Esto implica que cualquier proyecto que use código de este debe poner a disposición el código fuente completo bajo esta misma licencia.
+De esta forma, la licencia que usa decide-full-guadalentín-postprocesado también es _GNU Affero General Public License v3.0_
+
+Este tipo de licencia copyleft tiene, entre otras, las siguientes condiciones a destacar:
+* Poner a disposición el código fuente completo del proyecto y las modificaciones
+* Deben conservarse los avisos de derechos de autor y licencias. 
+* Los contribuyentes proporcionan una concesión expresa de derechos de patente. 
+* En caso de  proporcionar un servicio a través de una red, el código fuente completo debe estar disponible.
+* Se permite el uso privado y comercial
+* Se permite la distribución y modificación del código bajo las mismas condiciones de licencia.
+
+### Proceso definido para el despliegue
+Aunque decide se contiene en un entorno de integración continua, el despliegue la aplicación decide se puede realizar en varios entornos. 
+
+#### Despliegue en local
+Para el despliegue en local se usarán equipos con sistema operativo Linux. También es posible ejecutarlo con [Windows Subsystem for Linux](https://es.wikipedia.org/wiki/Windows_Subsystem_for_Linux).  Es necesario seguir la siguiente [guía](https://docs.microsoft.com/es-es/windows/python/web-frameworks) para preparar el entorno WSL.
+
+Para ejecutar decide, se debe cumplir una serie de requisitos recogidos en el fichero [requirements.txt](https://github.com/egc-guadalentin/decide/blob/master/requirements.txt). Los requisitos principales son contar con Python 3 y Django. Es preferible trabajar con entornos virtuales de Python ya que eso ayuda al desarrollo a la hora de pasar a diferentes ramas, ya que algunas ramas pueden tener requisitos de paquetes diferentes al `main `en algunos momentos del desarrollo.
+
+Para desplegar decide en local, se debe seguir el apartado “Configurar y ejecutar el proyecto” en el fichero [README.md](https://github.com/egc-guadalentin/decide/blob/master/requirements.txt) de la liberación correspondiente.
+Previamente debemos haber instalado una base de datos en nuestro equipo para que la aplicación funcione correctamente.
+Para crear una base de datos con postgres se deben seguir los siguientes pasos:
+
+`sudo su -postgres`
+
+`psql-c "createuserdecide with password'decide'"`
+
+`psql-c "createdatabasedecide ownerdecide"`
+
+Se debe crear un fichero local_settings.py que contenga la información de la base de datos que acabamos de crear. También hay que tener en cuenta que la URL de la base de datos será localhost en este fichero.
+Tras esto, el primer paso antes de ejecutar decide sería hacer las migraciones con el fichero manage.py contenido en la carpeta decide, y posteriormente crear el superusuario.
+
+`python3 ./manage.py migrate`
+
+`python3 ./manage.py makemigrations`
+
+`python3 ./manage.py createsuperuser`
+
+
+Tras estos pasos podemos lanzar decide en local como cualquier aplicación de django:
+
+`python3 ./manage.py runserver`
+
+#### Despliegue en máquinas virtuales.
+De forma análoga, es posible desplegar decide en una máquina virtual. Es importante abrir los puertos correspondientes en la máquina virtual para permitir el acceso a la aplicación.
+También es posible hacer uso de Vagrant y Ansible.
+#### Despliegue en contenedores
+Otra forma de desplegar decide es haciendo uso de contenedores. Es posible ejecutar decide con Docker o [Podman](https://podman.io/).
+De forma análoga al despliegue en local, se puede seguir el apartado “Ejecutar con docker” en el fichero [README.md](https://github.com/egc-guadalentin/decide/blob/master/requirements.txt)para hacer el despliegue mediante contenedores.
+Es necesario tener instalado [Docker](https://docs.docker.com/get-docker/)en Windows, Linux o Mac para ejecutar decide en contenedores siguiendo las instrucciones del proyecto. Las instrucciones para instalar en Ubuntu 20.04 se pueden encontrar en la [wiki de EGC](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores):
+
+> Desinstalamos versiones antiguas:
+
+`sudo apt-get remove docker docker-engine docker.io containerd runc`
+
+
+> Instalamos dependencias
+
+`sudo apt-get update`
+
+`sudo apt-get install \apt-transport-https \ca-certificates \curl \gnupg-agent \software-properties-common`
+
+> Instalamos llave de cifrado
+
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+
+> Añadimos el repositorio
+
+`sudo add-apt-repository \"deb [arch=amd64] https://download.docker.com/linux/ubuntu \$(lsb_release -cs) \stable"`
+
+
+> Instalamos docker
+
+`sudo apt-get update`
+
+`sudo apt-get install docker-ce docker-ce-cli containerd.io`
+
+
+> Instalamos docker-compose
+
+`sudo apt-get install docker-compose`
+
+
+> Añadimos nuestro usuario al grupo docker
+
+`sudo usermod -aG docker $USER`
+
+#### Despliegue en la nube
+Para el despliegue en la nube, hemos usado la herramienta [Heroku](https://devcenter.heroku.com/articles/heroku-cli#download-and-install), ya que es una plataforma como servicio (PaaS) que nos permite desplegar facilmente. La herramienta nos permite desplegar la aplicación desde cualquier rama de Git. En nuestro caso, se ha hecho un despliegue de la rama de postprocesado para, en vista a la defensa, no pisar el trabajo de otros grupos. Para ello se despliega el contenido de la rama ``postprocesado``. Gracias a la integración con [GIT](https://devcenter.heroku.com/articles/git) es fácil desplegar los cambios realizados en decide.
+Las liberaciones que se envían a Heroku deben haber pasado todos los test de [Travis](https://docs.travis-ci.com/user/for-beginners)y Codacy.
+Al actualizar la rama ``postprocesado`` en nuestro repositorio, Travis empezará a analizar la liberación y si pasa todas las pruebas mandará a Heroku el despliegue de la aplicación.
+
+![Despliegue](https://i.imgur.com/taKrOwk.png)
+
+Se puede acceder a la aplicación desplegada desde el siguiente enlace: [https://guadalentin-visualizacion.herokuapp.com/](https://guadalentin-visualizacion.herokuapp.com/)
+
+El procedimiento para realizar el despliegue con Heroku puede encontrarse en la Wiki de EGC. Es necesario disponer de una cuenta gratuita de Heroku para desplegar la aplicación.
+
+Es importante crear un fichero para guardar los valores del settings para la integración continua con travis como se indica en el apartado [Para travis](https://1984.lsi.us.es/wiki-egc/index.php/Integraci%C3%B3n_Continua_y_Despliegue_Continuo) y preparar el fichero .travis.yml 
+Una vez cubiertos todos los requisitos de las guías, el despliegue es realizado automáticamente por Travis CI.
+
+El primer paso una vez se despliega la aplicación en Heroku es crear un super usuario con el que poder acceder a la consola de administración. Esto se consigue con el siguiente comando:
+
+`heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
+
+Tras esto, la aplicación está desplegada en la url que hemos creado para el proyecto en Heroku. El siguiente paso sería acceder a la URL y loguearse con el super usuario que acabamos de crear.
+
+### Proceso definido para las entregas
+Las entregas han sido establecidas por el profesorado del departamento de lenguajes y sistemas informáticos de la universidad de Sevilla, siendo las fechas y objetivos de las mismas los siguientes:
+
+* **M0**	Inscripción de los equipos	        _30 de Octubre_
+* **M1**	Sistema funcionando con incremento	_6 de Noviembre_
+* **M2**	Seguimiento	                        _7 de Enero_
+* **M3**	Entrega y defensa de proyectos	        _Semana del 18 de enero_
+* **M4**	Mejoras	                                _5 de  Febrero_
+
+Tanto para la entrega M3 y M4 se entrega una liberación funcional extraída del [repositorio](https://github.com/egc-guadalentin/decide) del proyecto egc-guadalentín-decide, junto con la documentación del proyecto y la aplicación decide desplegada tanto en local, en los portátiles de los integrantes, como en la nube, pudiendo acceder desde cualquier navegador.
+
+### Política de nombrado e identificación de los entregables
+La política de versionado seguirá la siguiente estructura:
+
+> X.Y
+
+Donde X representa el milestone en concreto e Y representa el año en el que se realiza el despliegue.
+
+## Ejercicio de propuesta de cambio
+El cambio que se propone es modificar la implementación existente del tipo de recuento de votos **[Saint Lagüe Puro](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB#M%C3%A9todo_Sainte-Lagu%C3%AB_Puro)** y cambiarla por la variante **[Saint Lagüe Modificado](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB#M%C3%A9todo_Sainte-Lagu%C3%AB_Modificado_2)**. La implementación detallada del algoritmo puede encontrarse en los enlaces que llevan a cada uno de los tipos de recuentos por lo que no nos extenderemos en su explicación. Para realizar el cambio se debe seguir el proceso desde que se realiza la petición de cambio hasta el despliegue y puesta en producción.
+### Creación de la incidencia
+Tendrá que crearse una incidencia en el tablero del proyecto del módulo correspondiente siguiendo la **[plantilla para la gestión](https://github.com/egc-guadalentin/decide/wiki/Plantilla-para-la-gesti%C3%B3n-de-incidencias.)** por la persona que solicite el cambio. En este caso la haremos nosotros mismos, usando las siguientes etiquetas para la incidencia: prioridad **alta**, estado **abierto** y tipo **incremento funcional**.
+### Asignación de la tarea
+Lo primero que debemos hacer cuando llegue la solicitud de cambio será hablar con el coordinador para comunicar que nos vamos a asignar la tarea, y posteriormente asignárnosla desde el **[tablón de GitHub](https://github.com/egc-guadalentin/decide/projects/6)** o esperar a que él nos la asigne, según lo que nos diga. En este caso como es un ejercicio individual la figura de coordinador la desempeñaremos nosotros también. Después de esto tendremos que pasar la tarea a **en curso** y entonces nos pondremos a trabajar en ella.
+### Preparación del entorno de trabajo
+Lo siguiente será crearnos una rama en la que subiremos los cambios relativos a la implementación de la tarea. Esta rama se creará a partir de la rama **develop** del módulo correspondiente y será nombrada con la convención definida en la **[documentación del proyecto](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#usage-model-gesti%C3%B3n-de-ramas-gu%C3%ADa-para-hacer-commit-y-restricciones)**. 
+### Implementación de la funcionalidad
+Cuando ya tengamos la rama en local nos dispondremos a implementar el cambio en la funcionalidad. El cambio tendrá que hacerse en el archivo views.py del módulo de postprocesado. El método sobre el que se realizará el cambio será proportional_representation(). Donde tendremos que incluir un if() para que cuando el tipo de recuento sea Sainte-Lagüe, los votos se dividan por 1.4 antes de empezar a repatirlos. 
+```
+for i in range(0, len(options)):
+    quotient = 1.4 if type == "SAINTE_LAGUE" else 1      #Se usa un cociente de 1.4 si en Saint Lagüe
+    votes.append(options[i]["votes"]/quotient)           #Se divide por el nuevo cociente al crear la lista de votos
+    points_for_opt.append(0)
+```
+Una vez implementado el cambio habrá que actualizar y volver a lanzar todos los test unitarios para comprobar que el cambio funciona. Una vez hecho esto haremos commit del cambio a nuestra rama siguiendo la política de formato de commits definidas en la **[documentación del proyecto](https://github.com/egc-guadalentin/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#usage-model-gesti%C3%B3n-de-ramas-gu%C3%ADa-para-hacer-commit-y-restricciones)**. Después de hacer commit revisaremos que la herramienta de integración continua haya pasado todos los test y que hemos mantenido la cobertura de código. En caso de que no se cumplan estas condiciones, tendremos que revisar y arreglar lo que falte o falle antes de continuar.
+### Solicitud de revisión
+Una vez tenemos el cambio implementado debemos poner la tarea del tablón en **revisión** y hacer una pull request a la **develop** de nuestro módulo para que el coordinador pueda revisar nuestro trabajo y aprobarlo. Una vez el coordinador nos de el visto bueno podremos incorporar nuestro cambio a **develop** o esperar a que lo haga él, y cerrar la tarea. Después de esto el coordinador se encargará de mergear a **develop** como está estipulado en la documentación. En este caso, como ya hemos comentado, al ser un ejercicio individual seremos nosotros quien hagamos la incorporación del cambio a la rama **develop** común. En cada commit hemos de revisar que la herramienta de integración pasa los test correctamente antes de continuar.
+### Preparación de la versión
+A continuación tendremos, que crear la rama **release** en la cual terminaremos de preparar el cambio para incorporarlo a producción. En este caso al ser un cambio sencillo no tendremos nada más que hacer, por lo que cuando esté todo listo incorporaremos la rama a **develop** si finalmente se ha hecho algún otro cambio y posteriormente a **master**. Finalmente, crearemos un **tag** con la nueva versión.
+### Despliegue
+Si hemos hecho todo correctamente y los test han pasado en la herramienta de integración continua, esta detectará automáticamente los cambios realizados y se desplegará el sistema en el servidor.
+
+## Conclusiones y trabajo futuro
+
+### Conclusiones
+
+La realización de este proyecto de seguro nos ha resultado a todos los integrantes del grupo una experiencia realista de lo que supondría trabajar realmente en nuestro campo. En primer lugar, hemos tenido que aprender a trabajar sobre código y entorno heredados, lo cual es muy diferente a construir un sistema desde cero. Además, gracias a que elegimos hacer el trabajo de manera completa (o 'full'), hemos tenido que aprender a coordinarnos y a comunicarnos con personas ya no solo de nuestro propio grupo y módulo, sino con las personas de otros cuatro grupos, sumando 30 personas en total. Toda esta coordinación debía ser lo más perfecta posible, pues todos los subsistemas están interconectados y el más mínimo error de entendimiento entre grupos podría suponer un retraso para el resto o el desencadenamiento de problemas, ya que todos los sistemas deben quedar integrados entre sí. Hay que admitir que en el momento del arranque resultó complicado el proceso de adaptación, puesto que había que ponerse de acuerdo en materia de organización, se requería el estudio del sistema, etc. Sin embargo, a medida que fue pasando el tiempo, todos comenzaron a aclimatarse al trabajo y todo fue mucho mejor.
+
+Conseguir lo anterior no hubiera sido posible si no hubiésemos tenido también que formular un plan para la gestión de la configuración, indicando cómo gestionar el repositorio de git de manera más o menos global para los 5 grupos de trabajo, para permitir que todos pudiésemos convivir en el mismo repositorio.
+
+Por tanto, por parte de los integrantes del módulo de postprocesado, consideramos que todo el trabajo ha sido desempeñado satisfactoriamente, fruto del gran trabajo de todos y cada uno de los miembros de los distintos equipos de trabajo, y por supuesto también gracias al gran trabajo de coordinación de los responsables de cada equipo, quienes han sido fundamentales en la resolución de conflictos y en la guía de los grupos hacia un punto común.
+
+### Trabajo futuro
+
+Para un posible trabajo futuro planteamos la inclusión de más métodos de recuento, tales como el sistema de *Voto único transferible*, el de *Voto paralelo*, o bien la *cuota o cociente Hagenbach-Bischoff*. Además, una mejora a implementar podría ser el mejorar el postprocesado permitiendo al usuario establecer un número de escaños distinto para cada una de las preguntas con recuento basado en el reparto de escaños, ya que actualmente sólo se puede establecer una única cantidad de escaños a repartir para todas las preguntas dentro de una misma votación. Otra mejora, esta vez más compleja, sería hacer la fase de postprocesado más usable, con su propia vista, en la que se pueda elegir el recuento a aplicar a cada pregunta de la votación una vez finalizada.
