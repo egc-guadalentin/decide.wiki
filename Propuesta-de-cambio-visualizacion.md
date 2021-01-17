@@ -22,7 +22,6 @@ La persona asignada deberá crear una rama con el nombre estipulado en la docume
 ## Implementación del cambio
 Un vez preparado el entorno, se hará los cambios necesarios para la creación de un nuevo tipo de gráficas para el tipo borda
 
-Una vez implementado se realizaran los test para dicho cambio
 
 ## Commit y push
 Una vez implementado se realizara un commit con el formato descrito en la documentación en este caso seria de la siguiente manera:
