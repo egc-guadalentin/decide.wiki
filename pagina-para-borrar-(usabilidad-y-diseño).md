@@ -44,7 +44,7 @@ Una vez clonada la rama en el ordenador donde se encuentra el entorno de desarro
     "welcomeID":"Bienvenue"
   }
   ``` 
-  ![](https://i.postimg.cc/k6tQx3wR/FOTO2.jpg)
+  ![](https://i.postimg.cc/hj22RKds/FOTO2.jpg)
 * En el archivo **decide/decide/templates/decide/base.html** se añadirá el botón que realiza el cambio de idioma con id "fr":
   ```
   <button class="translate" id="fr">Français</button>
