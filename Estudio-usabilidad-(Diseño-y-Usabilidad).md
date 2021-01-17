@@ -287,26 +287,3 @@ En esta vista se podría cambiar considerablemente el aspecto modificando colore
 
 ![](https://i.postimg.cc/Pfw5w0Fr/20.png)
 
-VISTA 20 – VISTA DE USER EN AUTENTICACION 
-
-Esta es la vista relativa al usuario que interactuará con la aplicación y además de poder brindarle funcionalidades extras como modificar sus datos o ver su información personal podría ver cuales son las votaciones ya cerradas en las que ha participado y el resultado final de cada una. 
-
-![](https://i.postimg.cc/tgc91z3x/21.png)
-
-VISTA 21 – VISTA DE REGISTRO 
-
-El usuario debe poder visualizar una vista donde pueda registrarse de la forma más intuitiva posible aportando patrones de ayuda si fuera necesario. 
-
-![](https://i.postimg.cc/3JhYDNvn/22.png)  
-
-VISTA 22 – VISTA DE RECUENTO (POST PROCESADO) 
-
-En esta vista se debería de visualizar el resultado de las votaciones, es decir, el recuento final obtenido, aportando gráficas y contenido visual atractivo.
-
-![](https://i.postimg.cc/CLwpx232/23.png) 
-
-VISTA 23 – VISTA DE VOTING 
-
-En esta vista se podría definir cuáles serán las futura votaciones y preguntas de la aplicación todo ello siguiendo los colores y armonía del resto de vistas.
- 
-![](https://i.postimg.cc/bJfFFD85/24.png)
