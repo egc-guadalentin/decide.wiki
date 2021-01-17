@@ -2,10 +2,11 @@
 
 ## Miembros del equipo
 * Alberto Murillo Jaenes
-* Adrián 
-* Carlos
+* Adrian Roldan Rojo 
+* Carlos Jesús Vida Peso
 * Maria del Carmen Llano 
 * José Manuel Villegas García 
+* Diego 
 
 ## Resumen del total de las reuniones del equipo
 * Total de reuniones: 7
