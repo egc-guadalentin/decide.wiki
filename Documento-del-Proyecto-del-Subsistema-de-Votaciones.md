@@ -14,4 +14,4 @@ En este apartado se han redactado los diferentes documentos acerca de las difere
 
 * [Conclusiones y trabajo futuro en el módulo votaciones](https://github.com/egc-guadalentin/decide/wiki/Conclusiones-y-trabajo-futuro-en-el-m%C3%B3dulo-votaciones)
 
-##Enlaces de interés de la documentación
+## Enlaces de interés de la documentación
