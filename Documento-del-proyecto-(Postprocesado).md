@@ -592,7 +592,9 @@ Una vez finalizada la instalación deberíamos comprobar si tenemos la ultima ve
 
 ``` sudo apt update && sudo apt upgrade ```
 
-## Herramientas para Gestionar las incidencias
+## Gestión de incidencias
+
+### Herramientas para Gestionar las incidencias
 
 La gestión de incidencia se administra a través de tareas de [GitHub](https://github.com/). En concreto, en el apartado de [issues](https://github.com/egc-guadalentin/decide/issues) del repositorio [Decide Guadalentín](https://github.com/egc-guadalentin/decide) se podrán crear y visualizar las incidencias generadas por los diferentes subsistemas. Por otro lado, todos los problemas ocasionados por las incidencias se podrán comunicar a través del grupo de WhatsApp de los coordinadores o acordando una reunión en el canal de Decide Guadalentín.
 
@@ -980,7 +982,7 @@ Al actualizar la rama ``postprocesado`` en nuestro repositorio, Travis empezará
 
 ![Despliegue](https://i.imgur.com/taKrOwk.png)
 
-Se puede acceder a la aplicación desplegada desde el siguiente enlace: [https://guadalentin-postprocesado.herokuapp.com/](https://guadalentin-postprocesado.herokuapp.com/)
+Se puede acceder a la aplicación desplegada desde el siguiente enlace: [https://egc-guadalentin-postprocesado.herokuapp.com/](https://egc-guadalentin-postprocesado.herokuapp.com/)
 
 El procedimiento para realizar el despliegue con Heroku puede encontrarse en la Wiki de EGC. Es necesario disponer de una cuenta gratuita de Heroku para desplegar la aplicación.
 
