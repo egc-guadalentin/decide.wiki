@@ -35,7 +35,7 @@
 | [Marín Serrano, María](https://github.com/Seelenfur)  | 58  | 75  | 2654  | 5  | 16  | **Implementar vista home**, para dirigir al usuario a esta vista cuando abran la web, **Implementar nuevo menu** que contenga el logo para navegar fácilmente a home desde cualquier vista de la web e **Implementar dos nuevos estilos**, uno nocturno y otro para daltónicos con tritanopia |
 | [Parras Moreno, Alberto](https://github.com/albparmor2)  | 40  | 28  | 739  | 10  | 7  | **Asegurar que las vistas son legibles por ordenador**, añadiendo una vista para ayudar a los usuarios a usar este lector e **Implementar vista de registro**  |
 | [Romero Romo, Moisés](https://github.com/moiromrom)  | 24  | 20  | 1198  | 1  | 7  | **Cambio del tamaño de la letra** para incrementar la accesibilidad a usuarios con problemas de visión e **Implementación de vista para modificar los datos del perfil**  |
-| [Sánchez León, Sergio](https://github.com/sersanleo)  | 45  | 55  | 1865  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones y enlaces necesarios e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
+| [Sánchez León, Sergio](https://github.com/sersanleo)  | 45  | 55  | 1865  | 6  | 13  | **Implementar atributo estilo en los usuarios** para guardar si un usuario es daltónico o no, **Editar vista home** añadiendo el contenido, botones, enlaces necesarios y un pequeño *dashboard* e **Implementar selección automática de estilo en todas las páginas** dependiendo del nuevo atributo |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -91,6 +91,7 @@ En este apartado se explicará el sistema desarrollado desde un punto de vista f
 Este proyecto está formado mayoritariamente por código HTML, Bootstrap y archivos .css, haciendo uso también de Python para la comunicación con otros subsistemas o con la base de datos.
 
 En primer lugar se ha creado una vista de registro de usuarios para facilitar dicha actividad. En esta vista se proporciona al usuario la opción de seleccionar si tiene algún tipo de problema relacionado con el daltonismo, alojándose dicha información en la base de datos para su posterior consideración a la hora de mostrar todo el contenido de la web.
+
 ![](https://i.postimg.cc/3xKYsmcG/imagen1.png) 
 
 
@@ -136,26 +137,22 @@ En cuanto a la nueva página de inicio creada, se ha incorporado un pop up de lo
 ![](https://i.postimg.cc/cJxM2xYh/imagen6.png)
 
 
-Utilizando Bootstrap se ha creado el formulario que muestra el botón login una vez que el usuario hace click en él.
+Utilizando Bootstrap se ha creado el formulario que muestra el botón login una vez que el usuario hace click en él. Una vez el usuario envía el formulario, username y password se envían a la vista “/login", la cual creará una sesión con los datos requeridos por cabina para la identificación de los usuarios y una cookie para descargar información del usuario en el índice de manera dinámica con Vue a través de las API.
 
 
-
-![](https://i.postimg.cc/VLXqNrW4/imagen7.png)
-
-
-Una vez el usuario envía el formulario, username y password se envían a la url que muestra la imagen mediane this.postData(“/gateway/authentication/page-login/”, this.form).
+![](https://i.postimg.cc/d3KP0zmg/Login.jpg)
 
 
-![](https://i.postimg.cc/85qvpNFq/imagen8.png)
+La vista login en Python toma los datos del formulario haciendo uso de request.data.get y comprueba que corresponden a los datos de un usuario en la base de datos. Si no lo es, redirige a la página de inicio con el parámetro GET 'failedlogin', que muestra una notificación de inicio de sesión fallido. En caso de ser correcto, inicializa las variables de sesión requeridas por el módulo de cabina para funcionar y crea una cookie para que Vue pueda realizar las llamadas que requiera a la API.
 
+Para cerrar sesión, el usuario solo deberá de pulsar sobre Logout, llevándole a la vista '/logout'. Básicamente limpia todas las variables de sesión creadas y la cookie con el token de nuestro usuario.
 
-En el archivo urls.py del subsistema authentication se ha asignado la función PageLoginView al path ‘page-login’ que es dónde han sido enviados los datos del formulario cumplimentado.
+![](https://i.postimg.cc/dtpRTwT7/Logout.jpg)
 
+Como es difícil hacer que una cookie y una sesión solo existan a la misma vez, para que no se produzcan discordancias entre el índice de Decide y el módulo de cabina, se ha creado la función check_session en el módulo de decide. Todas las vistas de dicho módulo llaman a esa función y, si encuentra que una sesión existe pero no lo hace una cookie o viceversa, fuerza al usuario a cerrar sesión redirigiéndolo a la vista de logout.
 
-![](https://i.postimg.cc/zDgWdb65/imagen9.png)
+![](https://i.postimg.cc/tCZWbwm9/Ultima.jpg)
 
-
-La función PageLoginView en Python toma los datos del formulario haciendo uso de request.data.get y los asigna a una variable. Mediante comunicación con la API de Decide se hacen dos peticiones JSON, en primer lugar, obtenemos el token correspondiente al usuario y contraseña introducidos en el formulario y lo asignamos a la variable token y más tarde obtenemos la información del votante (el usuario en cuestión) mediante otra petición JSON.  A continuación, se comprueba si el campo “id” del votante obtenido está vacío; en ese caso significa que no se ha obtenido ningún usuario con los datos introducidos y por tanto el formulario devolverá un error HTTP 400 BAD REQUEST y no podrá iniciar sesión. En caso contrario, el token, id y username del usuario se almacenarán en una variable de sesión y el votante podrá iniciar sesión en la plataforma.
 Una vez que el usuario se ha logueado, se muestra la página principal de Decide. En la barra superior, se ha incorporado un selector que permite cambiar el modo de vista entre los estilos disponibles.
 
 
