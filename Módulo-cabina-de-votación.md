@@ -18,6 +18,7 @@
 * [decide-full-guadalentin](https://github.com/egc-guadalentin/decide)
 * [decide-full-guadalentin-cabina](https://github.com/egc-guadalentin/decide/tree/cabina)
 * [Sistema desplegado](https://decide-full-guadalentin-cabina.herokuapp.com/)
+* [Vídeo descriptivo del sistema](https://www.youtube.com/watch?v=fni7zrpX_d0&feature=youtu.be)
 
 ### Documentación del proyecto
 
