@@ -3,6 +3,7 @@ En este espacio se recoge la documentación del trabajo realizado sobre el módu
 ## Documentación del proyecto
 
 * [Diario de equipo](https://github.com/egc-guadalentin/decide/wiki/Diario-de-equipo-%22cabina%22)
+* [Documento del proyecto]()
 * Documentación de la interfaz gráfica
 * [Documentación de la interfaz para personas con discapacidad visual](https://github.com/egc-guadalentin/decide/wiki/Documentaci%C3%B3n-para-personas-con-discapacidad-visual)
 * [Documentación de la interfaz para personas daltónicas](https://github.com/egc-guadalentin/decide/wiki/Documentaci%C3%B3n-de-la-interfaz-para-personas-dalt%C3%B3nicas)
