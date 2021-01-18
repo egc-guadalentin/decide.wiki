@@ -7,12 +7,12 @@
 
 ### Miembros del equipo
 
-* [Andrea Molina, Jorge](https://github.com/jorandmol)(10)
-* [Cortés Muñoz, Juan Carlos](https://github.com/juacormun)(10)
-* [Molino Peña, María Elena](https://github.com/marmolpen3)(10)
-* [Muñoz Aranda, Alejandro José](https://github.com/alemunara)(10)
-* [Ruano Fernández, Mario](https://github.com/mrf1989)(10)
-* [Ruiz Robles, Fernando](https://github.com/ferruirob)(10)
+* [Andrea Molina, Jorge](https://github.com/jorandmol) (nivel de implicación: 10)
+* [Cortés Muñoz, Juan Carlos](https://github.com/juacormun) (nivel de implicación: 10)
+* [Molino Peña, María Elena](https://github.com/marmolpen3) (nivel de implicación: 10)
+* [Muñoz Aranda, Alejandro José](https://github.com/alemunara) (nivel de implicación: 10)
+* [Ruano Fernández, Mario](https://github.com/mrf1989) (nivel de implicación: 10)
+* [Ruiz Robles, Fernando](https://github.com/ferruirob) (nivel de implicación: 10)
 
 ### Enlaces de interés:
 * [decide-full-guadalentin](https://github.com/egc-guadalentin/decide)
