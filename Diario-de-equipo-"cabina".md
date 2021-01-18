@@ -7,12 +7,12 @@
 
 ### Miembros del equipo
 
-* Andrea Molina, Jorge
-* Cortés Muñoz, Juan Carlos
-* Molino Peña, María Elena
-* Muñoz Aranda, Alejandro José
-* Ruano Fernández, Mario
-* Ruiz Robles, Fernando
+* [Andrea Molina, Jorge](https://github.com/jorandmol) 
+* [Cortés Muñoz, Juan Carlos](https://github.com/juacormun)
+* [Molino Peña, María Elena](https://github.com/marmolpen3)
+* [Muñoz Aranda, Alejandro José](https://github.com/alemunara)
+* [Ruano Fernández, Mario](https://github.com/mrf1989)
+* [Ruiz Robles, Fernando](https://github.com/ferruirob)
 
 ### Resumen de reuniones
 
