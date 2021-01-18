@@ -41,7 +41,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
 * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
 * Test: solo contar los test realizados por el equipo nuevos
-* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo. En nuestro caso, para contar las issues, hemos tenido en cuenta que cualquier issue abierta sobre una documentación, cuenta como una sola para cada miembro (1 issue por documento en el que se ha participado). Además, hemos contado todos los test como una issue de pruebas en general para cada miembro. En cuanto a las issues para hotfix, solo se han contado si son sobre código que no pertenece a la misma persona (pues, si pertenece a la misma, se cuenta como una sola tarea aunque la haya hecho en varias partes).
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 **Evidencias**
