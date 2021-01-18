@@ -16,7 +16,7 @@ Son algoritmos de recuento que asignan escaños a las opciones en base a los vot
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -------------------|:-----:|:-------:|:---:|:----:|:------:|------------|
 | [García de la Poza, Raúl](https://github.com/raugarde) | 40 | [5](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=raugarde) | 136 | 5 | [3](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Araugarde) | Este miembro del equipo ha incluido el recuento de Hondt al módulo de postprocesado |
-| [Fernández de la Rosa, José Ramón](https://github.com/josferde5) | 85 | [65](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=josferde5) | 1107 | 9 | [11](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Ajosferde5) | Este miembro del equipo ha incluido el recuento Imperiali al módulo de postprocesado, ha dado soporte a recuento de votaciones con múltiples preguntas y ha incluido el atributo ``sexo`` en los usuarios |
+| [Fernández de la Rosa, José Ramón](https://github.com/josferde5) | 85 | [71](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=josferde5) | 1114 | 9 | [12](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Ajosferde5) | Este miembro del equipo ha incluido el recuento Imperiali al módulo de postprocesado, ha dado soporte a recuento de votaciones con múltiples preguntas y ha incluido el atributo ``sexo`` en los usuarios |
 | [Masa Calderón, Alfonso](https://github.com/Fonx95) | 0 | 0 | 0 | 0 | 0 | No aplica |
 | [Raposo Díaz, Jorge](https://github.com/jorrapdia) | 71 | 15 | 569 | 10 | [8](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Ajorrapdia) | Este miembro del equipo ha incluido el recuento por paridad, el recuento Droop y la función del resto mayor al módulo de postprocesado|
 | [Ruiz-Mateos Ruiz de Lacanal, José Manuel](https://github.com/Pruizma) | 48 | [9](https://github.com/egc-guadalentin/decide/commits/postprocesado?author=pruizma) | 156 | 5 | [4](https://github.com/egc-guadalentin/decide/projects/6?card_filter_query=assignee%3Apruizma) | Este miembro del equipo ha incluido el recuento de Hare al módulo de postprocesado |
@@ -38,7 +38,7 @@ Esta es la evidencia de las líneas de cógido realizadas por Raúl García de l
 
 Esta es la evidencia de las líneas de cógido realizadas por José Ramón Fernández de la Rosa:
 
-![Evidencia Ramon](https://imgur.com/MkyPfts.png)
+![Evidencia Ramon](https://imgur.com/nUnhqWD.png)
 
 Esta es la evidencia de las líneas de cógido realizadas por Jorge Raposo Díaz:
 
