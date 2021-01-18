@@ -48,7 +48,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * [Evidencias del conteo de horas](https://drive.google.com/file/d/1tX6E0YNmQZWIs3RtXpkJsu7eTm0plXYd/view?usp=sharing)
 * [Evidencias de las issues](https://github.com/egc-guadalentin/decide/projects/5)
 * Evidencias del número de líneas de código y commits:
-  [imagen]
+  ![](https://i.postimg.cc/nVmPLRWG/LoC.jpg)
 * Evidencias del número de tests:
   * **Marta**: test_popup_admin.py y test_translation.py del módulo authentication.
   * **Marco**: TestUI04_popup_login.py, TestUI07_login_success.py, TestUI08_login_fail.py y TestUI09_login_logout del módulo decide; tests de carga: Login, Logout y HelpVoiceAssisstant.
